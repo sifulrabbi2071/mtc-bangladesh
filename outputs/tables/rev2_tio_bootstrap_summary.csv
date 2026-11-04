@@ -1,0 +1,4 @@
+"quantity","observed","median","q025","q975","pct_runs_sig_decline","pct_runs_hilsa_bombay_coolest"
+"Range of group values (C)",0.2765,0.4095,0.2106,0.6989,NA,41.6
+"Sen's slope of regional MTC (C per decade)",-0.0109,-0.0109,-0.0255,0.002,89.1,NA
+"Standardized slope (% of range per decade)",-3.9563,-2.6905,-4.4022,0.674,NA,NA

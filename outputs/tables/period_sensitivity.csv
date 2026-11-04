@@ -1,0 +1,6 @@
+"period","n_years","sen_per_decade","ci_low","ci_high","mk_p"
+"Full: 2002-03 to 2024-25",23,-0.276,-0.381,-0.184,3e-04
+"Without 2024-25 (new data source)",22,-0.302,-0.404,-0.201,2e-04
+"Without 2023-24 (shrimp anomaly)",22,-0.296,-0.404,-0.195,4e-04
+"After reclassification: 2009-10 on",16,-0.259,-0.491,-0.101,0.0046
+"2009-10 to 2022-23 (no breaks)",14,-0.415,-0.594,-0.178,5e-04

@@ -1,0 +1,13 @@
+"mtc_version","sst_lag_years","series","n","r","p"
+"main",0,"raw values",23,-0.448,0.032
+"main",0,"year-to-year differences",22,0.155,0.4922
+"main",1,"raw values",23,-0.43,0.0404
+"main",1,"year-to-year differences",22,0.036,0.8745
+"main",2,"raw values",23,-0.458,0.028
+"main",2,"year-to-year differences",22,0.187,0.4058
+"no_hilsa",0,"raw values",23,-0.474,0.0222
+"no_hilsa",0,"year-to-year differences",22,0.118,0.6002
+"no_hilsa",1,"raw values",23,-0.456,0.0287
+"no_hilsa",1,"year-to-year differences",22,0.027,0.9056
+"no_hilsa",2,"raw values",23,-0.477,0.0214
+"no_hilsa",2,"year-to-year differences",22,0.194,0.3872

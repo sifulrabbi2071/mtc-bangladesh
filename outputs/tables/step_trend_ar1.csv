@@ -1,0 +1,3 @@
+"mtc_version","ols_trend_per_decade","ols_ci_low","ols_ci_high","ar1_trend_per_decade","ar1_ci_low","ar1_ci_high","ar1_p","ar1_step_C","ar1_phi"
+"main",-0.063,-0.163,0.037,-0.056,-0.192,0.08,0.402,-0.355,0.597
+"no_hilsa",-0.224,-0.439,-0.008,-0.156,-0.441,0.129,0.267,-0.591,0.469

@@ -1,0 +1,7 @@
+"model","AIC","BIC","adj_r2","pulse_C","pulse_p"
+"Trend only",-27.02,-23.61,0.73,NA,NA
+"Step only",-47.32,-43.91,0.89,NA,NA
+"Trend + pulse (2012-13)",-27.46,-22.92,0.74,-0.184,0.15
+"Step + trend",-47.22,-42.68,0.89,NA,NA
+"Step + trend + pulse",-45.23,-39.55,0.88,NA,NA
+"Bai-Perron mean shifts",-57.11,-52.57,0.93,NA,NA

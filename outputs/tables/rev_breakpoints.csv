@@ -1,0 +1,4 @@
+"model","n_breaks_BIC","break_after","ci_low","ci_high"
+"Mean shifts (Bai-Perron, h = 3)",2,"2011-12","2010-11","2012-13"
+"Mean shifts (Bai-Perron, h = 3)",2,"2014-15","2013-14","2018-19"
+"Level and trend shifts (Bai-Perron, h = 4)",1,"2011-12","2010-11","2012-13"

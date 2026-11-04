@@ -1,0 +1,8 @@
+"model","trend_per_decade","ci_low","ci_high","AIC"
+"OLS (independent errors)",-0.063,-0.163,0.037,-47.219
+"GLS, AR(1)",-0.058,-0.178,0.061,-49.686
+"GLS, ARMA(1,1)",-0.049,-0.167,0.069,-48.046
+"GLS, AR(2)",-0.03,-0.14,0.081,-49.06
+"GLS, AR(1), step after 2010-11",-0.177,-0.334,-0.02,-34.17
+"GLS, AR(1), step after 2012-13",-0.324,-0.561,-0.088,-34.268
+"Moving-block bootstrap (block 3, 2,000 resamples)",-0.063,-0.165,0.037,NA

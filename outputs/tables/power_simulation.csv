@@ -1,0 +1,21 @@
+"true_scale","break_2012","target_C_per_decade","target_label","pct_reachable","power_AquaMaps_MTC","false_neg_AquaMaps_MTC","median_slope_AquaMaps","power_Regional_MTC","false_neg_Regional_MTC","median_slope_Regional","power_stepmodel_AquaMaps","median_stepmodel_slope_AquaMaps","power_stepmodel_Regional","median_stepmodel_slope_Regional","median_turnover_pct"
+"AquaMaps",FALSE,0,"0",100,6.8,6.2,0,9.4,7.8,0,3,-0.001,7.4,0,4.401
+"AquaMaps",FALSE,0.027,"25% of SST trend",100,31.2,0.2,0.027,22.8,1.6,0.001,13.4,0.031,12.4,0.001,4.762
+"AquaMaps",FALSE,0.054,"50% of SST trend",100,63.6,0,0.054,35.2,2.2,0.001,27.6,0.055,12.6,0.001,4.924
+"AquaMaps",FALSE,0.109,"100% of SST trend",100,99,0,0.109,59,0,0.003,68.4,0.11,24,0.003,6.403
+"AquaMaps",FALSE,0.19,"Global MTC trend (0.19)",100,100,0,0.19,82,0,0.006,97.6,0.191,41.2,0.006,9.208
+"AquaMaps",TRUE,0,"0",100,0,99.4,-0.19,0,98.6,-0.011,3.2,0.002,5.8,0,10.171
+"AquaMaps",TRUE,0.027,"25% of SST trend",100,0,94.6,-0.16,0,96.2,-0.01,12.6,0.028,7,0.001,9.807
+"AquaMaps",TRUE,0.054,"50% of SST trend",100,0,82.8,-0.133,0,93.6,-0.01,24.8,0.059,11.4,0.002,9.358
+"AquaMaps",TRUE,0.109,"100% of SST trend",100,0,38.6,-0.08,0,85.4,-0.008,62.2,0.109,20.6,0.003,9.062
+"AquaMaps",TRUE,0.19,"Global MTC trend (0.19)",100,0,0.2,0.001,0,54.8,-0.006,97.6,0.187,40.2,0.006,9.081
+"Regional",FALSE,0,"0",100,6.4,6.4,0,8,9.4,0,5.6,-0.002,9,0,4.033
+"Regional",FALSE,0.027,"25% of SST trend",100,100,0,0.5,100,0,0.027,100,0.49,100,0.027,27.799
+"Regional",FALSE,0.054,"50% of SST trend",100,100,0,0.899,100,0,0.055,100,0.882,100,0.055,50.54
+"Regional",FALSE,0.109,"100% of SST trend",0,100,0,1.403,100,0,0.108,100,1.232,100,0.105,96.573
+"Regional",FALSE,0.19,"Global MTC trend (0.19)",0,100,0,1.104,100,0,0.109,100,0.94,100,0.071,96.534
+"Regional",TRUE,0,"0",100,0,99.4,-0.19,0,98.2,-0.011,4.8,-0.001,5,0,10.358
+"Regional",TRUE,0.027,"25% of SST trend",100,100,0,0.338,100,0,0.016,100,0.499,100,0.028,20.226
+"Regional",TRUE,0.054,"50% of SST trend",100,100,0,0.747,100,0,0.043,100,0.876,100,0.054,43.293
+"Regional",TRUE,0.109,"100% of SST trend",0,100,0,1.234,100,0,0.097,100,1.244,100,0.108,94.768
+"Regional",TRUE,0.19,"Global MTC trend (0.19)",0,100,0,0.944,100,0,0.099,100,0.924,100,0.075,94.785

@@ -1,0 +1,22 @@
+"section","series","n_years","sen_per_decade","ci_low","ci_high","mk_p"
+"A. MTC, main analysis","MTC, 8 groups, AquaMaps mean (main)",23,-0.276,-0.381,-0.184,3e-04
+"B. MTC, composition","MTC without hilsa (7 groups)",23,-0.569,-0.716,-0.402,0
+"B. MTC, composition","MTC with 'Other marine fish' (9 groups)",23,-0.2,-0.279,-0.131,4e-04
+"B. MTC, composition","MTC without hilsa and Bombay duck (6 groups)",23,0.019,0.008,0.027,0.0018
+"C. MTC, temperature source","MTC, AquaMaps minimum preferred temperature",23,-0.326,-0.42,-0.226,0
+"C. MTC, temperature source","MTC, AquaMaps maximum preferred temperature",23,-0.108,-0.141,-0.075,0
+"C. MTC, temperature source","MTC, northern Indian Ocean thermal niche",23,-0.011,-0.016,-0.006,0.0031
+"D. MTC, period","MTC, Without 2024-25 (new data source)",22,-0.302,-0.404,-0.201,2e-04
+"D. MTC, period","MTC, Without 2023-24 (shrimp anomaly)",22,-0.296,-0.404,-0.195,4e-04
+"D. MTC, period","MTC, After reclassification: 2009-10 on",16,-0.259,-0.491,-0.101,0.0046
+"D. MTC, period","MTC, 2009-10 to 2022-23 (no breaks)",14,-0.415,-0.594,-0.178,5e-04
+"E. Environment and other indicators","SST, Bangladesh shelf (degrees C)",23,0.109,0.024,0.175,0.0089
+"E. Environment and other indicators","Mean trophic level (MTL)",23,-0.004,-0.024,0.01,0.3692
+"E. Environment and other indicators","Mean maximum length (MML, cm)",23,0.189,-0.705,0.689,0.7116
+"E. Environment and other indicators","Mean vulnerability (MVC, 0-100)",23,-0.238,-0.37,0.077,0.1696
+"E. Environment and other indicators","Hilsa share of catch (%)",23,3.733,1.444,6.385,0.0051
+"E. Environment and other indicators","Industrial share of marine catch (%)",23,7.2,6.2,8.564,0
+"F. MTC before and after the 2012-13 step","MTC (main), 2002-03 to 2011-12",10,0.081,-0.195,0.275,0.2105
+"F. MTC before and after the 2012-13 step","MTC (main), 2012-13 to 2024-25",13,-0.11,-0.253,0.03,0.2001
+"F. MTC before and after the 2012-13 step","MTC (without hilsa), 2002-03 to 2011-12",10,-0.089,-0.444,0.22,0.5915
+"F. MTC before and after the 2012-13 step","MTC (without hilsa), 2012-13 to 2024-25",13,-0.254,-0.575,0.057,0.2001
