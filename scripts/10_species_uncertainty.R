@@ -41,7 +41,7 @@ library(trend)
 dir.create("outputs/tables",  recursive = TRUE, showWarnings = FALSE)
 dir.create("outputs/figures", recursive = TRUE, showWarnings = FALSE)
 
-set.seed(2026)        # makes the random runs reproducible
+set.seed(2026, kind = "Mersenne-Twister")        # makes the random runs reproducible
 N_RUNS    <- 2000     # Monte Carlo runs per scenario
 STEP_YEAR <- 2012     # first year after the shift (2012-13)
 OTHER     <- "Other marine fish incl. sardine, tuna"

@@ -48,7 +48,7 @@ library(nlme)     # comes with R; used for the AR(1) model in section 5
 dir.create("outputs/tables",  recursive = TRUE, showWarnings = FALSE)
 dir.create("outputs/figures", recursive = TRUE, showWarnings = FALSE)
 
-set.seed(2026)
+set.seed(2026, kind = "Mersenne-Twister")
 N_SIM     <- 500        # artificial series per scenario
 BLOCK     <- 3          # block length (years) for resampling noise
 STEP_YEAR <- 2012

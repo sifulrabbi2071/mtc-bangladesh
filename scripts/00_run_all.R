@@ -2,7 +2,8 @@
 # 00_run_all.R
 # MTC paper - run the whole analysis from start to finish.
 #
-# Runs scripts 01 to 15 in order. Use it to check that everything
+# Runs scripts 01 to 23 in order. Fig. 1 (workflow diagram) is drawn
+# separately with Python: python scripts/fig1_workflow.py Use it to check that everything
 # still works after a change, or to rebuild every table and figure
 # for the final version of the paper.
 #
@@ -12,7 +13,8 @@
 #   species_national.csv, sector_production.csv, catch_data.xlsx (representative species),
 #   hadisst_io_2010_2019.csv, occurrences_io.csv,
 #   hadisst_bd_2000_2025.csv, yearbook_audit.csv,
-#   sau_eez50_bangladesh.csv
+#   sau_eez50_bangladesh.csv, bangladesh_eez_marineregions.geojson,
+#   species_country_records.csv
 #
 # How to run: open the project in RStudio (double-click the .Rproj
 # file), open this file, then press Ctrl + Shift + Enter (or click
@@ -33,7 +35,16 @@ scripts <- c("01_explore_marine.R",
              "12_independent_data.R",
              "13_paper_figures_robustness.R",
              "14_revision_analyses.R",
-             "15_second_review.R")
+             "15_second_review.R",
+             # added in the journal revision
+             "16_breaks_uncertainty.R",
+             "17_power_extended.R",
+             "18_regional_niche_sensitivity.R",
+             "19_aggregation_bounds.R",
+             "20_database_harmonized.R",
+             "21_sst_map.R",
+             "22_revision_figures.R",
+             "23_species_presence.R")
 
 for (s in scripts) {
   cat("\n\n==============================\n Running", s,

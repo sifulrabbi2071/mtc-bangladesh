@@ -31,7 +31,7 @@ library(trend)
 library(nlme)
 
 dir.create("outputs/tables", recursive = TRUE, showWarnings = FALSE)
-set.seed(2026)
+set.seed(2026, kind = "Mersenne-Twister")
 OTHER <- "Other marine fish incl. sardine, tuna"
 N_BOOT <- 2000
 

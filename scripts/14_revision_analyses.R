@@ -44,7 +44,7 @@ library(strucchange)
 library(modifiedmk)
 
 dir.create("outputs/tables", recursive = TRUE, showWarnings = FALSE)
-set.seed(2026)
+set.seed(2026, kind = "Mersenne-Twister")
 OTHER   <- "Other marine fish incl. sardine, tuna"
 STEP_FY <- 2012
 fy_label <- function(y) paste0(y, "-", substr(y + 1, 3, 4))
@@ -132,13 +132,14 @@ seg2  <- breakfactor(bp, breaks = nb)
 mods <- list(`Trend only` = lm(y ~ years), `Step only` = lm(y ~ step),
              `Trend + pulse (2012-13)` = lm(y ~ years + pulse), `Step + trend` = lm(y ~ years + step),
              `Step + trend + pulse` = lm(y ~ years + step + pulse),
-             `Bai-Perron mean shifts` = lm(y ~ seg2))
+             `Bai-Perron mean shifts` = lm(y ~ seg2),
+             `Bai-Perron mean shifts + trend` = lm(y ~ seg2 + years))
 shape <- data.frame(model = names(mods), AIC = sapply(mods, AIC), BIC = sapply(mods, BIC),
                     adj_r2 = sapply(mods, function(m) summary(m)$adj.r.squared)) %>%
   mutate(across(where(is.numeric), ~ round(.x, 2)))
 pc <- summary(mods[["Trend + pulse (2012-13)"]])$coefficients
-shape$pulse_C <- c(NA, NA, round(pc["pulse", 1], 3), NA, NA, NA)
-shape$pulse_p <- c(NA, NA, round(pc["pulse", 4], 3), NA, NA, NA)
+shape$pulse_C <- c(NA, NA, round(pc["pulse", 1], 3), NA, NA, NA, NA)
+shape$pulse_p <- c(NA, NA, round(pc["pulse", 4], 3), NA, NA, NA, NA)
 write.csv(shape, "outputs/tables/rev_shape_models.csv", row.names = FALSE)
 cat("\n--- CHECK 4: step, pulse and trend models ---\n"); print(shape, row.names = FALSE)
 

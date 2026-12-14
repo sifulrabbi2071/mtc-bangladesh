@@ -1,6 +1,6 @@
 # =============================================================
 # 09_paper_figures.R
-# MTC paper - publication versions of Figs 2-5 and Figs S2-S3.
+# MTC paper - publication versions of Figs 2-4 and Figs S2-S3.
 #
 # Same data as the working figures of scripts 01-07, redrawn for
 # the journal: no titles inside the figures (the captions carry
@@ -10,13 +10,12 @@
 #   Fig. 2  Marine catch by species group
 #   Fig. 3  MTC (three versions) with the two period means
 #   Fig. 4  Group contributions to the change in MTC
-#   Fig. 5  (a) Regional niche minus AquaMaps, by species
-#           (b) MTC with the two thermal-preference sources
+#   (Fig. 5 is drawn by script 22.)
 #   Fig. S3 Catch indicators and SST with change points
 #   Fig. S2 Standardized MTC and SST
 #
 # Input : files in data/processed/ and outputs/tables/
-# Output: outputs/figures/paper/Fig2-Fig5 and FigS2, FigS3 (PNG and PDF)
+# Output: outputs/figures/paper/Fig2-Fig4 and FigS2, FigS3 (PNG and PDF)
 #
 # How to run: run scripts 01-08 first (or 00_run_all.R), then
 # open this file and click "Source".
@@ -133,73 +132,9 @@ p4 <- ggplot(dec, aes(contribution_C, reorder(group, -contribution_C), fill = ni
   theme_paper + theme(legend.position = "top")
 save_fig(p4, "Fig4.png", 3.0)
 
-# ---- Fig. 5: thermal niche sources ------------------------------
-reg <- read.csv("data/processed/species_traits_regional.csv")
-# panel a: difference between the two sources for every species
-# (regional niche minus AquaMaps; positive = AquaMaps value is cooler)
-d5 <- reg %>%
-  mutate(in_main = ifelse(grepl("^Other", group), "Other marine fish (sensitivity only)",
-                          "Main analysis (8 groups)"),
-         species = reorder(species, difference_C))
-p5a <- ggplot(d5, aes(difference_C, species)) +
-  geom_vline(xintercept = 0, colour = "grey50", linewidth = 0.3) +
-  geom_segment(aes(x = 0, xend = difference_C, yend = species), colour = "grey75", linewidth = 0.3) +
-  geom_point(aes(size = n_cells_io, fill = in_main), shape = 21, colour = "white") +
-  scale_fill_manual(values = c(BLUE, "grey55"), name = NULL) +
-  scale_size_continuous(range = c(1.2, 3.6), breaks = c(25, 50, 100), name = "Occupied 1\u00B0 cells") +
-  scale_x_continuous(labels = minus) +
-  labs(x = paste0("Regional niche \u2212 AquaMaps (", DEG, ")"), y = NULL, tag = "a") +
-  guides(fill = guide_legend(ncol = 1, order = 1), size = guide_legend(nrow = 1, order = 2)) +
-  theme_paper + theme(axis.text.y = element_text(face = "italic", size = 6.3),
-                      legend.position = "bottom", legend.box = "vertical",
-                      legend.margin = margin(0, 0, 0, 0), legend.spacing.y = unit(0.02, "cm"),
-                      plot.tag = element_text(face = "bold", size = 10))
-
-traits <- read.csv("data/processed/species_traits.csv")
-gt <- reg %>% group_by(group) %>%
-  summarise(T_aq = mean(temp_aquamaps_C), T_io = mean(temp_io_mean_C), .groups = "drop")
-src_groups <- unique(catch$group[catch$group != "Other marine fish (incl. sardine, tuna)"])
-src <- catch %>% filter(group != "Other marine fish (incl. sardine, tuna)") %>%
-  left_join(gt, by = "group") %>%
-  group_by(year) %>%
-  summarise(`AquaMaps (whole range)` = sum(T_aq * catch_t) / sum(catch_t),
-            `Regional niche` = sum(T_io * catch_t) / sum(catch_t), .groups = "drop") %>%
-  pivot_longer(-year, names_to = "source", values_to = "MTC") %>%
-  group_by(source) %>% mutate(anom = MTC - mean(MTC)) %>% ungroup()
-# panel c: anomalies standardized by the range of group preferences on each scale
-rng <- c(`AquaMaps (whole range)` = diff(range(gt$T_aq[gt$group %in% unique(src_groups)])),
-         `Regional niche` = diff(range(gt$T_io[gt$group %in% unique(src_groups)])))
-src <- src %>% mutate(std_anom = 100 * anom / rng[source])
-cat("Group ranges used for Fig. 5c:", round(rng, 3), "\n")
-
-p5b <- ggplot(src, aes(year, anom, colour = source)) +
-  geom_hline(yintercept = 0, colour = "grey70", linewidth = 0.3) +
-  geom_line(linewidth = 0.6) + geom_point(size = 1) +
-  scale_colour_manual(values = c(BLUE, "#e08214"), name = NULL) +
-  x_fy + scale_y_continuous(labels = minus) +
-  labs(x = NULL, y = paste0("MTC anomaly (", DEG, ")"), tag = "b") +
-  theme_paper + theme(legend.position = "top", legend.margin = margin(0, 0, -4, 0),
-                      plot.tag = element_text(face = "bold", size = 10))
-
-p5c <- ggplot(src, aes(year, std_anom, colour = source)) +
-  geom_hline(yintercept = 0, colour = "grey70", linewidth = 0.3) +
-  geom_line(linewidth = 0.6) + geom_point(size = 1) +
-  scale_colour_manual(values = c(BLUE, "#e08214"), guide = "none") +
-  x_fy + scale_y_continuous(labels = minus) +
-  labs(x = "Fiscal year", y = "Anomaly (% of group range)", tag = "c") +
-  theme_paper + theme(plot.tag = element_text(face = "bold", size = 10))
-
-draw5 <- function() {
-  grid.newpage()
-  pushViewport(viewport(layout = grid.layout(2, 2, widths = unit(c(0.5, 0.5), "npc"))))
-  print(p5a, vp = viewport(layout.pos.row = 1:2, layout.pos.col = 1))
-  print(p5b, vp = viewport(layout.pos.row = 1, layout.pos.col = 2))
-  print(p5c, vp = viewport(layout.pos.row = 2, layout.pos.col = 2))
-}
-png(file.path(out_dir, "Fig5.png"), width = W_FULL, height = 5.2, units = "in", res = 300, bg = "white", type = "cairo")
-draw5(); invisible(dev.off())
-cairo_pdf(file.path(out_dir, "Fig5.pdf"), width = W_FULL, height = 5.2, bg = "white")
-draw5(); invisible(dev.off())
+# ---- Fig. 5 -----------------------------------------------------
+# Fig. 5 is drawn by script 22 (revised version with a panel showing
+# the bootstrap intervals of the regional niches from script 15).
 
 # ---- Fig. 6: indicators with change points ----------------------
 ind <- read.csv("data/processed/indicators_annual.csv")

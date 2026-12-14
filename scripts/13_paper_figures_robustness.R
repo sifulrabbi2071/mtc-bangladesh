@@ -3,7 +3,7 @@
 # MTC paper - publication versions of the figures from scripts
 # 10-12, in the same style as 09_paper_figures.R.
 #
-#   Fig. 6  Power of the MTC analysis to detect a warming signal
+#   (Fig. 6, the power analysis, is drawn by script 22.)
 #   Fig. 7  (a) MTC from national, FAO and Sea Around Us data
 #           (b) Sea catfish catch in the three databases
 #   Fig. S1 MTC trend under uncertainty in the representative
@@ -11,12 +11,11 @@
 # (Figure numbers follow the Regional Studies in Marine Science
 #  version of the manuscript; PNG and PDF versions are saved.)
 #
-# Input : outputs/tables/power_simulation.csv
-#         outputs/tables/independent_mtc_annual.csv
+# Input : outputs/tables/independent_mtc_annual.csv
 #         outputs/tables/species_mc_runs.csv
 #         data/processed/marine_catch_long.csv
 #         data/raw/sau_eez50_bangladesh.csv
-# Output: outputs/figures/paper/Fig6, Fig7 and FigS1 (PNG and PDF)
+# Output: outputs/figures/paper/Fig7 and FigS1 (PNG and PDF)
 #
 # How to run: run scripts 10-12 first, then open this file and
 # click "Source".
@@ -52,40 +51,9 @@ x_fy <- scale_x_continuous(breaks = seq(2002, 2024, 4), labels = fy_labels,
                            limits = c(2002, 2024.3),
                            expand = expansion(mult = c(0.01, 0.02)))
 
-# ---- Fig. 7: power analysis -----------------------------------
-pw <- read.csv("outputs/tables/power_simulation.csv") %>%
-  filter(true_scale == "AquaMaps") %>%
-  select(break_2012, target_C_per_decade,
-         `AquaMaps MTC|MK`           = power_AquaMaps_MTC,
-         `Regional-niche MTC|MK`     = power_Regional_MTC,
-         `AquaMaps MTC|ST`           = power_stepmodel_AquaMaps,
-         `Regional-niche MTC|ST`     = power_stepmodel_Regional) %>%
-  pivot_longer(-c(break_2012, target_C_per_decade), names_to = "k", values_to = "power") %>%
-  separate(k, c("measured", "test"), sep = "\\|") %>%
-  mutate(test = factor(ifelse(test == "MK", "Mann\u2013Kendall test", "Step + trend model"),
-                       levels = c("Mann\u2013Kendall test", "Step + trend model"))) %>%
-  mutate(panel = ifelse(break_2012, "b  Observed 2012\u201313 break added",
-                        "a  No break"),
-         panel = factor(panel, levels = c("a  No break",
-                                          "b  Observed 2012\u201313 break added")))
-
-fig7 <- ggplot(pw, aes(target_C_per_decade, power, colour = measured, linetype = test,
-                       shape = measured)) +
-  geom_hline(yintercept = 80, linetype = "dotted", colour = "grey55", linewidth = 0.4) +
-  geom_vline(xintercept = SST_TREND, linetype = "dashed", colour = "grey55", linewidth = 0.4) +
-  geom_line(linewidth = 0.6) + geom_point(size = 1.6) +
-  facet_wrap(~ panel, nrow = 1) +
-  scale_colour_manual(values = c(BLUE, ORANGE), name = "Signal measured with") +
-  scale_shape_manual(values = c(16, 17), name = "Signal measured with") +
-  scale_linetype_manual(values = c("solid", "22"), name = "Test") +
-  scale_x_continuous(breaks = c(0, 0.05, 0.10, 0.15, 0.20)) +
-  scale_y_continuous(limits = c(0, 100), breaks = seq(0, 100, 20)) +
-  labs(x = "Simulated warming-driven trend in the MTC (\u00B0C per decade)",
-       y = "Power (% of simulated series\nwith a significant increase)") +
-  theme_paper + theme(legend.position = "bottom", legend.box = "vertical",
-                      legend.margin = margin(0, 0, 0, 0), legend.spacing.y = unit(0.05, "cm"))
-ggsave(file.path(out_dir, "Fig6.png"), fig7, width = W_FULL, height = 3.6, dpi = 300, bg = "white")
-ggsave(file.path(out_dir, "Fig6.pdf"), fig7, width = W_FULL, height = 3.6, device = cairo_pdf, bg = "white")
+# ---- Power figure ---------------------------------------------------
+# The power figure of the paper (Fig. 6) is drawn by script 22 from the
+# extended simulation of script 17.
 
 # ---- Fig. 8: national, FAO and Sea Around Us data --------------
 mt <- read.csv("outputs/tables/independent_mtc_annual.csv") %>%
