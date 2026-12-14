@@ -4,18 +4,18 @@ Code and data for the manuscript:
 
 > Rabbi, M.S.I., Parven, A. *Is the catch warming at the tropical edge? Mean temperature of the catch in Bangladesh marine fisheries, 2002–2025.* Submitted to *Regional Studies in Marine Science*.
 
-The R scripts in this repository reproduce every table and figure in the manuscript and its Supplementary Material from the input data.
+The R scripts in this repository (and one Python script for the workflow diagram, Fig. 1) reproduce every table and figure in the manuscript and its Supplementary Material from the input data. Version 1.1.0 adds the analyses of the journal revision (scripts 16–23).
 
 ## Abstract
 
-The mean temperature of the catch (MTC) is widely used to detect ocean-warming effects on fisheries, but its reliability in tropical fisheries with coarse catch statistics is poorly known. We calculated the MTC of the Bangladesh marine catch for 2002–03 to 2024–25 from national statistics for eight species groups, using whole-range (AquaMaps) and regional (northern Indian Ocean) thermal preferences. We tested for trends and breaks, audited the yearbooks, simulated power and compared the series with Food and Agriculture Organization (FAO) and Sea Around Us data. Shelf sea surface temperature rose by 0.11 °C per decade, whereas the AquaMaps-based MTC fell by 0.28 °C per decade. The decline occurred mainly in two breaks, after 2011–12 and 2014–15; the first coincided with simultaneous falls in several warm-water groups and unexplained changes in the yearbooks. The decline depended jointly on hilsa and Bombay duck, whose whole-range preferences, 3–7 °C below their regional values, inflated its size in °C. Regional preferences differed among groups by only 0.28 °C, less than their sampling uncertainty, and could not rank the groups reliably. With both breaks allowed for, no trend remained, but its confidence interval included rises at the rate of shelf warming, and with the breaks present a conventional trend test would have missed even a strong warming signal. Both international databases contained the same fall in sea catfish catch and the same low MTC in 2012–13, offering no independent check. Group-level catch statistics therefore cannot provide an informative test of warming in this fishery.
+The mean temperature of the catch (MTC) is widely used to detect warming effects on fisheries, but its reliability in coarsely reported tropical fisheries is poorly known. We calculated the MTC of the Bangladesh marine catch for 2002–03 to 2024–25 from national statistics for eight species groups, using whole-range (AquaMaps) and regional (northern Indian Ocean) thermal preferences. We tested for trends and breaks, audited the yearbooks, simulated power and compared the series with Food and Agriculture Organization and Sea Around Us data. Shelf sea surface temperature rose by 0.11 °C per decade, whereas the AquaMaps-based MTC fell by 0.28 °C per decade. The decline occurred mainly in two breaks, after 2011–12 and 2014–15; the first coincided with unexplained yearbook changes. The decline depended jointly on hilsa and Bombay duck, whose whole-range preferences, 3–7 °C below their regional values, inflated its size in °C. Regional preferences of the groups spanned only 0.28 °C, within their sampling uncertainty. With both breaks modeled, the remaining trend was +0.02 °C per decade (95% confidence interval −0.10 to +0.15), including the shelf warming rate. In simulations with both breaks, a conventional trend test never detected rises of 0.11 and 0.19 °C per decade, and a model given the true break dates detected them in 49% and 88% of series. Both international databases showed the same sea catfish fall, offering no independent check. These group-level statistics therefore provide neither a robust test of a warming-related shift in catch composition nor evidence that no biological response occurred.
 
 ## Repository structure
 
 ```
 mtc-bangladesh/
 ├── mtc-bangladesh.Rproj      RStudio project file (open this first)
-├── scripts/                  R scripts 00–15 (run in numerical order)
+├── scripts/                  R scripts 00–23 (run in numerical order) and fig1_workflow.py
 ├── data/
 │   ├── raw/                  input data (see "Data sources" below)
 │   └── processed/            intermediate files created by the scripts
@@ -34,14 +34,23 @@ mtc-bangladesh/
 | 06_sst_link.R | Shelf SST and its relationship with the MTC |
 | 07_fishing_signal.R | Fishing-related indicators (MML, MVC, shares) |
 | 08_paper_tables.R | Tables 1–3 of the manuscript |
-| 09_paper_figures.R | Figures 2–5 and supplementary figures S2–S3 |
+| 09_paper_figures.R | Figures 2–4 and supplementary figures S2–S3 |
 | 10_species_uncertainty.R | Monte Carlo analysis of representative species |
-| 11_power_simulation.R | Power simulation |
+| 11_power_simulation.R | Power simulation of the original submission (superseded by script 17) |
 | 12_independent_data.R | Comparison with FAO FishStat and Sea Around Us |
-| 13_paper_figures_robustness.R | Figures 6–7 and supplementary figure S1 |
+| 13_paper_figures_robustness.R | Figure 7 and supplementary figure S1 |
 | 14_revision_analyses.R | Break-point, autocorrelation-corrected and sensitivity analyses |
 | 15_second_review.R | Regional-niche bootstrap, two-step model, decomposition from 2009–10 |
-| 00_run_all.R | Runs scripts 01–15 in order |
+| 16_breaks_uncertainty.R | Remaining trend under 28 break configurations (model averaging), parametric bootstrap of break selection, error structures (REML) |
+| 17_power_extended.R | Extended power simulation: two breaks, uncertain break dates, AR(1) noise, three tests, minimum detectable trend |
+| 18_regional_niche_sensitivity.R | Regional niches for alternative spatial domains and seasons |
+| 19_aggregation_bounds.R | Unidentified catch ("other marine fish") and changes in composition within groups |
+| 20_database_harmonized.R | Sea Around Us harmonized with the national groups; assignment of calendar to fiscal years |
+| 21_sst_map.R | Map of the SST cells and the Bangladesh EEZ (Fig. S4) |
+| 22_revision_figures.R | Figures 5 and 6 |
+| 23_species_presence.R | Evidence of presence in Bangladesh for the representative species |
+| fig1_workflow.py | Figure 1 (workflow diagram; Python, matplotlib) |
+| 00_run_all.R | Runs scripts 01–23 in order |
 
 ## How to reproduce the results
 
@@ -51,7 +60,8 @@ mtc-bangladesh/
 
    ```r
    install.packages(c("dplyr", "tidyr", "ggplot2", "readxl", "rfishbase", "trend", "nlme",
-                      "strucchange", "modifiedmk", "fishstat", "scales", "jsonlite"))
+                      "strucchange", "modifiedmk", "fishstat", "scales", "jsonlite",
+                      "sf", "maps", "mapdata"))
    ```
 
 4. Run the whole analysis:
@@ -60,7 +70,7 @@ mtc-bangladesh/
    source("scripts/00_run_all.R")
    ```
 
-An internet connection is needed because scripts 02 and 07 query FishBase and SeaLifeBase through rfishbase (data release 26.06). Random-number seeds are fixed, and a full run (about 5–10 minutes) reproduces every file in `outputs/tables` exactly.
+An internet connection is needed because scripts 02 and 07 query FishBase and SeaLifeBase through rfishbase (data release 26.06). Random-number seeds are fixed, and a full run (about 1 hour, most of it for the power simulation of script 17) reproduces every file in `outputs/tables`. Fig. 1 is drawn with `python scripts/fig1_workflow.py` (requires matplotlib).
 
 ## Data sources
 
@@ -73,6 +83,8 @@ An internet connection is needed because scripts 02 and 07 query FishBase and Se
 | `data/raw/hadisst_io_2010_2019.csv`, `hadisst_bd_2000_2025.csv` | HadISST sea surface temperature (Met Office Hadley Centre; Rayner et al., 2003), extracted through NOAA ERDDAP |
 | `data/raw/sau_eez50_bangladesh.csv` | Sea Around Us catch reconstruction for the Bangladesh EEZ, data version 50.1 (https://www.seaaroundus.org), downloaded 2 November 2026 |
 | FAO capture production | Retrieved by script 12 with the R package fishstat (version 2026.1.0.0) |
+| `data/raw/bangladesh_eez_marineregions.geojson` | Bangladesh Exclusive Economic Zone (MRGID 8481), Maritime Boundaries Geodatabase version 12 (Flanders Marine Institute, 2023; https://www.marineregions.org; CC BY 4.0), downloaded 14 December 2026 |
+| `data/raw/species_country_records.csv` | Country records for Bangladesh and importance to fisheries of the 27 representative species, from the FishBase and SeaLifeBase species and country tables (version 25.04), checked against the FishBase website on 14 December 2026 |
 
 Third-party data are included only to make the analysis reproducible. They remain subject to the terms and citation requirements of their original providers; please cite the original sources when reusing them.
 

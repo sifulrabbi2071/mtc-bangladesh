@@ -1,0 +1,1945 @@
+"true_scale","breaks","noise","signal","n","reachable","measured","test","dir","x","pct","ci_low","ci_high","pct_reachable"
+"AquaMaps","none","block",0,500,500,"AquaMaps MTC","Mann-Kendall","pos",21,4.2,2.763,6.335,100
+"AquaMaps","none","block",0,500,500,"AquaMaps MTC","Mann-Kendall","neg",8,1.6,0.813,3.125,100
+"AquaMaps","none","block",0,500,500,"AquaMaps MTC","BP + GLS","pos",5,1,0.428,2.319,100
+"AquaMaps","none","block",0,500,500,"AquaMaps MTC","BP + GLS","neg",7,1.4,0.68,2.861,100
+"AquaMaps","none","block",0,500,500,"AquaMaps MTC","Known breaks + GLS","pos",17,3.4,2.133,5.377,100
+"AquaMaps","none","block",0,500,500,"AquaMaps MTC","Known breaks + GLS","neg",15,3,1.826,4.89,100
+"AquaMaps","none","block",0,500,500,"Regional MTC","Mann-Kendall","pos",24,4.8,3.246,7.043,100
+"AquaMaps","none","block",0,500,500,"Regional MTC","Mann-Kendall","neg",20,4,2.604,6.097,100
+"AquaMaps","none","block",0,500,500,"Regional MTC","BP + GLS","pos",3,0.6,0.204,1.749,100
+"AquaMaps","none","block",0,500,500,"Regional MTC","BP + GLS","neg",3,0.6,0.204,1.749,100
+"AquaMaps","none","block",0,500,500,"Regional MTC","Known breaks + GLS","pos",12,2.4,1.378,4.148,100
+"AquaMaps","none","block",0,500,500,"Regional MTC","Known breaks + GLS","neg",12,2.4,1.378,4.148,100
+"AquaMaps","first","block",0,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","first","block",0,500,500,"AquaMaps MTC","Mann-Kendall","neg",499,99.8,98.876,99.965,100
+"AquaMaps","first","block",0,500,500,"AquaMaps MTC","BP + GLS","pos",7,1.4,0.68,2.861,100
+"AquaMaps","first","block",0,500,500,"AquaMaps MTC","BP + GLS","neg",15,3,1.826,4.89,100
+"AquaMaps","first","block",0,500,500,"AquaMaps MTC","Known breaks + GLS","pos",15,3,1.826,4.89,100
+"AquaMaps","first","block",0,500,500,"AquaMaps MTC","Known breaks + GLS","neg",23,4.6,3.084,6.808,100
+"AquaMaps","first","block",0,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","first","block",0,500,500,"Regional MTC","Mann-Kendall","neg",497,99.4,98.251,99.796,100
+"AquaMaps","first","block",0,500,500,"Regional MTC","BP + GLS","pos",3,0.6,0.204,1.749,100
+"AquaMaps","first","block",0,500,500,"Regional MTC","BP + GLS","neg",8,1.6,0.813,3.125,100
+"AquaMaps","first","block",0,500,500,"Regional MTC","Known breaks + GLS","pos",9,1.8,0.95,3.385,100
+"AquaMaps","first","block",0,500,500,"Regional MTC","Known breaks + GLS","neg",14,2.8,1.675,4.645,100
+"AquaMaps","both_fixed","block",0,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0,500,500,"AquaMaps MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_fixed","block",0,500,500,"AquaMaps MTC","BP + GLS","pos",10,2,1.09,3.642,100
+"AquaMaps","both_fixed","block",0,500,500,"AquaMaps MTC","BP + GLS","neg",15,3,1.826,4.89,100
+"AquaMaps","both_fixed","block",0,500,500,"AquaMaps MTC","Known breaks + GLS","pos",14,2.8,1.675,4.645,100
+"AquaMaps","both_fixed","block",0,500,500,"AquaMaps MTC","Known breaks + GLS","neg",22,4.4,2.923,6.572,100
+"AquaMaps","both_fixed","block",0,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0,500,500,"Regional MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_fixed","block",0,500,500,"Regional MTC","BP + GLS","pos",3,0.6,0.204,1.749,100
+"AquaMaps","both_fixed","block",0,500,500,"Regional MTC","BP + GLS","neg",16,3.2,1.979,5.135,100
+"AquaMaps","both_fixed","block",0,500,500,"Regional MTC","Known breaks + GLS","pos",7,1.4,0.68,2.861,100
+"AquaMaps","both_fixed","block",0,500,500,"Regional MTC","Known breaks + GLS","neg",7,1.4,0.68,2.861,100
+"AquaMaps","both_random","block",0,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","block",0,500,500,"AquaMaps MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_random","block",0,500,500,"AquaMaps MTC","BP + GLS","pos",11,2.2,1.233,3.896,100
+"AquaMaps","both_random","block",0,500,500,"AquaMaps MTC","BP + GLS","neg",22,4.4,2.923,6.572,100
+"AquaMaps","both_random","block",0,500,500,"AquaMaps MTC","Known breaks + GLS","pos",19,3.8,2.446,5.859,100
+"AquaMaps","both_random","block",0,500,500,"AquaMaps MTC","Known breaks + GLS","neg",19,3.8,2.446,5.859,100
+"AquaMaps","both_random","block",0,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","block",0,500,500,"Regional MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_random","block",0,500,500,"Regional MTC","BP + GLS","pos",7,1.4,0.68,2.861,100
+"AquaMaps","both_random","block",0,500,500,"Regional MTC","BP + GLS","neg",19,3.8,2.446,5.859,100
+"AquaMaps","both_random","block",0,500,500,"Regional MTC","Known breaks + GLS","pos",20,4,2.604,6.097,100
+"AquaMaps","both_random","block",0,500,500,"Regional MTC","Known breaks + GLS","neg",19,3.8,2.446,5.859,100
+"AquaMaps","both_random","AR1_0",0,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0,500,500,"AquaMaps MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_random","AR1_0",0,500,500,"AquaMaps MTC","BP + GLS","pos",6,1.2,0.551,2.593,100
+"AquaMaps","both_random","AR1_0",0,500,500,"AquaMaps MTC","BP + GLS","neg",28,5.6,3.903,7.975,100
+"AquaMaps","both_random","AR1_0",0,500,500,"AquaMaps MTC","Known breaks + GLS","pos",23,4.6,3.084,6.808,100
+"AquaMaps","both_random","AR1_0",0,500,500,"AquaMaps MTC","Known breaks + GLS","neg",19,3.8,2.446,5.859,100
+"AquaMaps","both_random","AR1_0",0,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0,500,500,"Regional MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_random","AR1_0",0,500,500,"Regional MTC","BP + GLS","pos",9,1.8,0.95,3.385,100
+"AquaMaps","both_random","AR1_0",0,500,500,"Regional MTC","BP + GLS","neg",31,6.2,4.402,8.666,100
+"AquaMaps","both_random","AR1_0",0,500,500,"Regional MTC","Known breaks + GLS","pos",23,4.6,3.084,6.808,100
+"AquaMaps","both_random","AR1_0",0,500,500,"Regional MTC","Known breaks + GLS","neg",21,4.2,2.763,6.335,100
+"AquaMaps","both_random","AR1_0.3",0,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0,500,500,"AquaMaps MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_random","AR1_0.3",0,500,500,"AquaMaps MTC","BP + GLS","pos",9,1.8,0.95,3.385,100
+"AquaMaps","both_random","AR1_0.3",0,500,500,"AquaMaps MTC","BP + GLS","neg",14,2.8,1.675,4.645,100
+"AquaMaps","both_random","AR1_0.3",0,500,500,"AquaMaps MTC","Known breaks + GLS","pos",25,5,3.409,7.277,100
+"AquaMaps","both_random","AR1_0.3",0,500,500,"AquaMaps MTC","Known breaks + GLS","neg",28,5.6,3.903,7.975,100
+"AquaMaps","both_random","AR1_0.3",0,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0,500,500,"Regional MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_random","AR1_0.3",0,500,500,"Regional MTC","BP + GLS","pos",5,1,0.428,2.319,100
+"AquaMaps","both_random","AR1_0.3",0,500,500,"Regional MTC","BP + GLS","neg",25,5,3.409,7.277,100
+"AquaMaps","both_random","AR1_0.3",0,500,500,"Regional MTC","Known breaks + GLS","pos",23,4.6,3.084,6.808,100
+"AquaMaps","both_random","AR1_0.3",0,500,500,"Regional MTC","Known breaks + GLS","neg",21,4.2,2.763,6.335,100
+"AquaMaps","both_random","AR1_0.6",0,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0,500,500,"AquaMaps MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_random","AR1_0.6",0,500,500,"AquaMaps MTC","BP + GLS","pos",6,1.2,0.551,2.593,100
+"AquaMaps","both_random","AR1_0.6",0,500,500,"AquaMaps MTC","BP + GLS","neg",14,2.8,1.675,4.645,100
+"AquaMaps","both_random","AR1_0.6",0,500,500,"AquaMaps MTC","Known breaks + GLS","pos",24,4.8,3.246,7.043,100
+"AquaMaps","both_random","AR1_0.6",0,500,500,"AquaMaps MTC","Known breaks + GLS","neg",17,3.4,2.133,5.377,100
+"AquaMaps","both_random","AR1_0.6",0,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0,500,500,"Regional MTC","Mann-Kendall","neg",499,99.8,98.876,99.965,100
+"AquaMaps","both_random","AR1_0.6",0,500,500,"Regional MTC","BP + GLS","pos",6,1.2,0.551,2.593,100
+"AquaMaps","both_random","AR1_0.6",0,500,500,"Regional MTC","BP + GLS","neg",22,4.4,2.923,6.572,100
+"AquaMaps","both_random","AR1_0.6",0,500,500,"Regional MTC","Known breaks + GLS","pos",23,4.6,3.084,6.808,100
+"AquaMaps","both_random","AR1_0.6",0,500,500,"Regional MTC","Known breaks + GLS","neg",23,4.6,3.084,6.808,100
+"Regional","none","block",0,500,500,"AquaMaps MTC","Mann-Kendall","pos",16,3.2,1.979,5.135,100
+"Regional","none","block",0,500,500,"AquaMaps MTC","Mann-Kendall","neg",15,3,1.826,4.89,100
+"Regional","none","block",0,500,500,"AquaMaps MTC","BP + GLS","pos",6,1.2,0.551,2.593,100
+"Regional","none","block",0,500,500,"AquaMaps MTC","BP + GLS","neg",10,2,1.09,3.642,100
+"Regional","none","block",0,500,500,"AquaMaps MTC","Known breaks + GLS","pos",13,2.6,1.526,4.397,100
+"Regional","none","block",0,500,500,"AquaMaps MTC","Known breaks + GLS","neg",14,2.8,1.675,4.645,100
+"Regional","none","block",0,500,500,"Regional MTC","Mann-Kendall","pos",24,4.8,3.246,7.043,100
+"Regional","none","block",0,500,500,"Regional MTC","Mann-Kendall","neg",20,4,2.604,6.097,100
+"Regional","none","block",0,500,500,"Regional MTC","BP + GLS","pos",4,0.8,0.312,2.039,100
+"Regional","none","block",0,500,500,"Regional MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"Regional","none","block",0,500,500,"Regional MTC","Known breaks + GLS","pos",14,2.8,1.675,4.645,100
+"Regional","none","block",0,500,500,"Regional MTC","Known breaks + GLS","neg",14,2.8,1.675,4.645,100
+"Regional","both_random","block",0,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"Regional","both_random","block",0,500,500,"AquaMaps MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"Regional","both_random","block",0,500,500,"AquaMaps MTC","BP + GLS","pos",10,2,1.09,3.642,100
+"Regional","both_random","block",0,500,500,"AquaMaps MTC","BP + GLS","neg",20,4,2.604,6.097,100
+"Regional","both_random","block",0,500,500,"AquaMaps MTC","Known breaks + GLS","pos",18,3.6,2.289,5.618,100
+"Regional","both_random","block",0,500,500,"AquaMaps MTC","Known breaks + GLS","neg",19,3.8,2.446,5.859,100
+"Regional","both_random","block",0,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"Regional","both_random","block",0,500,500,"Regional MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"Regional","both_random","block",0,500,500,"Regional MTC","BP + GLS","pos",4,0.8,0.312,2.039,100
+"Regional","both_random","block",0,500,500,"Regional MTC","BP + GLS","neg",22,4.4,2.923,6.572,100
+"Regional","both_random","block",0,500,500,"Regional MTC","Known breaks + GLS","pos",14,2.8,1.675,4.645,100
+"Regional","both_random","block",0,500,500,"Regional MTC","Known breaks + GLS","neg",14,2.8,1.675,4.645,100
+"AquaMaps","none","block",0.02,500,500,"AquaMaps MTC","Mann-Kendall","pos",123,24.6,21.028,28.559,100
+"AquaMaps","none","block",0.02,500,500,"AquaMaps MTC","Mann-Kendall","neg",1,0.2,0.035,1.124,100
+"AquaMaps","none","block",0.02,500,500,"AquaMaps MTC","BP + GLS","pos",15,3,1.826,4.89,100
+"AquaMaps","none","block",0.02,500,500,"AquaMaps MTC","BP + GLS","neg",11,2.2,1.233,3.896,100
+"AquaMaps","none","block",0.02,500,500,"AquaMaps MTC","Known breaks + GLS","pos",97,19.4,16.173,23.094,100
+"AquaMaps","none","block",0.02,500,500,"AquaMaps MTC","Known breaks + GLS","neg",3,0.6,0.204,1.749,100
+"AquaMaps","none","block",0.02,500,500,"Regional MTC","Mann-Kendall","pos",80,16,13.048,19.471,100
+"AquaMaps","none","block",0.02,500,500,"Regional MTC","Mann-Kendall","neg",4,0.8,0.312,2.039,100
+"AquaMaps","none","block",0.02,500,500,"Regional MTC","BP + GLS","pos",6,1.2,0.551,2.593,100
+"AquaMaps","none","block",0.02,500,500,"Regional MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.02,500,500,"Regional MTC","Known breaks + GLS","pos",37,7.4,5.416,10.034,100
+"AquaMaps","none","block",0.02,500,500,"Regional MTC","Known breaks + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","first","block",0.02,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","first","block",0.02,500,500,"AquaMaps MTC","Mann-Kendall","neg",481,96.2,94.141,97.554,100
+"AquaMaps","first","block",0.02,500,500,"AquaMaps MTC","BP + GLS","pos",13,2.6,1.526,4.397,100
+"AquaMaps","first","block",0.02,500,500,"AquaMaps MTC","BP + GLS","neg",8,1.6,0.813,3.125,100
+"AquaMaps","first","block",0.02,500,500,"AquaMaps MTC","Known breaks + GLS","pos",36,7.2,5.246,9.807,100
+"AquaMaps","first","block",0.02,500,500,"AquaMaps MTC","Known breaks + GLS","neg",3,0.6,0.204,1.749,100
+"AquaMaps","first","block",0.02,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","first","block",0.02,500,500,"Regional MTC","Mann-Kendall","neg",491,98.2,96.615,99.05,100
+"AquaMaps","first","block",0.02,500,500,"Regional MTC","BP + GLS","pos",8,1.6,0.813,3.125,100
+"AquaMaps","first","block",0.02,500,500,"Regional MTC","BP + GLS","neg",3,0.6,0.204,1.749,100
+"AquaMaps","first","block",0.02,500,500,"Regional MTC","Known breaks + GLS","pos",19,3.8,2.446,5.859,100
+"AquaMaps","first","block",0.02,500,500,"Regional MTC","Known breaks + GLS","neg",6,1.2,0.551,2.593,100
+"AquaMaps","both_fixed","block",0.02,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.02,500,500,"AquaMaps MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_fixed","block",0.02,500,500,"AquaMaps MTC","BP + GLS","pos",20,4,2.604,6.097,100
+"AquaMaps","both_fixed","block",0.02,500,500,"AquaMaps MTC","BP + GLS","neg",11,2.2,1.233,3.896,100
+"AquaMaps","both_fixed","block",0.02,500,500,"AquaMaps MTC","Known breaks + GLS","pos",48,9.6,7.317,12.499,100
+"AquaMaps","both_fixed","block",0.02,500,500,"AquaMaps MTC","Known breaks + GLS","neg",8,1.6,0.813,3.125,100
+"AquaMaps","both_fixed","block",0.02,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.02,500,500,"Regional MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_fixed","block",0.02,500,500,"Regional MTC","BP + GLS","pos",7,1.4,0.68,2.861,100
+"AquaMaps","both_fixed","block",0.02,500,500,"Regional MTC","BP + GLS","neg",11,2.2,1.233,3.896,100
+"AquaMaps","both_fixed","block",0.02,500,500,"Regional MTC","Known breaks + GLS","pos",15,3,1.826,4.89,100
+"AquaMaps","both_fixed","block",0.02,500,500,"Regional MTC","Known breaks + GLS","neg",6,1.2,0.551,2.593,100
+"AquaMaps","both_random","block",0.02,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.02,500,500,"AquaMaps MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_random","block",0.02,500,500,"AquaMaps MTC","BP + GLS","pos",19,3.8,2.446,5.859,100
+"AquaMaps","both_random","block",0.02,500,500,"AquaMaps MTC","BP + GLS","neg",16,3.2,1.979,5.135,100
+"AquaMaps","both_random","block",0.02,500,500,"AquaMaps MTC","Known breaks + GLS","pos",44,8.8,6.621,11.608,100
+"AquaMaps","both_random","block",0.02,500,500,"AquaMaps MTC","Known breaks + GLS","neg",5,1,0.428,2.319,100
+"AquaMaps","both_random","block",0.02,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.02,500,500,"Regional MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_random","block",0.02,500,500,"Regional MTC","BP + GLS","pos",9,1.8,0.95,3.385,100
+"AquaMaps","both_random","block",0.02,500,500,"Regional MTC","BP + GLS","neg",15,3,1.826,4.89,100
+"AquaMaps","both_random","block",0.02,500,500,"Regional MTC","Known breaks + GLS","pos",31,6.2,4.402,8.666,100
+"AquaMaps","both_random","block",0.02,500,500,"Regional MTC","Known breaks + GLS","neg",23,4.6,3.084,6.808,100
+"AquaMaps","both_random","AR1_0",0.02,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.02,500,500,"AquaMaps MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_random","AR1_0",0.02,500,500,"AquaMaps MTC","BP + GLS","pos",15,3,1.826,4.89,100
+"AquaMaps","both_random","AR1_0",0.02,500,500,"AquaMaps MTC","BP + GLS","neg",13,2.6,1.526,4.397,100
+"AquaMaps","both_random","AR1_0",0.02,500,500,"AquaMaps MTC","Known breaks + GLS","pos",45,9,6.794,11.831,100
+"AquaMaps","both_random","AR1_0",0.02,500,500,"AquaMaps MTC","Known breaks + GLS","neg",12,2.4,1.378,4.148,100
+"AquaMaps","both_random","AR1_0",0.02,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.02,500,500,"Regional MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_random","AR1_0",0.02,500,500,"Regional MTC","BP + GLS","pos",7,1.4,0.68,2.861,100
+"AquaMaps","both_random","AR1_0",0.02,500,500,"Regional MTC","BP + GLS","neg",21,4.2,2.763,6.335,100
+"AquaMaps","both_random","AR1_0",0.02,500,500,"Regional MTC","Known breaks + GLS","pos",27,5.4,3.737,7.743,100
+"AquaMaps","both_random","AR1_0",0.02,500,500,"Regional MTC","Known breaks + GLS","neg",13,2.6,1.526,4.397,100
+"AquaMaps","both_random","AR1_0.3",0.02,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.02,500,500,"AquaMaps MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_random","AR1_0.3",0.02,500,500,"AquaMaps MTC","BP + GLS","pos",18,3.6,2.289,5.618,100
+"AquaMaps","both_random","AR1_0.3",0.02,500,500,"AquaMaps MTC","BP + GLS","neg",8,1.6,0.813,3.125,100
+"AquaMaps","both_random","AR1_0.3",0.02,500,500,"AquaMaps MTC","Known breaks + GLS","pos",33,6.6,4.738,9.124,100
+"AquaMaps","both_random","AR1_0.3",0.02,500,500,"AquaMaps MTC","Known breaks + GLS","neg",7,1.4,0.68,2.861,100
+"AquaMaps","both_random","AR1_0.3",0.02,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.02,500,500,"Regional MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_random","AR1_0.3",0.02,500,500,"Regional MTC","BP + GLS","pos",6,1.2,0.551,2.593,100
+"AquaMaps","both_random","AR1_0.3",0.02,500,500,"Regional MTC","BP + GLS","neg",14,2.8,1.675,4.645,100
+"AquaMaps","both_random","AR1_0.3",0.02,500,500,"Regional MTC","Known breaks + GLS","pos",29,5.8,4.068,8.206,100
+"AquaMaps","both_random","AR1_0.3",0.02,500,500,"Regional MTC","Known breaks + GLS","neg",12,2.4,1.378,4.148,100
+"AquaMaps","both_random","AR1_0.6",0.02,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.02,500,500,"AquaMaps MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_random","AR1_0.6",0.02,500,500,"AquaMaps MTC","BP + GLS","pos",12,2.4,1.378,4.148,100
+"AquaMaps","both_random","AR1_0.6",0.02,500,500,"AquaMaps MTC","BP + GLS","neg",9,1.8,0.95,3.385,100
+"AquaMaps","both_random","AR1_0.6",0.02,500,500,"AquaMaps MTC","Known breaks + GLS","pos",32,6.4,4.57,8.895,100
+"AquaMaps","both_random","AR1_0.6",0.02,500,500,"AquaMaps MTC","Known breaks + GLS","neg",11,2.2,1.233,3.896,100
+"AquaMaps","both_random","AR1_0.6",0.02,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.02,500,500,"Regional MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_random","AR1_0.6",0.02,500,500,"Regional MTC","BP + GLS","pos",13,2.6,1.526,4.397,100
+"AquaMaps","both_random","AR1_0.6",0.02,500,500,"Regional MTC","BP + GLS","neg",19,3.8,2.446,5.859,100
+"AquaMaps","both_random","AR1_0.6",0.02,500,500,"Regional MTC","Known breaks + GLS","pos",29,5.8,4.068,8.206,100
+"AquaMaps","both_random","AR1_0.6",0.02,500,500,"Regional MTC","Known breaks + GLS","neg",18,3.6,2.289,5.618,100
+"Regional","none","block",0.02,500,500,"AquaMaps MTC","Mann-Kendall","pos",500,100,99.238,100,100
+"Regional","none","block",0.02,500,500,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"Regional","none","block",0.02,500,500,"AquaMaps MTC","BP + GLS","pos",317,63.4,59.09,67.505,100
+"Regional","none","block",0.02,500,500,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,100
+"Regional","none","block",0.02,500,500,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,100
+"Regional","none","block",0.02,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"Regional","none","block",0.02,500,500,"Regional MTC","Mann-Kendall","pos",500,100,99.238,100,100
+"Regional","none","block",0.02,500,500,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"Regional","none","block",0.02,500,500,"Regional MTC","BP + GLS","pos",275,55,50.618,59.306,100
+"Regional","none","block",0.02,500,500,"Regional MTC","BP + GLS","neg",0,0,0,0.762,100
+"Regional","none","block",0.02,500,500,"Regional MTC","Known breaks + GLS","pos",500,100,99.238,100,100
+"Regional","none","block",0.02,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"Regional","both_random","block",0.02,500,500,"AquaMaps MTC","Mann-Kendall","pos",499,99.8,98.876,99.965,100
+"Regional","both_random","block",0.02,500,500,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"Regional","both_random","block",0.02,500,500,"AquaMaps MTC","BP + GLS","pos",181,36.2,32.108,40.503,100
+"Regional","both_random","block",0.02,500,500,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,100
+"Regional","both_random","block",0.02,500,500,"AquaMaps MTC","Known breaks + GLS","pos",499,99.8,98.876,99.965,100
+"Regional","both_random","block",0.02,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"Regional","both_random","block",0.02,500,500,"Regional MTC","Mann-Kendall","pos",135,27,23.295,31.056,100
+"Regional","both_random","block",0.02,500,500,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"Regional","both_random","block",0.02,500,500,"Regional MTC","BP + GLS","pos",128,25.6,21.971,29.601,100
+"Regional","both_random","block",0.02,500,500,"Regional MTC","BP + GLS","neg",0,0,0,0.762,100
+"Regional","both_random","block",0.02,500,500,"Regional MTC","Known breaks + GLS","pos",479,95.8,93.665,97.237,100
+"Regional","both_random","block",0.02,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.04,500,500,"AquaMaps MTC","Mann-Kendall","pos",302,60.4,56.05,64.592,100
+"AquaMaps","none","block",0.04,500,500,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.04,500,500,"AquaMaps MTC","BP + GLS","pos",29,5.8,4.068,8.206,100
+"AquaMaps","none","block",0.04,500,500,"AquaMaps MTC","BP + GLS","neg",5,1,0.428,2.319,100
+"AquaMaps","none","block",0.04,500,500,"AquaMaps MTC","Known breaks + GLS","pos",258,51.6,47.224,55.952,100
+"AquaMaps","none","block",0.04,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.04,500,500,"Regional MTC","Mann-Kendall","pos",125,25,21.405,28.976,100
+"AquaMaps","none","block",0.04,500,500,"Regional MTC","Mann-Kendall","neg",1,0.2,0.035,1.124,100
+"AquaMaps","none","block",0.04,500,500,"Regional MTC","BP + GLS","pos",12,2.4,1.378,4.148,100
+"AquaMaps","none","block",0.04,500,500,"Regional MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","none","block",0.04,500,500,"Regional MTC","Known breaks + GLS","pos",69,13.8,11.052,17.1,100
+"AquaMaps","none","block",0.04,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","first","block",0.04,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","first","block",0.04,500,500,"AquaMaps MTC","Mann-Kendall","neg",467,93.4,90.876,95.262,100
+"AquaMaps","first","block",0.04,500,500,"AquaMaps MTC","BP + GLS","pos",29,5.8,4.068,8.206,100
+"AquaMaps","first","block",0.04,500,500,"AquaMaps MTC","BP + GLS","neg",4,0.8,0.312,2.039,100
+"AquaMaps","first","block",0.04,500,500,"AquaMaps MTC","Known breaks + GLS","pos",79,15.8,12.865,19.256,100
+"AquaMaps","first","block",0.04,500,500,"AquaMaps MTC","Known breaks + GLS","neg",2,0.4,0.11,1.447,100
+"AquaMaps","first","block",0.04,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","first","block",0.04,500,500,"Regional MTC","Mann-Kendall","neg",484,96.8,94.865,98.021,100
+"AquaMaps","first","block",0.04,500,500,"Regional MTC","BP + GLS","pos",18,3.6,2.289,5.618,100
+"AquaMaps","first","block",0.04,500,500,"Regional MTC","BP + GLS","neg",4,0.8,0.312,2.039,100
+"AquaMaps","first","block",0.04,500,500,"Regional MTC","Known breaks + GLS","pos",34,6.8,4.907,9.352,100
+"AquaMaps","first","block",0.04,500,500,"Regional MTC","Known breaks + GLS","neg",4,0.8,0.312,2.039,100
+"AquaMaps","both_fixed","block",0.04,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.04,500,500,"AquaMaps MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_fixed","block",0.04,500,500,"AquaMaps MTC","BP + GLS","pos",20,4,2.604,6.097,100
+"AquaMaps","both_fixed","block",0.04,500,500,"AquaMaps MTC","BP + GLS","neg",12,2.4,1.378,4.148,100
+"AquaMaps","both_fixed","block",0.04,500,500,"AquaMaps MTC","Known breaks + GLS","pos",72,14.4,11.594,17.749,100
+"AquaMaps","both_fixed","block",0.04,500,500,"AquaMaps MTC","Known breaks + GLS","neg",4,0.8,0.312,2.039,100
+"AquaMaps","both_fixed","block",0.04,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.04,500,500,"Regional MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_fixed","block",0.04,500,500,"Regional MTC","BP + GLS","pos",12,2.4,1.378,4.148,100
+"AquaMaps","both_fixed","block",0.04,500,500,"Regional MTC","BP + GLS","neg",15,3,1.826,4.89,100
+"AquaMaps","both_fixed","block",0.04,500,500,"Regional MTC","Known breaks + GLS","pos",23,4.6,3.084,6.808,100
+"AquaMaps","both_fixed","block",0.04,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.04,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.04,500,500,"AquaMaps MTC","Mann-Kendall","neg",499,99.8,98.876,99.965,100
+"AquaMaps","both_random","block",0.04,500,500,"AquaMaps MTC","BP + GLS","pos",13,2.6,1.526,4.397,100
+"AquaMaps","both_random","block",0.04,500,500,"AquaMaps MTC","BP + GLS","neg",5,1,0.428,2.319,100
+"AquaMaps","both_random","block",0.04,500,500,"AquaMaps MTC","Known breaks + GLS","pos",69,13.8,11.052,17.1,100
+"AquaMaps","both_random","block",0.04,500,500,"AquaMaps MTC","Known breaks + GLS","neg",5,1,0.428,2.319,100
+"AquaMaps","both_random","block",0.04,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.04,500,500,"Regional MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_random","block",0.04,500,500,"Regional MTC","BP + GLS","pos",10,2,1.09,3.642,100
+"AquaMaps","both_random","block",0.04,500,500,"Regional MTC","BP + GLS","neg",15,3,1.826,4.89,100
+"AquaMaps","both_random","block",0.04,500,500,"Regional MTC","Known breaks + GLS","pos",26,5.2,3.573,7.51,100
+"AquaMaps","both_random","block",0.04,500,500,"Regional MTC","Known breaks + GLS","neg",8,1.6,0.813,3.125,100
+"AquaMaps","both_random","AR1_0",0.04,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.04,500,500,"AquaMaps MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_random","AR1_0",0.04,500,500,"AquaMaps MTC","BP + GLS","pos",14,2.8,1.675,4.645,100
+"AquaMaps","both_random","AR1_0",0.04,500,500,"AquaMaps MTC","BP + GLS","neg",13,2.6,1.526,4.397,100
+"AquaMaps","both_random","AR1_0",0.04,500,500,"AquaMaps MTC","Known breaks + GLS","pos",64,12.8,10.153,16.015,100
+"AquaMaps","both_random","AR1_0",0.04,500,500,"AquaMaps MTC","Known breaks + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_random","AR1_0",0.04,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.04,500,500,"Regional MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_random","AR1_0",0.04,500,500,"Regional MTC","BP + GLS","pos",11,2.2,1.233,3.896,100
+"AquaMaps","both_random","AR1_0",0.04,500,500,"Regional MTC","BP + GLS","neg",18,3.6,2.289,5.618,100
+"AquaMaps","both_random","AR1_0",0.04,500,500,"Regional MTC","Known breaks + GLS","pos",31,6.2,4.402,8.666,100
+"AquaMaps","both_random","AR1_0",0.04,500,500,"Regional MTC","Known breaks + GLS","neg",2,0.4,0.11,1.447,100
+"AquaMaps","both_random","AR1_0.3",0.04,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.04,500,500,"AquaMaps MTC","Mann-Kendall","neg",499,99.8,98.876,99.965,100
+"AquaMaps","both_random","AR1_0.3",0.04,500,500,"AquaMaps MTC","BP + GLS","pos",13,2.6,1.526,4.397,100
+"AquaMaps","both_random","AR1_0.3",0.04,500,500,"AquaMaps MTC","BP + GLS","neg",7,1.4,0.68,2.861,100
+"AquaMaps","both_random","AR1_0.3",0.04,500,500,"AquaMaps MTC","Known breaks + GLS","pos",55,11,8.549,14.046,100
+"AquaMaps","both_random","AR1_0.3",0.04,500,500,"AquaMaps MTC","Known breaks + GLS","neg",4,0.8,0.312,2.039,100
+"AquaMaps","both_random","AR1_0.3",0.04,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.04,500,500,"Regional MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_random","AR1_0.3",0.04,500,500,"Regional MTC","BP + GLS","pos",13,2.6,1.526,4.397,100
+"AquaMaps","both_random","AR1_0.3",0.04,500,500,"Regional MTC","BP + GLS","neg",14,2.8,1.675,4.645,100
+"AquaMaps","both_random","AR1_0.3",0.04,500,500,"Regional MTC","Known breaks + GLS","pos",33,6.6,4.738,9.124,100
+"AquaMaps","both_random","AR1_0.3",0.04,500,500,"Regional MTC","Known breaks + GLS","neg",12,2.4,1.378,4.148,100
+"AquaMaps","both_random","AR1_0.6",0.04,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.04,500,500,"AquaMaps MTC","Mann-Kendall","neg",498,99.6,98.553,99.89,100
+"AquaMaps","both_random","AR1_0.6",0.04,500,500,"AquaMaps MTC","BP + GLS","pos",19,3.8,2.446,5.859,100
+"AquaMaps","both_random","AR1_0.6",0.04,500,500,"AquaMaps MTC","BP + GLS","neg",9,1.8,0.95,3.385,100
+"AquaMaps","both_random","AR1_0.6",0.04,500,500,"AquaMaps MTC","Known breaks + GLS","pos",76,15.2,12.319,18.611,100
+"AquaMaps","both_random","AR1_0.6",0.04,500,500,"AquaMaps MTC","Known breaks + GLS","neg",2,0.4,0.11,1.447,100
+"AquaMaps","both_random","AR1_0.6",0.04,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.04,500,500,"Regional MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_random","AR1_0.6",0.04,500,500,"Regional MTC","BP + GLS","pos",15,3,1.826,4.89,100
+"AquaMaps","both_random","AR1_0.6",0.04,500,500,"Regional MTC","BP + GLS","neg",7,1.4,0.68,2.861,100
+"AquaMaps","both_random","AR1_0.6",0.04,500,500,"Regional MTC","Known breaks + GLS","pos",45,9,6.794,11.831,100
+"AquaMaps","both_random","AR1_0.6",0.04,500,500,"Regional MTC","Known breaks + GLS","neg",7,1.4,0.68,2.861,100
+"Regional","none","block",0.04,500,500,"AquaMaps MTC","Mann-Kendall","pos",500,100,99.238,100,100
+"Regional","none","block",0.04,500,500,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"Regional","none","block",0.04,500,500,"AquaMaps MTC","BP + GLS","pos",498,99.6,98.553,99.89,100
+"Regional","none","block",0.04,500,500,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,100
+"Regional","none","block",0.04,500,500,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,100
+"Regional","none","block",0.04,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"Regional","none","block",0.04,500,500,"Regional MTC","Mann-Kendall","pos",500,100,99.238,100,100
+"Regional","none","block",0.04,500,500,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"Regional","none","block",0.04,500,500,"Regional MTC","BP + GLS","pos",500,100,99.238,100,100
+"Regional","none","block",0.04,500,500,"Regional MTC","BP + GLS","neg",0,0,0,0.762,100
+"Regional","none","block",0.04,500,500,"Regional MTC","Known breaks + GLS","pos",500,100,99.238,100,100
+"Regional","none","block",0.04,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"Regional","both_random","block",0.04,500,500,"AquaMaps MTC","Mann-Kendall","pos",500,100,99.238,100,100
+"Regional","both_random","block",0.04,500,500,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"Regional","both_random","block",0.04,500,500,"AquaMaps MTC","BP + GLS","pos",359,71.8,67.701,75.566,100
+"Regional","both_random","block",0.04,500,500,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,100
+"Regional","both_random","block",0.04,500,500,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,100
+"Regional","both_random","block",0.04,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"Regional","both_random","block",0.04,500,500,"Regional MTC","Mann-Kendall","pos",500,100,99.238,100,100
+"Regional","both_random","block",0.04,500,500,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"Regional","both_random","block",0.04,500,500,"Regional MTC","BP + GLS","pos",237,47.4,43.06,51.78,100
+"Regional","both_random","block",0.04,500,500,"Regional MTC","BP + GLS","neg",0,0,0,0.762,100
+"Regional","both_random","block",0.04,500,500,"Regional MTC","Known breaks + GLS","pos",500,100,99.238,100,100
+"Regional","both_random","block",0.04,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.06,500,500,"AquaMaps MTC","Mann-Kendall","pos",425,85,81.604,87.862,100
+"AquaMaps","none","block",0.06,500,500,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.06,500,500,"AquaMaps MTC","BP + GLS","pos",30,6,4.235,8.436,100
+"AquaMaps","none","block",0.06,500,500,"AquaMaps MTC","BP + GLS","neg",4,0.8,0.312,2.039,100
+"AquaMaps","none","block",0.06,500,500,"AquaMaps MTC","Known breaks + GLS","pos",407,81.4,77.755,84.567,100
+"AquaMaps","none","block",0.06,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.06,500,500,"Regional MTC","Mann-Kendall","pos",200,40,35.798,44.355,100
+"AquaMaps","none","block",0.06,500,500,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.06,500,500,"Regional MTC","BP + GLS","pos",13,2.6,1.526,4.397,100
+"AquaMaps","none","block",0.06,500,500,"Regional MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","none","block",0.06,500,500,"Regional MTC","Known breaks + GLS","pos",142,28.4,24.624,32.506,100
+"AquaMaps","none","block",0.06,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","first","block",0.06,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","first","block",0.06,500,500,"AquaMaps MTC","Mann-Kendall","neg",425,85,81.604,87.862,100
+"AquaMaps","first","block",0.06,500,500,"AquaMaps MTC","BP + GLS","pos",48,9.6,7.317,12.499,100
+"AquaMaps","first","block",0.06,500,500,"AquaMaps MTC","BP + GLS","neg",5,1,0.428,2.319,100
+"AquaMaps","first","block",0.06,500,500,"AquaMaps MTC","Known breaks + GLS","pos",165,33,29.022,37.238,100
+"AquaMaps","first","block",0.06,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","first","block",0.06,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","first","block",0.06,500,500,"Regional MTC","Mann-Kendall","neg",477,95.4,93.192,96.916,100
+"AquaMaps","first","block",0.06,500,500,"Regional MTC","BP + GLS","pos",19,3.8,2.446,5.859,100
+"AquaMaps","first","block",0.06,500,500,"Regional MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","first","block",0.06,500,500,"Regional MTC","Known breaks + GLS","pos",46,9.2,6.968,12.054,100
+"AquaMaps","first","block",0.06,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.06,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.06,500,500,"AquaMaps MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_fixed","block",0.06,500,500,"AquaMaps MTC","BP + GLS","pos",28,5.6,3.903,7.975,100
+"AquaMaps","both_fixed","block",0.06,500,500,"AquaMaps MTC","BP + GLS","neg",4,0.8,0.312,2.039,100
+"AquaMaps","both_fixed","block",0.06,500,500,"AquaMaps MTC","Known breaks + GLS","pos",103,20.6,17.286,24.363,100
+"AquaMaps","both_fixed","block",0.06,500,500,"AquaMaps MTC","Known breaks + GLS","neg",3,0.6,0.204,1.749,100
+"AquaMaps","both_fixed","block",0.06,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.06,500,500,"Regional MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_fixed","block",0.06,500,500,"Regional MTC","BP + GLS","pos",7,1.4,0.68,2.861,100
+"AquaMaps","both_fixed","block",0.06,500,500,"Regional MTC","BP + GLS","neg",15,3,1.826,4.89,100
+"AquaMaps","both_fixed","block",0.06,500,500,"Regional MTC","Known breaks + GLS","pos",31,6.2,4.402,8.666,100
+"AquaMaps","both_fixed","block",0.06,500,500,"Regional MTC","Known breaks + GLS","neg",3,0.6,0.204,1.749,100
+"AquaMaps","both_random","block",0.06,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.06,500,500,"AquaMaps MTC","Mann-Kendall","neg",499,99.8,98.876,99.965,100
+"AquaMaps","both_random","block",0.06,500,500,"AquaMaps MTC","BP + GLS","pos",17,3.4,2.133,5.377,100
+"AquaMaps","both_random","block",0.06,500,500,"AquaMaps MTC","BP + GLS","neg",7,1.4,0.68,2.861,100
+"AquaMaps","both_random","block",0.06,500,500,"AquaMaps MTC","Known breaks + GLS","pos",108,21.6,18.217,25.416,100
+"AquaMaps","both_random","block",0.06,500,500,"AquaMaps MTC","Known breaks + GLS","neg",2,0.4,0.11,1.447,100
+"AquaMaps","both_random","block",0.06,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.06,500,500,"Regional MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_random","block",0.06,500,500,"Regional MTC","BP + GLS","pos",9,1.8,0.95,3.385,100
+"AquaMaps","both_random","block",0.06,500,500,"Regional MTC","BP + GLS","neg",14,2.8,1.675,4.645,100
+"AquaMaps","both_random","block",0.06,500,500,"Regional MTC","Known breaks + GLS","pos",35,7,5.076,9.58,100
+"AquaMaps","both_random","block",0.06,500,500,"Regional MTC","Known breaks + GLS","neg",8,1.6,0.813,3.125,100
+"AquaMaps","both_random","AR1_0",0.06,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.06,500,500,"AquaMaps MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_random","AR1_0",0.06,500,500,"AquaMaps MTC","BP + GLS","pos",16,3.2,1.979,5.135,100
+"AquaMaps","both_random","AR1_0",0.06,500,500,"AquaMaps MTC","BP + GLS","neg",5,1,0.428,2.319,100
+"AquaMaps","both_random","AR1_0",0.06,500,500,"AquaMaps MTC","Known breaks + GLS","pos",103,20.6,17.286,24.363,100
+"AquaMaps","both_random","AR1_0",0.06,500,500,"AquaMaps MTC","Known breaks + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_random","AR1_0",0.06,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.06,500,500,"Regional MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_random","AR1_0",0.06,500,500,"Regional MTC","BP + GLS","pos",13,2.6,1.526,4.397,100
+"AquaMaps","both_random","AR1_0",0.06,500,500,"Regional MTC","BP + GLS","neg",23,4.6,3.084,6.808,100
+"AquaMaps","both_random","AR1_0",0.06,500,500,"Regional MTC","Known breaks + GLS","pos",37,7.4,5.416,10.034,100
+"AquaMaps","both_random","AR1_0",0.06,500,500,"Regional MTC","Known breaks + GLS","neg",4,0.8,0.312,2.039,100
+"AquaMaps","both_random","AR1_0.3",0.06,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.06,500,500,"AquaMaps MTC","Mann-Kendall","neg",498,99.6,98.553,99.89,100
+"AquaMaps","both_random","AR1_0.3",0.06,500,500,"AquaMaps MTC","BP + GLS","pos",18,3.6,2.289,5.618,100
+"AquaMaps","both_random","AR1_0.3",0.06,500,500,"AquaMaps MTC","BP + GLS","neg",7,1.4,0.68,2.861,100
+"AquaMaps","both_random","AR1_0.3",0.06,500,500,"AquaMaps MTC","Known breaks + GLS","pos",96,19.2,15.988,22.882,100
+"AquaMaps","both_random","AR1_0.3",0.06,500,500,"AquaMaps MTC","Known breaks + GLS","neg",3,0.6,0.204,1.749,100
+"AquaMaps","both_random","AR1_0.3",0.06,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.06,500,500,"Regional MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_random","AR1_0.3",0.06,500,500,"Regional MTC","BP + GLS","pos",12,2.4,1.378,4.148,100
+"AquaMaps","both_random","AR1_0.3",0.06,500,500,"Regional MTC","BP + GLS","neg",12,2.4,1.378,4.148,100
+"AquaMaps","both_random","AR1_0.3",0.06,500,500,"Regional MTC","Known breaks + GLS","pos",40,8,5.93,10.711,100
+"AquaMaps","both_random","AR1_0.3",0.06,500,500,"Regional MTC","Known breaks + GLS","neg",7,1.4,0.68,2.861,100
+"AquaMaps","both_random","AR1_0.6",0.06,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.06,500,500,"AquaMaps MTC","Mann-Kendall","neg",496,99.2,97.961,99.688,100
+"AquaMaps","both_random","AR1_0.6",0.06,500,500,"AquaMaps MTC","BP + GLS","pos",24,4.8,3.246,7.043,100
+"AquaMaps","both_random","AR1_0.6",0.06,500,500,"AquaMaps MTC","BP + GLS","neg",8,1.6,0.813,3.125,100
+"AquaMaps","both_random","AR1_0.6",0.06,500,500,"AquaMaps MTC","Known breaks + GLS","pos",92,18.4,15.249,22.033,100
+"AquaMaps","both_random","AR1_0.6",0.06,500,500,"AquaMaps MTC","Known breaks + GLS","neg",5,1,0.428,2.319,100
+"AquaMaps","both_random","AR1_0.6",0.06,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.06,500,500,"Regional MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_random","AR1_0.6",0.06,500,500,"Regional MTC","BP + GLS","pos",20,4,2.604,6.097,100
+"AquaMaps","both_random","AR1_0.6",0.06,500,500,"Regional MTC","BP + GLS","neg",5,1,0.428,2.319,100
+"AquaMaps","both_random","AR1_0.6",0.06,500,500,"Regional MTC","Known breaks + GLS","pos",39,7.8,5.758,10.485,100
+"AquaMaps","both_random","AR1_0.6",0.06,500,500,"Regional MTC","Known breaks + GLS","neg",4,0.8,0.312,2.039,100
+"Regional","none","block",0.06,500,500,"AquaMaps MTC","Mann-Kendall","pos",500,100,99.238,100,100
+"Regional","none","block",0.06,500,500,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"Regional","none","block",0.06,500,500,"AquaMaps MTC","BP + GLS","pos",500,100,99.238,100,100
+"Regional","none","block",0.06,500,500,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,100
+"Regional","none","block",0.06,500,500,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,100
+"Regional","none","block",0.06,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"Regional","none","block",0.06,500,500,"Regional MTC","Mann-Kendall","pos",500,100,99.238,100,100
+"Regional","none","block",0.06,500,500,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"Regional","none","block",0.06,500,500,"Regional MTC","BP + GLS","pos",500,100,99.238,100,100
+"Regional","none","block",0.06,500,500,"Regional MTC","BP + GLS","neg",0,0,0,0.762,100
+"Regional","none","block",0.06,500,500,"Regional MTC","Known breaks + GLS","pos",500,100,99.238,100,100
+"Regional","none","block",0.06,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"Regional","both_random","block",0.06,500,500,"AquaMaps MTC","Mann-Kendall","pos",500,100,99.238,100,100
+"Regional","both_random","block",0.06,500,500,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"Regional","both_random","block",0.06,500,500,"AquaMaps MTC","BP + GLS","pos",499,99.8,98.876,99.965,100
+"Regional","both_random","block",0.06,500,500,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,100
+"Regional","both_random","block",0.06,500,500,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,100
+"Regional","both_random","block",0.06,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"Regional","both_random","block",0.06,500,500,"Regional MTC","Mann-Kendall","pos",500,100,99.238,100,100
+"Regional","both_random","block",0.06,500,500,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"Regional","both_random","block",0.06,500,500,"Regional MTC","BP + GLS","pos",413,82.6,79.032,85.671,100
+"Regional","both_random","block",0.06,500,500,"Regional MTC","BP + GLS","neg",0,0,0,0.762,100
+"Regional","both_random","block",0.06,500,500,"Regional MTC","Known breaks + GLS","pos",500,100,99.238,100,100
+"Regional","both_random","block",0.06,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.08,500,500,"AquaMaps MTC","Mann-Kendall","pos",477,95.4,93.192,96.916,100
+"AquaMaps","none","block",0.08,500,500,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.08,500,500,"AquaMaps MTC","BP + GLS","pos",55,11,8.549,14.046,100
+"AquaMaps","none","block",0.08,500,500,"AquaMaps MTC","BP + GLS","neg",3,0.6,0.204,1.749,100
+"AquaMaps","none","block",0.08,500,500,"AquaMaps MTC","Known breaks + GLS","pos",484,96.8,94.865,98.021,100
+"AquaMaps","none","block",0.08,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.08,500,500,"Regional MTC","Mann-Kendall","pos",290,58,53.629,62.249,100
+"AquaMaps","none","block",0.08,500,500,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.08,500,500,"Regional MTC","BP + GLS","pos",15,3,1.826,4.89,100
+"AquaMaps","none","block",0.08,500,500,"Regional MTC","BP + GLS","neg",4,0.8,0.312,2.039,100
+"AquaMaps","none","block",0.08,500,500,"Regional MTC","Known breaks + GLS","pos",219,43.8,39.515,48.18,100
+"AquaMaps","none","block",0.08,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","first","block",0.08,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","first","block",0.08,500,500,"AquaMaps MTC","Mann-Kendall","neg",330,66,61.74,70.016,100
+"AquaMaps","first","block",0.08,500,500,"AquaMaps MTC","BP + GLS","pos",75,15,12.138,18.396,100
+"AquaMaps","first","block",0.08,500,500,"AquaMaps MTC","BP + GLS","neg",3,0.6,0.204,1.749,100
+"AquaMaps","first","block",0.08,500,500,"AquaMaps MTC","Known breaks + GLS","pos",287,57.4,53.025,61.662,100
+"AquaMaps","first","block",0.08,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","first","block",0.08,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","first","block",0.08,500,500,"Regional MTC","Mann-Kendall","neg",455,91,88.169,93.206,100
+"AquaMaps","first","block",0.08,500,500,"Regional MTC","BP + GLS","pos",41,8.2,6.102,10.936,100
+"AquaMaps","first","block",0.08,500,500,"Regional MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","first","block",0.08,500,500,"Regional MTC","Known breaks + GLS","pos",93,18.6,15.433,22.245,100
+"AquaMaps","first","block",0.08,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.08,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.08,500,500,"AquaMaps MTC","Mann-Kendall","neg",499,99.8,98.876,99.965,100
+"AquaMaps","both_fixed","block",0.08,500,500,"AquaMaps MTC","BP + GLS","pos",20,4,2.604,6.097,100
+"AquaMaps","both_fixed","block",0.08,500,500,"AquaMaps MTC","BP + GLS","neg",6,1.2,0.551,2.593,100
+"AquaMaps","both_fixed","block",0.08,500,500,"AquaMaps MTC","Known breaks + GLS","pos",174,34.8,30.755,39.077,100
+"AquaMaps","both_fixed","block",0.08,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.08,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.08,500,500,"Regional MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_fixed","block",0.08,500,500,"Regional MTC","BP + GLS","pos",18,3.6,2.289,5.618,100
+"AquaMaps","both_fixed","block",0.08,500,500,"Regional MTC","BP + GLS","neg",8,1.6,0.813,3.125,100
+"AquaMaps","both_fixed","block",0.08,500,500,"Regional MTC","Known breaks + GLS","pos",54,10.8,8.372,13.826,100
+"AquaMaps","both_fixed","block",0.08,500,500,"Regional MTC","Known breaks + GLS","neg",4,0.8,0.312,2.039,100
+"AquaMaps","both_random","block",0.08,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.08,500,500,"AquaMaps MTC","Mann-Kendall","neg",497,99.4,98.251,99.796,100
+"AquaMaps","both_random","block",0.08,500,500,"AquaMaps MTC","BP + GLS","pos",18,3.6,2.289,5.618,100
+"AquaMaps","both_random","block",0.08,500,500,"AquaMaps MTC","BP + GLS","neg",7,1.4,0.68,2.861,100
+"AquaMaps","both_random","block",0.08,500,500,"AquaMaps MTC","Known breaks + GLS","pos",146,29.2,25.385,33.332,100
+"AquaMaps","both_random","block",0.08,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.08,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.08,500,500,"Regional MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_random","block",0.08,500,500,"Regional MTC","BP + GLS","pos",11,2.2,1.233,3.896,100
+"AquaMaps","both_random","block",0.08,500,500,"Regional MTC","BP + GLS","neg",9,1.8,0.95,3.385,100
+"AquaMaps","both_random","block",0.08,500,500,"Regional MTC","Known breaks + GLS","pos",46,9.2,6.968,12.054,100
+"AquaMaps","both_random","block",0.08,500,500,"Regional MTC","Known breaks + GLS","neg",7,1.4,0.68,2.861,100
+"AquaMaps","both_random","AR1_0",0.08,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.08,500,500,"AquaMaps MTC","Mann-Kendall","neg",499,99.8,98.876,99.965,100
+"AquaMaps","both_random","AR1_0",0.08,500,500,"AquaMaps MTC","BP + GLS","pos",17,3.4,2.133,5.377,100
+"AquaMaps","both_random","AR1_0",0.08,500,500,"AquaMaps MTC","BP + GLS","neg",2,0.4,0.11,1.447,100
+"AquaMaps","both_random","AR1_0",0.08,500,500,"AquaMaps MTC","Known breaks + GLS","pos",158,31.6,27.678,35.802,100
+"AquaMaps","both_random","AR1_0",0.08,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.08,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.08,500,500,"Regional MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_random","AR1_0",0.08,500,500,"Regional MTC","BP + GLS","pos",19,3.8,2.446,5.859,100
+"AquaMaps","both_random","AR1_0",0.08,500,500,"Regional MTC","BP + GLS","neg",14,2.8,1.675,4.645,100
+"AquaMaps","both_random","AR1_0",0.08,500,500,"Regional MTC","Known breaks + GLS","pos",70,14,11.232,17.317,100
+"AquaMaps","both_random","AR1_0",0.08,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.08,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.08,500,500,"AquaMaps MTC","Mann-Kendall","neg",491,98.2,96.615,99.05,100
+"AquaMaps","both_random","AR1_0.3",0.08,500,500,"AquaMaps MTC","BP + GLS","pos",16,3.2,1.979,5.135,100
+"AquaMaps","both_random","AR1_0.3",0.08,500,500,"AquaMaps MTC","BP + GLS","neg",3,0.6,0.204,1.749,100
+"AquaMaps","both_random","AR1_0.3",0.08,500,500,"AquaMaps MTC","Known breaks + GLS","pos",132,26.4,22.727,30.433,100
+"AquaMaps","both_random","AR1_0.3",0.08,500,500,"AquaMaps MTC","Known breaks + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_random","AR1_0.3",0.08,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.08,500,500,"Regional MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_random","AR1_0.3",0.08,500,500,"Regional MTC","BP + GLS","pos",11,2.2,1.233,3.896,100
+"AquaMaps","both_random","AR1_0.3",0.08,500,500,"Regional MTC","BP + GLS","neg",15,3,1.826,4.89,100
+"AquaMaps","both_random","AR1_0.3",0.08,500,500,"Regional MTC","Known breaks + GLS","pos",43,8.6,6.447,11.384,100
+"AquaMaps","both_random","AR1_0.3",0.08,500,500,"Regional MTC","Known breaks + GLS","neg",5,1,0.428,2.319,100
+"AquaMaps","both_random","AR1_0.6",0.08,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.08,500,500,"AquaMaps MTC","Mann-Kendall","neg",486,97.2,95.355,98.325,100
+"AquaMaps","both_random","AR1_0.6",0.08,500,500,"AquaMaps MTC","BP + GLS","pos",23,4.6,3.084,6.808,100
+"AquaMaps","both_random","AR1_0.6",0.08,500,500,"AquaMaps MTC","BP + GLS","neg",7,1.4,0.68,2.861,100
+"AquaMaps","both_random","AR1_0.6",0.08,500,500,"AquaMaps MTC","Known breaks + GLS","pos",122,24.4,20.84,28.351,100
+"AquaMaps","both_random","AR1_0.6",0.08,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.08,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.08,500,500,"Regional MTC","Mann-Kendall","neg",499,99.8,98.876,99.965,100
+"AquaMaps","both_random","AR1_0.6",0.08,500,500,"Regional MTC","BP + GLS","pos",23,4.6,3.084,6.808,100
+"AquaMaps","both_random","AR1_0.6",0.08,500,500,"Regional MTC","BP + GLS","neg",8,1.6,0.813,3.125,100
+"AquaMaps","both_random","AR1_0.6",0.08,500,500,"Regional MTC","Known breaks + GLS","pos",58,11.6,9.081,14.704,100
+"AquaMaps","both_random","AR1_0.6",0.08,500,500,"Regional MTC","Known breaks + GLS","neg",8,1.6,0.813,3.125,100
+"Regional","none","block",0.08,500,500,"AquaMaps MTC","Mann-Kendall","pos",500,100,99.238,100,100
+"Regional","none","block",0.08,500,500,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"Regional","none","block",0.08,500,500,"AquaMaps MTC","BP + GLS","pos",500,100,99.238,100,100
+"Regional","none","block",0.08,500,500,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,100
+"Regional","none","block",0.08,500,500,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,100
+"Regional","none","block",0.08,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"Regional","none","block",0.08,500,500,"Regional MTC","Mann-Kendall","pos",500,100,99.238,100,100
+"Regional","none","block",0.08,500,500,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"Regional","none","block",0.08,500,500,"Regional MTC","BP + GLS","pos",500,100,99.238,100,100
+"Regional","none","block",0.08,500,500,"Regional MTC","BP + GLS","neg",0,0,0,0.762,100
+"Regional","none","block",0.08,500,500,"Regional MTC","Known breaks + GLS","pos",500,100,99.238,100,100
+"Regional","none","block",0.08,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"Regional","both_random","block",0.08,500,500,"AquaMaps MTC","Mann-Kendall","pos",500,100,99.238,100,100
+"Regional","both_random","block",0.08,500,500,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"Regional","both_random","block",0.08,500,500,"AquaMaps MTC","BP + GLS","pos",500,100,99.238,100,100
+"Regional","both_random","block",0.08,500,500,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,100
+"Regional","both_random","block",0.08,500,500,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,100
+"Regional","both_random","block",0.08,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"Regional","both_random","block",0.08,500,500,"Regional MTC","Mann-Kendall","pos",500,100,99.238,100,100
+"Regional","both_random","block",0.08,500,500,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"Regional","both_random","block",0.08,500,500,"Regional MTC","BP + GLS","pos",491,98.2,96.615,99.05,100
+"Regional","both_random","block",0.08,500,500,"Regional MTC","BP + GLS","neg",0,0,0,0.762,100
+"Regional","both_random","block",0.08,500,500,"Regional MTC","Known breaks + GLS","pos",500,100,99.238,100,100
+"Regional","both_random","block",0.08,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.1,500,500,"AquaMaps MTC","Mann-Kendall","pos",500,100,99.238,100,100
+"AquaMaps","none","block",0.1,500,500,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.1,500,500,"AquaMaps MTC","BP + GLS","pos",68,13.6,10.871,16.884,100
+"AquaMaps","none","block",0.1,500,500,"AquaMaps MTC","BP + GLS","neg",5,1,0.428,2.319,100
+"AquaMaps","none","block",0.1,500,500,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,100
+"AquaMaps","none","block",0.1,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.1,500,500,"Regional MTC","Mann-Kendall","pos",371,74.2,70.191,77.84,100
+"AquaMaps","none","block",0.1,500,500,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.1,500,500,"Regional MTC","BP + GLS","pos",18,3.6,2.289,5.618,100
+"AquaMaps","none","block",0.1,500,500,"Regional MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","none","block",0.1,500,500,"Regional MTC","Known breaks + GLS","pos",285,57,52.623,61.27,100
+"AquaMaps","none","block",0.1,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","first","block",0.1,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","first","block",0.1,500,500,"AquaMaps MTC","Mann-Kendall","neg",218,43.6,39.318,47.979,100
+"AquaMaps","first","block",0.1,500,500,"AquaMaps MTC","BP + GLS","pos",115,23,19.525,26.886,100
+"AquaMaps","first","block",0.1,500,500,"AquaMaps MTC","BP + GLS","neg",3,0.6,0.204,1.749,100
+"AquaMaps","first","block",0.1,500,500,"AquaMaps MTC","Known breaks + GLS","pos",363,72.6,68.529,76.326,100
+"AquaMaps","first","block",0.1,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","first","block",0.1,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","first","block",0.1,500,500,"Regional MTC","Mann-Kendall","neg",432,86.4,83.116,89.129,100
+"AquaMaps","first","block",0.1,500,500,"Regional MTC","BP + GLS","pos",42,8.4,6.274,11.16,100
+"AquaMaps","first","block",0.1,500,500,"Regional MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","first","block",0.1,500,500,"Regional MTC","Known breaks + GLS","pos",114,22.8,19.338,26.677,100
+"AquaMaps","first","block",0.1,500,500,"Regional MTC","Known breaks + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_fixed","block",0.1,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.1,500,500,"AquaMaps MTC","Mann-Kendall","neg",497,99.4,98.251,99.796,100
+"AquaMaps","both_fixed","block",0.1,500,500,"AquaMaps MTC","BP + GLS","pos",24,4.8,3.246,7.043,100
+"AquaMaps","both_fixed","block",0.1,500,500,"AquaMaps MTC","BP + GLS","neg",4,0.8,0.312,2.039,100
+"AquaMaps","both_fixed","block",0.1,500,500,"AquaMaps MTC","Known breaks + GLS","pos",242,48.4,44.048,52.776,100
+"AquaMaps","both_fixed","block",0.1,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.1,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.1,500,500,"Regional MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_fixed","block",0.1,500,500,"Regional MTC","BP + GLS","pos",20,4,2.604,6.097,100
+"AquaMaps","both_fixed","block",0.1,500,500,"Regional MTC","BP + GLS","neg",3,0.6,0.204,1.749,100
+"AquaMaps","both_fixed","block",0.1,500,500,"Regional MTC","Known breaks + GLS","pos",61,12.2,9.616,15.361,100
+"AquaMaps","both_fixed","block",0.1,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.1,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.1,500,500,"AquaMaps MTC","Mann-Kendall","neg",494,98.8,97.407,99.449,100
+"AquaMaps","both_random","block",0.1,500,500,"AquaMaps MTC","BP + GLS","pos",24,4.8,3.246,7.043,100
+"AquaMaps","both_random","block",0.1,500,500,"AquaMaps MTC","BP + GLS","neg",3,0.6,0.204,1.749,100
+"AquaMaps","both_random","block",0.1,500,500,"AquaMaps MTC","Known breaks + GLS","pos",211,42.2,37.947,46.572,100
+"AquaMaps","both_random","block",0.1,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.1,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.1,500,500,"Regional MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_random","block",0.1,500,500,"Regional MTC","BP + GLS","pos",11,2.2,1.233,3.896,100
+"AquaMaps","both_random","block",0.1,500,500,"Regional MTC","BP + GLS","neg",10,2,1.09,3.642,100
+"AquaMaps","both_random","block",0.1,500,500,"Regional MTC","Known breaks + GLS","pos",56,11.2,8.726,14.265,100
+"AquaMaps","both_random","block",0.1,500,500,"Regional MTC","Known breaks + GLS","neg",2,0.4,0.11,1.447,100
+"AquaMaps","both_random","AR1_0",0.1,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.1,500,500,"AquaMaps MTC","Mann-Kendall","neg",493,98.6,97.139,99.32,100
+"AquaMaps","both_random","AR1_0",0.1,500,500,"AquaMaps MTC","BP + GLS","pos",20,4,2.604,6.097,100
+"AquaMaps","both_random","AR1_0",0.1,500,500,"AquaMaps MTC","BP + GLS","neg",2,0.4,0.11,1.447,100
+"AquaMaps","both_random","AR1_0",0.1,500,500,"AquaMaps MTC","Known breaks + GLS","pos",204,40.8,36.578,45.162,100
+"AquaMaps","both_random","AR1_0",0.1,500,500,"AquaMaps MTC","Known breaks + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_random","AR1_0",0.1,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.1,500,500,"Regional MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_random","AR1_0",0.1,500,500,"Regional MTC","BP + GLS","pos",24,4.8,3.246,7.043,100
+"AquaMaps","both_random","AR1_0",0.1,500,500,"Regional MTC","BP + GLS","neg",11,2.2,1.233,3.896,100
+"AquaMaps","both_random","AR1_0",0.1,500,500,"Regional MTC","Known breaks + GLS","pos",74,14.8,11.956,18.181,100
+"AquaMaps","both_random","AR1_0",0.1,500,500,"Regional MTC","Known breaks + GLS","neg",2,0.4,0.11,1.447,100
+"AquaMaps","both_random","AR1_0.3",0.1,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.1,500,500,"AquaMaps MTC","Mann-Kendall","neg",483,96.6,94.623,97.867,100
+"AquaMaps","both_random","AR1_0.3",0.1,500,500,"AquaMaps MTC","BP + GLS","pos",23,4.6,3.084,6.808,100
+"AquaMaps","both_random","AR1_0.3",0.1,500,500,"AquaMaps MTC","BP + GLS","neg",7,1.4,0.68,2.861,100
+"AquaMaps","both_random","AR1_0.3",0.1,500,500,"AquaMaps MTC","Known breaks + GLS","pos",188,37.6,33.464,41.925,100
+"AquaMaps","both_random","AR1_0.3",0.1,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.1,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.1,500,500,"Regional MTC","Mann-Kendall","neg",499,99.8,98.876,99.965,100
+"AquaMaps","both_random","AR1_0.3",0.1,500,500,"Regional MTC","BP + GLS","pos",16,3.2,1.979,5.135,100
+"AquaMaps","both_random","AR1_0.3",0.1,500,500,"Regional MTC","BP + GLS","neg",7,1.4,0.68,2.861,100
+"AquaMaps","both_random","AR1_0.3",0.1,500,500,"Regional MTC","Known breaks + GLS","pos",75,15,12.138,18.396,100
+"AquaMaps","both_random","AR1_0.3",0.1,500,500,"Regional MTC","Known breaks + GLS","neg",3,0.6,0.204,1.749,100
+"AquaMaps","both_random","AR1_0.6",0.1,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.1,500,500,"AquaMaps MTC","Mann-Kendall","neg",463,92.6,89.966,94.584,100
+"AquaMaps","both_random","AR1_0.6",0.1,500,500,"AquaMaps MTC","BP + GLS","pos",32,6.4,4.57,8.895,100
+"AquaMaps","both_random","AR1_0.6",0.1,500,500,"AquaMaps MTC","BP + GLS","neg",5,1,0.428,2.319,100
+"AquaMaps","both_random","AR1_0.6",0.1,500,500,"AquaMaps MTC","Known breaks + GLS","pos",189,37.8,33.658,42.128,100
+"AquaMaps","both_random","AR1_0.6",0.1,500,500,"AquaMaps MTC","Known breaks + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_random","AR1_0.6",0.1,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.1,500,500,"Regional MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_random","AR1_0.6",0.1,500,500,"Regional MTC","BP + GLS","pos",27,5.4,3.737,7.743,100
+"AquaMaps","both_random","AR1_0.6",0.1,500,500,"Regional MTC","BP + GLS","neg",4,0.8,0.312,2.039,100
+"AquaMaps","both_random","AR1_0.6",0.1,500,500,"Regional MTC","Known breaks + GLS","pos",80,16,13.048,19.471,100
+"AquaMaps","both_random","AR1_0.6",0.1,500,500,"Regional MTC","Known breaks + GLS","neg",3,0.6,0.204,1.749,100
+"Regional","none","block",0.1,500,500,"AquaMaps MTC","Mann-Kendall","pos",500,100,99.238,100,100
+"Regional","none","block",0.1,500,500,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"Regional","none","block",0.1,500,500,"AquaMaps MTC","BP + GLS","pos",500,100,99.238,100,100
+"Regional","none","block",0.1,500,500,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,100
+"Regional","none","block",0.1,500,500,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,100
+"Regional","none","block",0.1,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"Regional","none","block",0.1,500,500,"Regional MTC","Mann-Kendall","pos",500,100,99.238,100,100
+"Regional","none","block",0.1,500,500,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"Regional","none","block",0.1,500,500,"Regional MTC","BP + GLS","pos",500,100,99.238,100,100
+"Regional","none","block",0.1,500,500,"Regional MTC","BP + GLS","neg",0,0,0,0.762,100
+"Regional","none","block",0.1,500,500,"Regional MTC","Known breaks + GLS","pos",500,100,99.238,100,100
+"Regional","none","block",0.1,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"Regional","both_random","block",0.1,500,500,"AquaMaps MTC","Mann-Kendall","pos",500,100,99.238,100,100
+"Regional","both_random","block",0.1,500,500,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"Regional","both_random","block",0.1,500,500,"AquaMaps MTC","BP + GLS","pos",500,100,99.238,100,100
+"Regional","both_random","block",0.1,500,500,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,100
+"Regional","both_random","block",0.1,500,500,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,100
+"Regional","both_random","block",0.1,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"Regional","both_random","block",0.1,500,500,"Regional MTC","Mann-Kendall","pos",500,100,99.238,100,100
+"Regional","both_random","block",0.1,500,500,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"Regional","both_random","block",0.1,500,500,"Regional MTC","BP + GLS","pos",500,100,99.238,100,100
+"Regional","both_random","block",0.1,500,500,"Regional MTC","BP + GLS","neg",0,0,0,0.762,100
+"Regional","both_random","block",0.1,500,500,"Regional MTC","Known breaks + GLS","pos",500,100,99.238,100,100
+"Regional","both_random","block",0.1,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.109,500,500,"AquaMaps MTC","Mann-Kendall","pos",500,100,99.238,100,100
+"AquaMaps","none","block",0.109,500,500,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.109,500,500,"AquaMaps MTC","BP + GLS","pos",54,10.8,8.372,13.826,100
+"AquaMaps","none","block",0.109,500,500,"AquaMaps MTC","BP + GLS","neg",4,0.8,0.312,2.039,100
+"AquaMaps","none","block",0.109,500,500,"AquaMaps MTC","Known breaks + GLS","pos",499,99.8,98.876,99.965,100
+"AquaMaps","none","block",0.109,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.109,500,500,"Regional MTC","Mann-Kendall","pos",398,79.6,75.848,82.9,100
+"AquaMaps","none","block",0.109,500,500,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.109,500,500,"Regional MTC","BP + GLS","pos",24,4.8,3.246,7.043,100
+"AquaMaps","none","block",0.109,500,500,"Regional MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.109,500,500,"Regional MTC","Known breaks + GLS","pos",337,67.4,63.172,71.363,100
+"AquaMaps","none","block",0.109,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","first","block",0.109,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","first","block",0.109,500,500,"AquaMaps MTC","Mann-Kendall","neg",186,37.2,33.076,41.519,100
+"AquaMaps","first","block",0.109,500,500,"AquaMaps MTC","BP + GLS","pos",112,22.4,18.964,26.257,100
+"AquaMaps","first","block",0.109,500,500,"AquaMaps MTC","BP + GLS","neg",3,0.6,0.204,1.749,100
+"AquaMaps","first","block",0.109,500,500,"AquaMaps MTC","Known breaks + GLS","pos",398,79.6,75.848,82.9,100
+"AquaMaps","first","block",0.109,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","first","block",0.109,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","first","block",0.109,500,500,"Regional MTC","Mann-Kendall","neg",425,85,81.604,87.862,100
+"AquaMaps","first","block",0.109,500,500,"Regional MTC","BP + GLS","pos",37,7.4,5.416,10.034,100
+"AquaMaps","first","block",0.109,500,500,"Regional MTC","BP + GLS","neg",2,0.4,0.11,1.447,100
+"AquaMaps","first","block",0.109,500,500,"Regional MTC","Known breaks + GLS","pos",123,24.6,21.028,28.559,100
+"AquaMaps","first","block",0.109,500,500,"Regional MTC","Known breaks + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_fixed","block",0.109,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.109,500,500,"AquaMaps MTC","Mann-Kendall","neg",491,98.2,96.615,99.05,100
+"AquaMaps","both_fixed","block",0.109,500,500,"AquaMaps MTC","BP + GLS","pos",30,6,4.235,8.436,100
+"AquaMaps","both_fixed","block",0.109,500,500,"AquaMaps MTC","BP + GLS","neg",3,0.6,0.204,1.749,100
+"AquaMaps","both_fixed","block",0.109,500,500,"AquaMaps MTC","Known breaks + GLS","pos",247,49.4,45.039,53.77,100
+"AquaMaps","both_fixed","block",0.109,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.109,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.109,500,500,"Regional MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_fixed","block",0.109,500,500,"Regional MTC","BP + GLS","pos",21,4.2,2.763,6.335,100
+"AquaMaps","both_fixed","block",0.109,500,500,"Regional MTC","BP + GLS","neg",3,0.6,0.204,1.749,100
+"AquaMaps","both_fixed","block",0.109,500,500,"Regional MTC","Known breaks + GLS","pos",76,15.2,12.319,18.611,100
+"AquaMaps","both_fixed","block",0.109,500,500,"Regional MTC","Known breaks + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_random","block",0.109,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.109,500,500,"AquaMaps MTC","Mann-Kendall","neg",489,97.8,96.104,98.767,100
+"AquaMaps","both_random","block",0.109,500,500,"AquaMaps MTC","BP + GLS","pos",30,6,4.235,8.436,100
+"AquaMaps","both_random","block",0.109,500,500,"AquaMaps MTC","BP + GLS","neg",5,1,0.428,2.319,100
+"AquaMaps","both_random","block",0.109,500,500,"AquaMaps MTC","Known breaks + GLS","pos",243,48.6,44.246,52.975,100
+"AquaMaps","both_random","block",0.109,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.109,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.109,500,500,"Regional MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_random","block",0.109,500,500,"Regional MTC","BP + GLS","pos",8,1.6,0.813,3.125,100
+"AquaMaps","both_random","block",0.109,500,500,"Regional MTC","BP + GLS","neg",9,1.8,0.95,3.385,100
+"AquaMaps","both_random","block",0.109,500,500,"Regional MTC","Known breaks + GLS","pos",56,11.2,8.726,14.265,100
+"AquaMaps","both_random","block",0.109,500,500,"Regional MTC","Known breaks + GLS","neg",3,0.6,0.204,1.749,100
+"AquaMaps","both_random","AR1_0",0.109,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.109,500,500,"AquaMaps MTC","Mann-Kendall","neg",490,98,96.358,98.91,100
+"AquaMaps","both_random","AR1_0",0.109,500,500,"AquaMaps MTC","BP + GLS","pos",29,5.8,4.068,8.206,100
+"AquaMaps","both_random","AR1_0",0.109,500,500,"AquaMaps MTC","BP + GLS","neg",2,0.4,0.11,1.447,100
+"AquaMaps","both_random","AR1_0",0.109,500,500,"AquaMaps MTC","Known breaks + GLS","pos",237,47.4,43.06,51.78,100
+"AquaMaps","both_random","AR1_0",0.109,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.109,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.109,500,500,"Regional MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_random","AR1_0",0.109,500,500,"Regional MTC","BP + GLS","pos",21,4.2,2.763,6.335,100
+"AquaMaps","both_random","AR1_0",0.109,500,500,"Regional MTC","BP + GLS","neg",11,2.2,1.233,3.896,100
+"AquaMaps","both_random","AR1_0",0.109,500,500,"Regional MTC","Known breaks + GLS","pos",86,17.2,14.145,20.755,100
+"AquaMaps","both_random","AR1_0",0.109,500,500,"Regional MTC","Known breaks + GLS","neg",4,0.8,0.312,2.039,100
+"AquaMaps","both_random","AR1_0.3",0.109,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.109,500,500,"AquaMaps MTC","Mann-Kendall","neg",473,94.6,92.257,96.263,100
+"AquaMaps","both_random","AR1_0.3",0.109,500,500,"AquaMaps MTC","BP + GLS","pos",27,5.4,3.737,7.743,100
+"AquaMaps","both_random","AR1_0.3",0.109,500,500,"AquaMaps MTC","BP + GLS","neg",2,0.4,0.11,1.447,100
+"AquaMaps","both_random","AR1_0.3",0.109,500,500,"AquaMaps MTC","Known breaks + GLS","pos",206,41.2,36.969,45.565,100
+"AquaMaps","both_random","AR1_0.3",0.109,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.109,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.109,500,500,"Regional MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_random","AR1_0.3",0.109,500,500,"Regional MTC","BP + GLS","pos",22,4.4,2.923,6.572,100
+"AquaMaps","both_random","AR1_0.3",0.109,500,500,"Regional MTC","BP + GLS","neg",6,1.2,0.551,2.593,100
+"AquaMaps","both_random","AR1_0.3",0.109,500,500,"Regional MTC","Known breaks + GLS","pos",72,14.4,11.594,17.749,100
+"AquaMaps","both_random","AR1_0.3",0.109,500,500,"Regional MTC","Known breaks + GLS","neg",4,0.8,0.312,2.039,100
+"AquaMaps","both_random","AR1_0.6",0.109,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.109,500,500,"AquaMaps MTC","Mann-Kendall","neg",449,89.8,86.836,92.157,100
+"AquaMaps","both_random","AR1_0.6",0.109,500,500,"AquaMaps MTC","BP + GLS","pos",39,7.8,5.758,10.485,100
+"AquaMaps","both_random","AR1_0.6",0.109,500,500,"AquaMaps MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_random","AR1_0.6",0.109,500,500,"AquaMaps MTC","Known breaks + GLS","pos",221,44.2,39.908,48.581,100
+"AquaMaps","both_random","AR1_0.6",0.109,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.109,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.109,500,500,"Regional MTC","Mann-Kendall","neg",499,99.8,98.876,99.965,100
+"AquaMaps","both_random","AR1_0.6",0.109,500,500,"Regional MTC","BP + GLS","pos",30,6,4.235,8.436,100
+"AquaMaps","both_random","AR1_0.6",0.109,500,500,"Regional MTC","BP + GLS","neg",9,1.8,0.95,3.385,100
+"AquaMaps","both_random","AR1_0.6",0.109,500,500,"Regional MTC","Known breaks + GLS","pos",85,17,13.962,20.541,100
+"AquaMaps","both_random","AR1_0.6",0.109,500,500,"Regional MTC","Known breaks + GLS","neg",5,1,0.428,2.319,100
+"Regional","none","block",0.109,500,0,"AquaMaps MTC","Mann-Kendall","pos",500,100,99.238,100,0
+"Regional","none","block",0.109,500,0,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,0
+"Regional","none","block",0.109,500,0,"AquaMaps MTC","BP + GLS","pos",500,100,99.238,100,0
+"Regional","none","block",0.109,500,0,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,0
+"Regional","none","block",0.109,500,0,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,0
+"Regional","none","block",0.109,500,0,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,0
+"Regional","none","block",0.109,500,0,"Regional MTC","Mann-Kendall","pos",500,100,99.238,100,0
+"Regional","none","block",0.109,500,0,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,0
+"Regional","none","block",0.109,500,0,"Regional MTC","BP + GLS","pos",500,100,99.238,100,0
+"Regional","none","block",0.109,500,0,"Regional MTC","BP + GLS","neg",0,0,0,0.762,0
+"Regional","none","block",0.109,500,0,"Regional MTC","Known breaks + GLS","pos",500,100,99.238,100,0
+"Regional","none","block",0.109,500,0,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.109,500,8,"AquaMaps MTC","Mann-Kendall","pos",500,100,99.238,100,1.6
+"Regional","both_random","block",0.109,500,8,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,1.6
+"Regional","both_random","block",0.109,500,8,"AquaMaps MTC","BP + GLS","pos",500,100,99.238,100,1.6
+"Regional","both_random","block",0.109,500,8,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,1.6
+"Regional","both_random","block",0.109,500,8,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,1.6
+"Regional","both_random","block",0.109,500,8,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,1.6
+"Regional","both_random","block",0.109,500,8,"Regional MTC","Mann-Kendall","pos",500,100,99.238,100,1.6
+"Regional","both_random","block",0.109,500,8,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,1.6
+"Regional","both_random","block",0.109,500,8,"Regional MTC","BP + GLS","pos",500,100,99.238,100,1.6
+"Regional","both_random","block",0.109,500,8,"Regional MTC","BP + GLS","neg",0,0,0,0.762,1.6
+"Regional","both_random","block",0.109,500,8,"Regional MTC","Known breaks + GLS","pos",500,100,99.238,100,1.6
+"Regional","both_random","block",0.109,500,8,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,1.6
+"AquaMaps","none","block",0.12,500,500,"AquaMaps MTC","Mann-Kendall","pos",500,100,99.238,100,100
+"AquaMaps","none","block",0.12,500,500,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.12,500,500,"AquaMaps MTC","BP + GLS","pos",73,14.6,11.775,17.965,100
+"AquaMaps","none","block",0.12,500,500,"AquaMaps MTC","BP + GLS","neg",3,0.6,0.204,1.749,100
+"AquaMaps","none","block",0.12,500,500,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,100
+"AquaMaps","none","block",0.12,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.12,500,500,"Regional MTC","Mann-Kendall","pos",442,88.4,85.296,90.919,100
+"AquaMaps","none","block",0.12,500,500,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.12,500,500,"Regional MTC","BP + GLS","pos",23,4.6,3.084,6.808,100
+"AquaMaps","none","block",0.12,500,500,"Regional MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.12,500,500,"Regional MTC","Known breaks + GLS","pos",386,77.2,73.323,80.662,100
+"AquaMaps","none","block",0.12,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","first","block",0.12,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","first","block",0.12,500,500,"AquaMaps MTC","Mann-Kendall","neg",114,22.8,19.338,26.677,100
+"AquaMaps","first","block",0.12,500,500,"AquaMaps MTC","BP + GLS","pos",101,20.2,16.914,23.94,100
+"AquaMaps","first","block",0.12,500,500,"AquaMaps MTC","BP + GLS","neg",3,0.6,0.204,1.749,100
+"AquaMaps","first","block",0.12,500,500,"AquaMaps MTC","Known breaks + GLS","pos",431,86.2,82.9,88.948,100
+"AquaMaps","first","block",0.12,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","first","block",0.12,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","first","block",0.12,500,500,"Regional MTC","Mann-Kendall","neg",412,82.4,78.819,85.487,100
+"AquaMaps","first","block",0.12,500,500,"Regional MTC","BP + GLS","pos",66,13.2,10.512,16.45,100
+"AquaMaps","first","block",0.12,500,500,"Regional MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","first","block",0.12,500,500,"Regional MTC","Known breaks + GLS","pos",167,33.4,29.406,37.647,100
+"AquaMaps","first","block",0.12,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.12,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.12,500,500,"AquaMaps MTC","Mann-Kendall","neg",487,97.4,95.603,98.474,100
+"AquaMaps","both_fixed","block",0.12,500,500,"AquaMaps MTC","BP + GLS","pos",30,6,4.235,8.436,100
+"AquaMaps","both_fixed","block",0.12,500,500,"AquaMaps MTC","BP + GLS","neg",3,0.6,0.204,1.749,100
+"AquaMaps","both_fixed","block",0.12,500,500,"AquaMaps MTC","Known breaks + GLS","pos",273,54.6,50.217,58.913,100
+"AquaMaps","both_fixed","block",0.12,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.12,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.12,500,500,"Regional MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_fixed","block",0.12,500,500,"Regional MTC","BP + GLS","pos",20,4,2.604,6.097,100
+"AquaMaps","both_fixed","block",0.12,500,500,"Regional MTC","BP + GLS","neg",2,0.4,0.11,1.447,100
+"AquaMaps","both_fixed","block",0.12,500,500,"Regional MTC","Known breaks + GLS","pos",69,13.8,11.052,17.1,100
+"AquaMaps","both_fixed","block",0.12,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.12,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.12,500,500,"AquaMaps MTC","Mann-Kendall","neg",465,93,90.42,94.924,100
+"AquaMaps","both_random","block",0.12,500,500,"AquaMaps MTC","BP + GLS","pos",36,7.2,5.246,9.807,100
+"AquaMaps","both_random","block",0.12,500,500,"AquaMaps MTC","BP + GLS","neg",5,1,0.428,2.319,100
+"AquaMaps","both_random","block",0.12,500,500,"AquaMaps MTC","Known breaks + GLS","pos",280,56,51.62,60.289,100
+"AquaMaps","both_random","block",0.12,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.12,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.12,500,500,"Regional MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_random","block",0.12,500,500,"Regional MTC","BP + GLS","pos",24,4.8,3.246,7.043,100
+"AquaMaps","both_random","block",0.12,500,500,"Regional MTC","BP + GLS","neg",6,1.2,0.551,2.593,100
+"AquaMaps","both_random","block",0.12,500,500,"Regional MTC","Known breaks + GLS","pos",84,16.8,13.779,20.328,100
+"AquaMaps","both_random","block",0.12,500,500,"Regional MTC","Known breaks + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_random","AR1_0",0.12,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.12,500,500,"AquaMaps MTC","Mann-Kendall","neg",484,96.8,94.865,98.021,100
+"AquaMaps","both_random","AR1_0",0.12,500,500,"AquaMaps MTC","BP + GLS","pos",33,6.6,4.738,9.124,100
+"AquaMaps","both_random","AR1_0",0.12,500,500,"AquaMaps MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_random","AR1_0",0.12,500,500,"AquaMaps MTC","Known breaks + GLS","pos",263,52.6,48.22,56.94,100
+"AquaMaps","both_random","AR1_0",0.12,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.12,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.12,500,500,"Regional MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_random","AR1_0",0.12,500,500,"Regional MTC","BP + GLS","pos",19,3.8,2.446,5.859,100
+"AquaMaps","both_random","AR1_0",0.12,500,500,"Regional MTC","BP + GLS","neg",11,2.2,1.233,3.896,100
+"AquaMaps","both_random","AR1_0",0.12,500,500,"Regional MTC","Known breaks + GLS","pos",97,19.4,16.173,23.094,100
+"AquaMaps","both_random","AR1_0",0.12,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.12,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.12,500,500,"AquaMaps MTC","Mann-Kendall","neg",456,91.2,88.392,93.379,100
+"AquaMaps","both_random","AR1_0.3",0.12,500,500,"AquaMaps MTC","BP + GLS","pos",22,4.4,2.923,6.572,100
+"AquaMaps","both_random","AR1_0.3",0.12,500,500,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.12,500,500,"AquaMaps MTC","Known breaks + GLS","pos",235,47,42.665,51.381,100
+"AquaMaps","both_random","AR1_0.3",0.12,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.12,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.12,500,500,"Regional MTC","Mann-Kendall","neg",499,99.8,98.876,99.965,100
+"AquaMaps","both_random","AR1_0.3",0.12,500,500,"Regional MTC","BP + GLS","pos",32,6.4,4.57,8.895,100
+"AquaMaps","both_random","AR1_0.3",0.12,500,500,"Regional MTC","BP + GLS","neg",8,1.6,0.813,3.125,100
+"AquaMaps","both_random","AR1_0.3",0.12,500,500,"Regional MTC","Known breaks + GLS","pos",103,20.6,17.286,24.363,100
+"AquaMaps","both_random","AR1_0.3",0.12,500,500,"Regional MTC","Known breaks + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_random","AR1_0.6",0.12,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.12,500,500,"AquaMaps MTC","Mann-Kendall","neg",412,82.4,78.819,85.487,100
+"AquaMaps","both_random","AR1_0.6",0.12,500,500,"AquaMaps MTC","BP + GLS","pos",34,6.8,4.907,9.352,100
+"AquaMaps","both_random","AR1_0.6",0.12,500,500,"AquaMaps MTC","BP + GLS","neg",3,0.6,0.204,1.749,100
+"AquaMaps","both_random","AR1_0.6",0.12,500,500,"AquaMaps MTC","Known breaks + GLS","pos",238,47.6,43.257,51.979,100
+"AquaMaps","both_random","AR1_0.6",0.12,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.12,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.12,500,500,"Regional MTC","Mann-Kendall","neg",497,99.4,98.251,99.796,100
+"AquaMaps","both_random","AR1_0.6",0.12,500,500,"Regional MTC","BP + GLS","pos",30,6,4.235,8.436,100
+"AquaMaps","both_random","AR1_0.6",0.12,500,500,"Regional MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_random","AR1_0.6",0.12,500,500,"Regional MTC","Known breaks + GLS","pos",92,18.4,15.249,22.033,100
+"AquaMaps","both_random","AR1_0.6",0.12,500,500,"Regional MTC","Known breaks + GLS","neg",1,0.2,0.035,1.124,100
+"Regional","none","block",0.12,500,0,"AquaMaps MTC","Mann-Kendall","pos",500,100,99.238,100,0
+"Regional","none","block",0.12,500,0,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,0
+"Regional","none","block",0.12,500,0,"AquaMaps MTC","BP + GLS","pos",500,100,99.238,100,0
+"Regional","none","block",0.12,500,0,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,0
+"Regional","none","block",0.12,500,0,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,0
+"Regional","none","block",0.12,500,0,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,0
+"Regional","none","block",0.12,500,0,"Regional MTC","Mann-Kendall","pos",500,100,99.238,100,0
+"Regional","none","block",0.12,500,0,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,0
+"Regional","none","block",0.12,500,0,"Regional MTC","BP + GLS","pos",500,100,99.238,100,0
+"Regional","none","block",0.12,500,0,"Regional MTC","BP + GLS","neg",0,0,0,0.762,0
+"Regional","none","block",0.12,500,0,"Regional MTC","Known breaks + GLS","pos",500,100,99.238,100,0
+"Regional","none","block",0.12,500,0,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.12,500,0,"AquaMaps MTC","Mann-Kendall","pos",500,100,99.238,100,0
+"Regional","both_random","block",0.12,500,0,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.12,500,0,"AquaMaps MTC","BP + GLS","pos",500,100,99.238,100,0
+"Regional","both_random","block",0.12,500,0,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.12,500,0,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,0
+"Regional","both_random","block",0.12,500,0,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.12,500,0,"Regional MTC","Mann-Kendall","pos",500,100,99.238,100,0
+"Regional","both_random","block",0.12,500,0,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.12,500,0,"Regional MTC","BP + GLS","pos",500,100,99.238,100,0
+"Regional","both_random","block",0.12,500,0,"Regional MTC","BP + GLS","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.12,500,0,"Regional MTC","Known breaks + GLS","pos",500,100,99.238,100,0
+"Regional","both_random","block",0.12,500,0,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,0
+"AquaMaps","none","block",0.14,500,500,"AquaMaps MTC","Mann-Kendall","pos",500,100,99.238,100,100
+"AquaMaps","none","block",0.14,500,500,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.14,500,500,"AquaMaps MTC","BP + GLS","pos",58,11.6,9.081,14.704,100
+"AquaMaps","none","block",0.14,500,500,"AquaMaps MTC","BP + GLS","neg",5,1,0.428,2.319,100
+"AquaMaps","none","block",0.14,500,500,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,100
+"AquaMaps","none","block",0.14,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.14,500,500,"Regional MTC","Mann-Kendall","pos",479,95.8,93.665,97.237,100
+"AquaMaps","none","block",0.14,500,500,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.14,500,500,"Regional MTC","BP + GLS","pos",26,5.2,3.573,7.51,100
+"AquaMaps","none","block",0.14,500,500,"Regional MTC","BP + GLS","neg",3,0.6,0.204,1.749,100
+"AquaMaps","none","block",0.14,500,500,"Regional MTC","Known breaks + GLS","pos",422,84.4,80.958,87.317,100
+"AquaMaps","none","block",0.14,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","first","block",0.14,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","first","block",0.14,500,500,"AquaMaps MTC","Mann-Kendall","neg",29,5.8,4.068,8.206,100
+"AquaMaps","first","block",0.14,500,500,"AquaMaps MTC","BP + GLS","pos",91,18.2,15.065,21.82,100
+"AquaMaps","first","block",0.14,500,500,"AquaMaps MTC","BP + GLS","neg",4,0.8,0.312,2.039,100
+"AquaMaps","first","block",0.14,500,500,"AquaMaps MTC","Known breaks + GLS","pos",473,94.6,92.257,96.263,100
+"AquaMaps","first","block",0.14,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","first","block",0.14,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","first","block",0.14,500,500,"Regional MTC","Mann-Kendall","neg",369,73.8,69.775,77.462,100
+"AquaMaps","first","block",0.14,500,500,"Regional MTC","BP + GLS","pos",58,11.6,9.081,14.704,100
+"AquaMaps","first","block",0.14,500,500,"Regional MTC","BP + GLS","neg",2,0.4,0.11,1.447,100
+"AquaMaps","first","block",0.14,500,500,"Regional MTC","Known breaks + GLS","pos",194,38.8,34.63,43.141,100
+"AquaMaps","first","block",0.14,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.14,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.14,500,500,"AquaMaps MTC","Mann-Kendall","neg",452,90.4,87.501,92.683,100
+"AquaMaps","both_fixed","block",0.14,500,500,"AquaMaps MTC","BP + GLS","pos",42,8.4,6.274,11.16,100
+"AquaMaps","both_fixed","block",0.14,500,500,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.14,500,500,"AquaMaps MTC","Known breaks + GLS","pos",341,68.2,63.992,72.13,100
+"AquaMaps","both_fixed","block",0.14,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.14,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.14,500,500,"Regional MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_fixed","block",0.14,500,500,"Regional MTC","BP + GLS","pos",25,5,3.409,7.277,100
+"AquaMaps","both_fixed","block",0.14,500,500,"Regional MTC","BP + GLS","neg",2,0.4,0.11,1.447,100
+"AquaMaps","both_fixed","block",0.14,500,500,"Regional MTC","Known breaks + GLS","pos",81,16.2,13.23,19.685,100
+"AquaMaps","both_fixed","block",0.14,500,500,"Regional MTC","Known breaks + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_random","block",0.14,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.14,500,500,"AquaMaps MTC","Mann-Kendall","neg",437,87.4,84.203,90.027,100
+"AquaMaps","both_random","block",0.14,500,500,"AquaMaps MTC","BP + GLS","pos",44,8.8,6.621,11.608,100
+"AquaMaps","both_random","block",0.14,500,500,"AquaMaps MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_random","block",0.14,500,500,"AquaMaps MTC","Known breaks + GLS","pos",323,64.6,60.312,68.666,100
+"AquaMaps","both_random","block",0.14,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.14,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.14,500,500,"Regional MTC","Mann-Kendall","neg",497,99.4,98.251,99.796,100
+"AquaMaps","both_random","block",0.14,500,500,"Regional MTC","BP + GLS","pos",17,3.4,2.133,5.377,100
+"AquaMaps","both_random","block",0.14,500,500,"Regional MTC","BP + GLS","neg",8,1.6,0.813,3.125,100
+"AquaMaps","both_random","block",0.14,500,500,"Regional MTC","Known breaks + GLS","pos",97,19.4,16.173,23.094,100
+"AquaMaps","both_random","block",0.14,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.14,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.14,500,500,"AquaMaps MTC","Mann-Kendall","neg",447,89.4,86.395,91.804,100
+"AquaMaps","both_random","AR1_0",0.14,500,500,"AquaMaps MTC","BP + GLS","pos",56,11.2,8.726,14.265,100
+"AquaMaps","both_random","AR1_0",0.14,500,500,"AquaMaps MTC","BP + GLS","neg",3,0.6,0.204,1.749,100
+"AquaMaps","both_random","AR1_0",0.14,500,500,"AquaMaps MTC","Known breaks + GLS","pos",338,67.6,63.377,71.555,100
+"AquaMaps","both_random","AR1_0",0.14,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.14,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.14,500,500,"Regional MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_random","AR1_0",0.14,500,500,"Regional MTC","BP + GLS","pos",26,5.2,3.573,7.51,100
+"AquaMaps","both_random","AR1_0",0.14,500,500,"Regional MTC","BP + GLS","neg",13,2.6,1.526,4.397,100
+"AquaMaps","both_random","AR1_0",0.14,500,500,"Regional MTC","Known breaks + GLS","pos",126,25.2,21.593,29.185,100
+"AquaMaps","both_random","AR1_0",0.14,500,500,"Regional MTC","Known breaks + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_random","AR1_0.3",0.14,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.14,500,500,"AquaMaps MTC","Mann-Kendall","neg",412,82.4,78.819,85.487,100
+"AquaMaps","both_random","AR1_0.3",0.14,500,500,"AquaMaps MTC","BP + GLS","pos",26,5.2,3.573,7.51,100
+"AquaMaps","both_random","AR1_0.3",0.14,500,500,"AquaMaps MTC","BP + GLS","neg",2,0.4,0.11,1.447,100
+"AquaMaps","both_random","AR1_0.3",0.14,500,500,"AquaMaps MTC","Known breaks + GLS","pos",301,60.2,55.847,64.397,100
+"AquaMaps","both_random","AR1_0.3",0.14,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.14,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.14,500,500,"Regional MTC","Mann-Kendall","neg",498,99.6,98.553,99.89,100
+"AquaMaps","both_random","AR1_0.3",0.14,500,500,"Regional MTC","BP + GLS","pos",26,5.2,3.573,7.51,100
+"AquaMaps","both_random","AR1_0.3",0.14,500,500,"Regional MTC","BP + GLS","neg",5,1,0.428,2.319,100
+"AquaMaps","both_random","AR1_0.3",0.14,500,500,"Regional MTC","Known breaks + GLS","pos",106,21.2,17.844,24.995,100
+"AquaMaps","both_random","AR1_0.3",0.14,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.14,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.14,500,500,"AquaMaps MTC","Mann-Kendall","neg",383,76.6,72.695,80.1,100
+"AquaMaps","both_random","AR1_0.6",0.14,500,500,"AquaMaps MTC","BP + GLS","pos",41,8.2,6.102,10.936,100
+"AquaMaps","both_random","AR1_0.6",0.14,500,500,"AquaMaps MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_random","AR1_0.6",0.14,500,500,"AquaMaps MTC","Known breaks + GLS","pos",286,57.2,52.824,61.466,100
+"AquaMaps","both_random","AR1_0.6",0.14,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.14,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.14,500,500,"Regional MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_random","AR1_0.6",0.14,500,500,"Regional MTC","BP + GLS","pos",43,8.6,6.447,11.384,100
+"AquaMaps","both_random","AR1_0.6",0.14,500,500,"Regional MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_random","AR1_0.6",0.14,500,500,"Regional MTC","Known breaks + GLS","pos",133,26.6,22.916,30.641,100
+"AquaMaps","both_random","AR1_0.6",0.14,500,500,"Regional MTC","Known breaks + GLS","neg",2,0.4,0.11,1.447,100
+"Regional","none","block",0.14,500,0,"AquaMaps MTC","Mann-Kendall","pos",500,100,99.238,100,0
+"Regional","none","block",0.14,500,0,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,0
+"Regional","none","block",0.14,500,0,"AquaMaps MTC","BP + GLS","pos",500,100,99.238,100,0
+"Regional","none","block",0.14,500,0,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,0
+"Regional","none","block",0.14,500,0,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,0
+"Regional","none","block",0.14,500,0,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,0
+"Regional","none","block",0.14,500,0,"Regional MTC","Mann-Kendall","pos",500,100,99.238,100,0
+"Regional","none","block",0.14,500,0,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,0
+"Regional","none","block",0.14,500,0,"Regional MTC","BP + GLS","pos",500,100,99.238,100,0
+"Regional","none","block",0.14,500,0,"Regional MTC","BP + GLS","neg",0,0,0,0.762,0
+"Regional","none","block",0.14,500,0,"Regional MTC","Known breaks + GLS","pos",500,100,99.238,100,0
+"Regional","none","block",0.14,500,0,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.14,500,0,"AquaMaps MTC","Mann-Kendall","pos",500,100,99.238,100,0
+"Regional","both_random","block",0.14,500,0,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.14,500,0,"AquaMaps MTC","BP + GLS","pos",500,100,99.238,100,0
+"Regional","both_random","block",0.14,500,0,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.14,500,0,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,0
+"Regional","both_random","block",0.14,500,0,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.14,500,0,"Regional MTC","Mann-Kendall","pos",500,100,99.238,100,0
+"Regional","both_random","block",0.14,500,0,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.14,500,0,"Regional MTC","BP + GLS","pos",500,100,99.238,100,0
+"Regional","both_random","block",0.14,500,0,"Regional MTC","BP + GLS","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.14,500,0,"Regional MTC","Known breaks + GLS","pos",500,100,99.238,100,0
+"Regional","both_random","block",0.14,500,0,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,0
+"AquaMaps","none","block",0.16,500,500,"AquaMaps MTC","Mann-Kendall","pos",500,100,99.238,100,100
+"AquaMaps","none","block",0.16,500,500,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.16,500,500,"AquaMaps MTC","BP + GLS","pos",83,16.6,13.596,20.114,100
+"AquaMaps","none","block",0.16,500,500,"AquaMaps MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","none","block",0.16,500,500,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,100
+"AquaMaps","none","block",0.16,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.16,500,500,"Regional MTC","Mann-Kendall","pos",487,97.4,95.603,98.474,100
+"AquaMaps","none","block",0.16,500,500,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.16,500,500,"Regional MTC","BP + GLS","pos",36,7.2,5.246,9.807,100
+"AquaMaps","none","block",0.16,500,500,"Regional MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","none","block",0.16,500,500,"Regional MTC","Known breaks + GLS","pos",460,92,89.289,94.07,100
+"AquaMaps","none","block",0.16,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","first","block",0.16,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","first","block",0.16,500,500,"AquaMaps MTC","Mann-Kendall","neg",6,1.2,0.551,2.593,100
+"AquaMaps","first","block",0.16,500,500,"AquaMaps MTC","BP + GLS","pos",133,26.6,22.916,30.641,100
+"AquaMaps","first","block",0.16,500,500,"AquaMaps MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","first","block",0.16,500,500,"AquaMaps MTC","Known breaks + GLS","pos",488,97.6,95.852,98.622,100
+"AquaMaps","first","block",0.16,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","first","block",0.16,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","first","block",0.16,500,500,"Regional MTC","Mann-Kendall","neg",342,68.4,64.198,72.322,100
+"AquaMaps","first","block",0.16,500,500,"Regional MTC","BP + GLS","pos",69,13.8,11.052,17.1,100
+"AquaMaps","first","block",0.16,500,500,"Regional MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","first","block",0.16,500,500,"Regional MTC","Known breaks + GLS","pos",228,45.6,41.284,49.983,100
+"AquaMaps","first","block",0.16,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.16,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.16,500,500,"AquaMaps MTC","Mann-Kendall","neg",397,79.4,75.637,82.714,100
+"AquaMaps","both_fixed","block",0.16,500,500,"AquaMaps MTC","BP + GLS","pos",56,11.2,8.726,14.265,100
+"AquaMaps","both_fixed","block",0.16,500,500,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.16,500,500,"AquaMaps MTC","Known breaks + GLS","pos",375,75,71.024,78.595,100
+"AquaMaps","both_fixed","block",0.16,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.16,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.16,500,500,"Regional MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_fixed","block",0.16,500,500,"Regional MTC","BP + GLS","pos",41,8.2,6.102,10.936,100
+"AquaMaps","both_fixed","block",0.16,500,500,"Regional MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_fixed","block",0.16,500,500,"Regional MTC","Known breaks + GLS","pos",122,24.4,20.84,28.351,100
+"AquaMaps","both_fixed","block",0.16,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.16,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.16,500,500,"AquaMaps MTC","Mann-Kendall","neg",371,74.2,70.191,77.84,100
+"AquaMaps","both_random","block",0.16,500,500,"AquaMaps MTC","BP + GLS","pos",59,11.8,9.259,14.923,100
+"AquaMaps","both_random","block",0.16,500,500,"AquaMaps MTC","BP + GLS","neg",3,0.6,0.204,1.749,100
+"AquaMaps","both_random","block",0.16,500,500,"AquaMaps MTC","Known breaks + GLS","pos",377,75.4,71.441,78.972,100
+"AquaMaps","both_random","block",0.16,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.16,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.16,500,500,"Regional MTC","Mann-Kendall","neg",499,99.8,98.876,99.965,100
+"AquaMaps","both_random","block",0.16,500,500,"Regional MTC","BP + GLS","pos",29,5.8,4.068,8.206,100
+"AquaMaps","both_random","block",0.16,500,500,"Regional MTC","BP + GLS","neg",5,1,0.428,2.319,100
+"AquaMaps","both_random","block",0.16,500,500,"Regional MTC","Known breaks + GLS","pos",109,21.8,18.403,25.627,100
+"AquaMaps","both_random","block",0.16,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.16,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.16,500,500,"AquaMaps MTC","Mann-Kendall","neg",352,70.4,66.255,74.234,100
+"AquaMaps","both_random","AR1_0",0.16,500,500,"AquaMaps MTC","BP + GLS","pos",66,13.2,10.512,16.45,100
+"AquaMaps","both_random","AR1_0",0.16,500,500,"AquaMaps MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_random","AR1_0",0.16,500,500,"AquaMaps MTC","Known breaks + GLS","pos",378,75.6,71.649,79.16,100
+"AquaMaps","both_random","AR1_0",0.16,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.16,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.16,500,500,"Regional MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_random","AR1_0",0.16,500,500,"Regional MTC","BP + GLS","pos",32,6.4,4.57,8.895,100
+"AquaMaps","both_random","AR1_0",0.16,500,500,"Regional MTC","BP + GLS","neg",3,0.6,0.204,1.749,100
+"AquaMaps","both_random","AR1_0",0.16,500,500,"Regional MTC","Known breaks + GLS","pos",141,28.2,24.434,32.299,100
+"AquaMaps","both_random","AR1_0",0.16,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.16,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.16,500,500,"AquaMaps MTC","Mann-Kendall","neg",325,65,60.719,69.052,100
+"AquaMaps","both_random","AR1_0.3",0.16,500,500,"AquaMaps MTC","BP + GLS","pos",49,9.8,7.492,12.721,100
+"AquaMaps","both_random","AR1_0.3",0.16,500,500,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.16,500,500,"AquaMaps MTC","Known breaks + GLS","pos",334,66.8,62.558,70.786,100
+"AquaMaps","both_random","AR1_0.3",0.16,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.16,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.16,500,500,"Regional MTC","Mann-Kendall","neg",499,99.8,98.876,99.965,100
+"AquaMaps","both_random","AR1_0.3",0.16,500,500,"Regional MTC","BP + GLS","pos",34,6.8,4.907,9.352,100
+"AquaMaps","both_random","AR1_0.3",0.16,500,500,"Regional MTC","BP + GLS","neg",4,0.8,0.312,2.039,100
+"AquaMaps","both_random","AR1_0.3",0.16,500,500,"Regional MTC","Known breaks + GLS","pos",154,30.8,26.913,34.98,100
+"AquaMaps","both_random","AR1_0.3",0.16,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.16,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.16,500,500,"AquaMaps MTC","Mann-Kendall","neg",300,60,55.645,64.202,100
+"AquaMaps","both_random","AR1_0.6",0.16,500,500,"AquaMaps MTC","BP + GLS","pos",58,11.6,9.081,14.704,100
+"AquaMaps","both_random","AR1_0.6",0.16,500,500,"AquaMaps MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_random","AR1_0.6",0.16,500,500,"AquaMaps MTC","Known breaks + GLS","pos",349,69.8,65.637,73.661,100
+"AquaMaps","both_random","AR1_0.6",0.16,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.16,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.16,500,500,"Regional MTC","Mann-Kendall","neg",495,99,97.681,99.572,100
+"AquaMaps","both_random","AR1_0.6",0.16,500,500,"Regional MTC","BP + GLS","pos",48,9.6,7.317,12.499,100
+"AquaMaps","both_random","AR1_0.6",0.16,500,500,"Regional MTC","BP + GLS","neg",4,0.8,0.312,2.039,100
+"AquaMaps","both_random","AR1_0.6",0.16,500,500,"Regional MTC","Known breaks + GLS","pos",133,26.6,22.916,30.641,100
+"AquaMaps","both_random","AR1_0.6",0.16,500,500,"Regional MTC","Known breaks + GLS","neg",3,0.6,0.204,1.749,100
+"Regional","none","block",0.16,500,0,"AquaMaps MTC","Mann-Kendall","pos",500,100,99.238,100,0
+"Regional","none","block",0.16,500,0,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,0
+"Regional","none","block",0.16,500,0,"AquaMaps MTC","BP + GLS","pos",298,59.6,55.241,63.812,0
+"Regional","none","block",0.16,500,0,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,0
+"Regional","none","block",0.16,500,0,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,0
+"Regional","none","block",0.16,500,0,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,0
+"Regional","none","block",0.16,500,0,"Regional MTC","Mann-Kendall","pos",500,100,99.238,100,0
+"Regional","none","block",0.16,500,0,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,0
+"Regional","none","block",0.16,500,0,"Regional MTC","BP + GLS","pos",500,100,99.238,100,0
+"Regional","none","block",0.16,500,0,"Regional MTC","BP + GLS","neg",0,0,0,0.762,0
+"Regional","none","block",0.16,500,0,"Regional MTC","Known breaks + GLS","pos",500,100,99.238,100,0
+"Regional","none","block",0.16,500,0,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.16,500,0,"AquaMaps MTC","Mann-Kendall","pos",500,100,99.238,100,0
+"Regional","both_random","block",0.16,500,0,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.16,500,0,"AquaMaps MTC","BP + GLS","pos",398,79.6,75.848,82.9,0
+"Regional","both_random","block",0.16,500,0,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.16,500,0,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,0
+"Regional","both_random","block",0.16,500,0,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.16,500,0,"Regional MTC","Mann-Kendall","pos",500,100,99.238,100,0
+"Regional","both_random","block",0.16,500,0,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.16,500,0,"Regional MTC","BP + GLS","pos",483,96.6,94.623,97.867,0
+"Regional","both_random","block",0.16,500,0,"Regional MTC","BP + GLS","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.16,500,0,"Regional MTC","Known breaks + GLS","pos",500,100,99.238,100,0
+"Regional","both_random","block",0.16,500,0,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,0
+"AquaMaps","none","block",0.18,500,500,"AquaMaps MTC","Mann-Kendall","pos",500,100,99.238,100,100
+"AquaMaps","none","block",0.18,500,500,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.18,500,500,"AquaMaps MTC","BP + GLS","pos",106,21.2,17.844,24.995,100
+"AquaMaps","none","block",0.18,500,500,"AquaMaps MTC","BP + GLS","neg",5,1,0.428,2.319,100
+"AquaMaps","none","block",0.18,500,500,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,100
+"AquaMaps","none","block",0.18,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.18,500,500,"Regional MTC","Mann-Kendall","pos",497,99.4,98.251,99.796,100
+"AquaMaps","none","block",0.18,500,500,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.18,500,500,"Regional MTC","BP + GLS","pos",31,6.2,4.402,8.666,100
+"AquaMaps","none","block",0.18,500,500,"Regional MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.18,500,500,"Regional MTC","Known breaks + GLS","pos",476,95.2,92.957,96.754,100
+"AquaMaps","none","block",0.18,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","first","block",0.18,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","first","block",0.18,500,500,"AquaMaps MTC","Mann-Kendall","neg",1,0.2,0.035,1.124,100
+"AquaMaps","first","block",0.18,500,500,"AquaMaps MTC","BP + GLS","pos",135,27,23.295,31.056,100
+"AquaMaps","first","block",0.18,500,500,"AquaMaps MTC","BP + GLS","neg",3,0.6,0.204,1.749,100
+"AquaMaps","first","block",0.18,500,500,"AquaMaps MTC","Known breaks + GLS","pos",496,99.2,97.961,99.688,100
+"AquaMaps","first","block",0.18,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","first","block",0.18,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","first","block",0.18,500,500,"Regional MTC","Mann-Kendall","neg",292,58.4,54.032,62.64,100
+"AquaMaps","first","block",0.18,500,500,"Regional MTC","BP + GLS","pos",90,18,14.88,21.608,100
+"AquaMaps","first","block",0.18,500,500,"Regional MTC","BP + GLS","neg",2,0.4,0.11,1.447,100
+"AquaMaps","first","block",0.18,500,500,"Regional MTC","Known breaks + GLS","pos",269,53.8,49.418,58.124,100
+"AquaMaps","first","block",0.18,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.18,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.18,500,500,"AquaMaps MTC","Mann-Kendall","neg",278,55.6,51.219,59.896,100
+"AquaMaps","both_fixed","block",0.18,500,500,"AquaMaps MTC","BP + GLS","pos",67,13.4,10.691,16.667,100
+"AquaMaps","both_fixed","block",0.18,500,500,"AquaMaps MTC","BP + GLS","neg",5,1,0.428,2.319,100
+"AquaMaps","both_fixed","block",0.18,500,500,"AquaMaps MTC","Known breaks + GLS","pos",416,83.2,79.672,86.221,100
+"AquaMaps","both_fixed","block",0.18,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.18,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.18,500,500,"Regional MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_fixed","block",0.18,500,500,"Regional MTC","BP + GLS","pos",34,6.8,4.907,9.352,100
+"AquaMaps","both_fixed","block",0.18,500,500,"Regional MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.18,500,500,"Regional MTC","Known breaks + GLS","pos",164,32.8,28.83,37.033,100
+"AquaMaps","both_fixed","block",0.18,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.18,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.18,500,500,"AquaMaps MTC","Mann-Kendall","neg",248,49.6,45.237,53.969,100
+"AquaMaps","both_random","block",0.18,500,500,"AquaMaps MTC","BP + GLS","pos",68,13.6,10.871,16.884,100
+"AquaMaps","both_random","block",0.18,500,500,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.18,500,500,"AquaMaps MTC","Known breaks + GLS","pos",426,85.2,81.819,88.044,100
+"AquaMaps","both_random","block",0.18,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.18,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.18,500,500,"Regional MTC","Mann-Kendall","neg",498,99.6,98.553,99.89,100
+"AquaMaps","both_random","block",0.18,500,500,"Regional MTC","BP + GLS","pos",22,4.4,2.923,6.572,100
+"AquaMaps","both_random","block",0.18,500,500,"Regional MTC","BP + GLS","neg",4,0.8,0.312,2.039,100
+"AquaMaps","both_random","block",0.18,500,500,"Regional MTC","Known breaks + GLS","pos",132,26.4,22.727,30.433,100
+"AquaMaps","both_random","block",0.18,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.18,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.18,500,500,"AquaMaps MTC","Mann-Kendall","neg",247,49.4,45.039,53.77,100
+"AquaMaps","both_random","AR1_0",0.18,500,500,"AquaMaps MTC","BP + GLS","pos",72,14.4,11.594,17.749,100
+"AquaMaps","both_random","AR1_0",0.18,500,500,"AquaMaps MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_random","AR1_0",0.18,500,500,"AquaMaps MTC","Known breaks + GLS","pos",426,85.2,81.819,88.044,100
+"AquaMaps","both_random","AR1_0",0.18,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.18,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.18,500,500,"Regional MTC","Mann-Kendall","neg",497,99.4,98.251,99.796,100
+"AquaMaps","both_random","AR1_0",0.18,500,500,"Regional MTC","BP + GLS","pos",38,7.6,5.587,10.26,100
+"AquaMaps","both_random","AR1_0",0.18,500,500,"Regional MTC","BP + GLS","neg",5,1,0.428,2.319,100
+"AquaMaps","both_random","AR1_0",0.18,500,500,"Regional MTC","Known breaks + GLS","pos",179,35.8,31.721,40.096,100
+"AquaMaps","both_random","AR1_0",0.18,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.18,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.18,500,500,"AquaMaps MTC","Mann-Kendall","neg",242,48.4,44.048,52.776,100
+"AquaMaps","both_random","AR1_0.3",0.18,500,500,"AquaMaps MTC","BP + GLS","pos",50,10,7.668,12.942,100
+"AquaMaps","both_random","AR1_0.3",0.18,500,500,"AquaMaps MTC","BP + GLS","neg",2,0.4,0.11,1.447,100
+"AquaMaps","both_random","AR1_0.3",0.18,500,500,"AquaMaps MTC","Known breaks + GLS","pos",374,74.8,70.815,78.407,100
+"AquaMaps","both_random","AR1_0.3",0.18,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.18,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.18,500,500,"Regional MTC","Mann-Kendall","neg",497,99.4,98.251,99.796,100
+"AquaMaps","both_random","AR1_0.3",0.18,500,500,"Regional MTC","BP + GLS","pos",45,9,6.794,11.831,100
+"AquaMaps","both_random","AR1_0.3",0.18,500,500,"Regional MTC","BP + GLS","neg",4,0.8,0.312,2.039,100
+"AquaMaps","both_random","AR1_0.3",0.18,500,500,"Regional MTC","Known breaks + GLS","pos",165,33,29.022,37.238,100
+"AquaMaps","both_random","AR1_0.3",0.18,500,500,"Regional MTC","Known breaks + GLS","neg",2,0.4,0.11,1.447,100
+"AquaMaps","both_random","AR1_0.6",0.18,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.18,500,500,"AquaMaps MTC","Mann-Kendall","neg",231,46.2,41.876,50.582,100
+"AquaMaps","both_random","AR1_0.6",0.18,500,500,"AquaMaps MTC","BP + GLS","pos",80,16,13.048,19.471,100
+"AquaMaps","both_random","AR1_0.6",0.18,500,500,"AquaMaps MTC","BP + GLS","neg",2,0.4,0.11,1.447,100
+"AquaMaps","both_random","AR1_0.6",0.18,500,500,"AquaMaps MTC","Known breaks + GLS","pos",374,74.8,70.815,78.407,100
+"AquaMaps","both_random","AR1_0.6",0.18,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.18,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.18,500,500,"Regional MTC","Mann-Kendall","neg",491,98.2,96.615,99.05,100
+"AquaMaps","both_random","AR1_0.6",0.18,500,500,"Regional MTC","BP + GLS","pos",57,11.4,8.904,14.485,100
+"AquaMaps","both_random","AR1_0.6",0.18,500,500,"Regional MTC","BP + GLS","neg",2,0.4,0.11,1.447,100
+"AquaMaps","both_random","AR1_0.6",0.18,500,500,"Regional MTC","Known breaks + GLS","pos",169,33.8,29.791,38.056,100
+"AquaMaps","both_random","AR1_0.6",0.18,500,500,"Regional MTC","Known breaks + GLS","neg",1,0.2,0.035,1.124,100
+"Regional","none","block",0.18,500,0,"AquaMaps MTC","Mann-Kendall","pos",500,100,99.238,100,0
+"Regional","none","block",0.18,500,0,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,0
+"Regional","none","block",0.18,500,0,"AquaMaps MTC","BP + GLS","pos",440,88,84.858,90.563,0
+"Regional","none","block",0.18,500,0,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,0
+"Regional","none","block",0.18,500,0,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,0
+"Regional","none","block",0.18,500,0,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,0
+"Regional","none","block",0.18,500,0,"Regional MTC","Mann-Kendall","pos",500,100,99.238,100,0
+"Regional","none","block",0.18,500,0,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,0
+"Regional","none","block",0.18,500,0,"Regional MTC","BP + GLS","pos",73,14.6,11.775,17.965,0
+"Regional","none","block",0.18,500,0,"Regional MTC","BP + GLS","neg",0,0,0,0.762,0
+"Regional","none","block",0.18,500,0,"Regional MTC","Known breaks + GLS","pos",500,100,99.238,100,0
+"Regional","none","block",0.18,500,0,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.18,500,0,"AquaMaps MTC","Mann-Kendall","pos",500,100,99.238,100,0
+"Regional","both_random","block",0.18,500,0,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.18,500,0,"AquaMaps MTC","BP + GLS","pos",396,79.2,75.426,82.528,0
+"Regional","both_random","block",0.18,500,0,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.18,500,0,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,0
+"Regional","both_random","block",0.18,500,0,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.18,500,0,"Regional MTC","Mann-Kendall","pos",500,100,99.238,100,0
+"Regional","both_random","block",0.18,500,0,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.18,500,0,"Regional MTC","BP + GLS","pos",307,61.4,57.061,65.565,0
+"Regional","both_random","block",0.18,500,0,"Regional MTC","BP + GLS","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.18,500,0,"Regional MTC","Known breaks + GLS","pos",500,100,99.238,100,0
+"Regional","both_random","block",0.18,500,0,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,0
+"AquaMaps","none","block",0.19,500,500,"AquaMaps MTC","Mann-Kendall","pos",500,100,99.238,100,100
+"AquaMaps","none","block",0.19,500,500,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.19,500,500,"AquaMaps MTC","BP + GLS","pos",112,22.4,18.964,26.257,100
+"AquaMaps","none","block",0.19,500,500,"AquaMaps MTC","BP + GLS","neg",3,0.6,0.204,1.749,100
+"AquaMaps","none","block",0.19,500,500,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,100
+"AquaMaps","none","block",0.19,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.19,500,500,"Regional MTC","Mann-Kendall","pos",498,99.6,98.553,99.89,100
+"AquaMaps","none","block",0.19,500,500,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.19,500,500,"Regional MTC","BP + GLS","pos",43,8.6,6.447,11.384,100
+"AquaMaps","none","block",0.19,500,500,"Regional MTC","BP + GLS","neg",2,0.4,0.11,1.447,100
+"AquaMaps","none","block",0.19,500,500,"Regional MTC","Known breaks + GLS","pos",487,97.4,95.603,98.474,100
+"AquaMaps","none","block",0.19,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","first","block",0.19,500,500,"AquaMaps MTC","Mann-Kendall","pos",3,0.6,0.204,1.749,100
+"AquaMaps","first","block",0.19,500,500,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"AquaMaps","first","block",0.19,500,500,"AquaMaps MTC","BP + GLS","pos",138,27.6,23.864,31.678,100
+"AquaMaps","first","block",0.19,500,500,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","first","block",0.19,500,500,"AquaMaps MTC","Known breaks + GLS","pos",497,99.4,98.251,99.796,100
+"AquaMaps","first","block",0.19,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","first","block",0.19,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","first","block",0.19,500,500,"Regional MTC","Mann-Kendall","neg",239,47.8,43.455,52.179,100
+"AquaMaps","first","block",0.19,500,500,"Regional MTC","BP + GLS","pos",91,18.2,15.065,21.82,100
+"AquaMaps","first","block",0.19,500,500,"Regional MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","first","block",0.19,500,500,"Regional MTC","Known breaks + GLS","pos",333,66.6,62.353,70.594,100
+"AquaMaps","first","block",0.19,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.19,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.19,500,500,"AquaMaps MTC","Mann-Kendall","neg",222,44.4,40.104,48.781,100
+"AquaMaps","both_fixed","block",0.19,500,500,"AquaMaps MTC","BP + GLS","pos",76,15.2,12.319,18.611,100
+"AquaMaps","both_fixed","block",0.19,500,500,"AquaMaps MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_fixed","block",0.19,500,500,"AquaMaps MTC","Known breaks + GLS","pos",443,88.6,85.515,91.096,100
+"AquaMaps","both_fixed","block",0.19,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.19,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.19,500,500,"Regional MTC","Mann-Kendall","neg",498,99.6,98.553,99.89,100
+"AquaMaps","both_fixed","block",0.19,500,500,"Regional MTC","BP + GLS","pos",28,5.6,3.903,7.975,100
+"AquaMaps","both_fixed","block",0.19,500,500,"Regional MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.19,500,500,"Regional MTC","Known breaks + GLS","pos",162,32.4,28.445,36.623,100
+"AquaMaps","both_fixed","block",0.19,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.19,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.19,500,500,"AquaMaps MTC","Mann-Kendall","neg",195,39,34.824,43.344,100
+"AquaMaps","both_random","block",0.19,500,500,"AquaMaps MTC","BP + GLS","pos",71,14.2,11.413,17.533,100
+"AquaMaps","both_random","block",0.19,500,500,"AquaMaps MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_random","block",0.19,500,500,"AquaMaps MTC","Known breaks + GLS","pos",440,88,84.858,90.563,100
+"AquaMaps","both_random","block",0.19,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.19,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.19,500,500,"Regional MTC","Mann-Kendall","neg",497,99.4,98.251,99.796,100
+"AquaMaps","both_random","block",0.19,500,500,"Regional MTC","BP + GLS","pos",22,4.4,2.923,6.572,100
+"AquaMaps","both_random","block",0.19,500,500,"Regional MTC","BP + GLS","neg",4,0.8,0.312,2.039,100
+"AquaMaps","both_random","block",0.19,500,500,"Regional MTC","Known breaks + GLS","pos",145,29,25.195,33.126,100
+"AquaMaps","both_random","block",0.19,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.19,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.19,500,500,"AquaMaps MTC","Mann-Kendall","neg",181,36.2,32.108,40.503,100
+"AquaMaps","both_random","AR1_0",0.19,500,500,"AquaMaps MTC","BP + GLS","pos",91,18.2,15.065,21.82,100
+"AquaMaps","both_random","AR1_0",0.19,500,500,"AquaMaps MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_random","AR1_0",0.19,500,500,"AquaMaps MTC","Known breaks + GLS","pos",441,88.2,85.077,90.741,100
+"AquaMaps","both_random","AR1_0",0.19,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.19,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.19,500,500,"Regional MTC","Mann-Kendall","neg",500,100,99.238,100,100
+"AquaMaps","both_random","AR1_0",0.19,500,500,"Regional MTC","BP + GLS","pos",32,6.4,4.57,8.895,100
+"AquaMaps","both_random","AR1_0",0.19,500,500,"Regional MTC","BP + GLS","neg",9,1.8,0.95,3.385,100
+"AquaMaps","both_random","AR1_0",0.19,500,500,"Regional MTC","Known breaks + GLS","pos",179,35.8,31.721,40.096,100
+"AquaMaps","both_random","AR1_0",0.19,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.19,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.19,500,500,"AquaMaps MTC","Mann-Kendall","neg",170,34,29.984,38.26,100
+"AquaMaps","both_random","AR1_0.3",0.19,500,500,"AquaMaps MTC","BP + GLS","pos",62,12.4,9.795,15.579,100
+"AquaMaps","both_random","AR1_0.3",0.19,500,500,"AquaMaps MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_random","AR1_0.3",0.19,500,500,"AquaMaps MTC","Known breaks + GLS","pos",405,81,77.33,84.197,100
+"AquaMaps","both_random","AR1_0.3",0.19,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.19,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.19,500,500,"Regional MTC","Mann-Kendall","neg",494,98.8,97.407,99.449,100
+"AquaMaps","both_random","AR1_0.3",0.19,500,500,"Regional MTC","BP + GLS","pos",32,6.4,4.57,8.895,100
+"AquaMaps","both_random","AR1_0.3",0.19,500,500,"Regional MTC","BP + GLS","neg",6,1.2,0.551,2.593,100
+"AquaMaps","both_random","AR1_0.3",0.19,500,500,"Regional MTC","Known breaks + GLS","pos",175,35,30.948,39.281,100
+"AquaMaps","both_random","AR1_0.3",0.19,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.19,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.19,500,500,"AquaMaps MTC","Mann-Kendall","neg",203,40.6,36.383,44.96,100
+"AquaMaps","both_random","AR1_0.6",0.19,500,500,"AquaMaps MTC","BP + GLS","pos",72,14.4,11.594,17.749,100
+"AquaMaps","both_random","AR1_0.6",0.19,500,500,"AquaMaps MTC","BP + GLS","neg",4,0.8,0.312,2.039,100
+"AquaMaps","both_random","AR1_0.6",0.19,500,500,"AquaMaps MTC","Known breaks + GLS","pos",379,75.8,71.858,79.348,100
+"AquaMaps","both_random","AR1_0.6",0.19,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.19,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.19,500,500,"Regional MTC","Mann-Kendall","neg",485,97,95.11,98.174,100
+"AquaMaps","both_random","AR1_0.6",0.19,500,500,"Regional MTC","BP + GLS","pos",46,9.2,6.968,12.054,100
+"AquaMaps","both_random","AR1_0.6",0.19,500,500,"Regional MTC","BP + GLS","neg",6,1.2,0.551,2.593,100
+"AquaMaps","both_random","AR1_0.6",0.19,500,500,"Regional MTC","Known breaks + GLS","pos",174,34.8,30.755,39.077,100
+"AquaMaps","both_random","AR1_0.6",0.19,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"Regional","none","block",0.19,500,0,"AquaMaps MTC","Mann-Kendall","pos",500,100,99.238,100,0
+"Regional","none","block",0.19,500,0,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,0
+"Regional","none","block",0.19,500,0,"AquaMaps MTC","BP + GLS","pos",197,39.4,35.213,43.748,0
+"Regional","none","block",0.19,500,0,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,0
+"Regional","none","block",0.19,500,0,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,0
+"Regional","none","block",0.19,500,0,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,0
+"Regional","none","block",0.19,500,0,"Regional MTC","Mann-Kendall","pos",500,100,99.238,100,0
+"Regional","none","block",0.19,500,0,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,0
+"Regional","none","block",0.19,500,0,"Regional MTC","BP + GLS","pos",206,41.2,36.969,45.565,0
+"Regional","none","block",0.19,500,0,"Regional MTC","BP + GLS","neg",0,0,0,0.762,0
+"Regional","none","block",0.19,500,0,"Regional MTC","Known breaks + GLS","pos",500,100,99.238,100,0
+"Regional","none","block",0.19,500,0,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.19,500,0,"AquaMaps MTC","Mann-Kendall","pos",500,100,99.238,100,0
+"Regional","both_random","block",0.19,500,0,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.19,500,0,"AquaMaps MTC","BP + GLS","pos",156,31.2,27.295,35.391,0
+"Regional","both_random","block",0.19,500,0,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.19,500,0,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,0
+"Regional","both_random","block",0.19,500,0,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.19,500,0,"Regional MTC","Mann-Kendall","pos",500,100,99.238,100,0
+"Regional","both_random","block",0.19,500,0,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.19,500,0,"Regional MTC","BP + GLS","pos",259,51.8,47.423,56.149,0
+"Regional","both_random","block",0.19,500,0,"Regional MTC","BP + GLS","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.19,500,0,"Regional MTC","Known breaks + GLS","pos",500,100,99.238,100,0
+"Regional","both_random","block",0.19,500,0,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,0
+"AquaMaps","none","block",0.2,500,500,"AquaMaps MTC","Mann-Kendall","pos",500,100,99.238,100,100
+"AquaMaps","none","block",0.2,500,500,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.2,500,500,"AquaMaps MTC","BP + GLS","pos",130,26,22.349,30.017,100
+"AquaMaps","none","block",0.2,500,500,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.2,500,500,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,100
+"AquaMaps","none","block",0.2,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.2,500,500,"Regional MTC","Mann-Kendall","pos",500,100,99.238,100,100
+"AquaMaps","none","block",0.2,500,500,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.2,500,500,"Regional MTC","BP + GLS","pos",38,7.6,5.587,10.26,100
+"AquaMaps","none","block",0.2,500,500,"Regional MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","none","block",0.2,500,500,"Regional MTC","Known breaks + GLS","pos",487,97.4,95.603,98.474,100
+"AquaMaps","none","block",0.2,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","first","block",0.2,500,500,"AquaMaps MTC","Mann-Kendall","pos",12,2.4,1.378,4.148,100
+"AquaMaps","first","block",0.2,500,500,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"AquaMaps","first","block",0.2,500,500,"AquaMaps MTC","BP + GLS","pos",176,35.2,31.141,39.485,100
+"AquaMaps","first","block",0.2,500,500,"AquaMaps MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","first","block",0.2,500,500,"AquaMaps MTC","Known breaks + GLS","pos",497,99.4,98.251,99.796,100
+"AquaMaps","first","block",0.2,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","first","block",0.2,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","first","block",0.2,500,500,"Regional MTC","Mann-Kendall","neg",217,43.4,39.122,47.778,100
+"AquaMaps","first","block",0.2,500,500,"Regional MTC","BP + GLS","pos",85,17,13.962,20.541,100
+"AquaMaps","first","block",0.2,500,500,"Regional MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","first","block",0.2,500,500,"Regional MTC","Known breaks + GLS","pos",357,71.4,67.288,75.186,100
+"AquaMaps","first","block",0.2,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.2,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.2,500,500,"AquaMaps MTC","Mann-Kendall","neg",173,34.6,30.562,38.873,100
+"AquaMaps","both_fixed","block",0.2,500,500,"AquaMaps MTC","BP + GLS","pos",75,15,12.138,18.396,100
+"AquaMaps","both_fixed","block",0.2,500,500,"AquaMaps MTC","BP + GLS","neg",2,0.4,0.11,1.447,100
+"AquaMaps","both_fixed","block",0.2,500,500,"AquaMaps MTC","Known breaks + GLS","pos",454,90.8,87.946,93.032,100
+"AquaMaps","both_fixed","block",0.2,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.2,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.2,500,500,"Regional MTC","Mann-Kendall","neg",499,99.8,98.876,99.965,100
+"AquaMaps","both_fixed","block",0.2,500,500,"Regional MTC","BP + GLS","pos",32,6.4,4.57,8.895,100
+"AquaMaps","both_fixed","block",0.2,500,500,"Regional MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.2,500,500,"Regional MTC","Known breaks + GLS","pos",172,34.4,30.369,38.669,100
+"AquaMaps","both_fixed","block",0.2,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.2,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.2,500,500,"AquaMaps MTC","Mann-Kendall","neg",118,23.6,20.088,27.515,100
+"AquaMaps","both_random","block",0.2,500,500,"AquaMaps MTC","BP + GLS","pos",88,17.6,14.513,21.181,100
+"AquaMaps","both_random","block",0.2,500,500,"AquaMaps MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_random","block",0.2,500,500,"AquaMaps MTC","Known breaks + GLS","pos",442,88.4,85.296,90.919,100
+"AquaMaps","both_random","block",0.2,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.2,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.2,500,500,"Regional MTC","Mann-Kendall","neg",494,98.8,97.407,99.449,100
+"AquaMaps","both_random","block",0.2,500,500,"Regional MTC","BP + GLS","pos",33,6.6,4.738,9.124,100
+"AquaMaps","both_random","block",0.2,500,500,"Regional MTC","BP + GLS","neg",5,1,0.428,2.319,100
+"AquaMaps","both_random","block",0.2,500,500,"Regional MTC","Known breaks + GLS","pos",183,36.6,32.495,40.91,100
+"AquaMaps","both_random","block",0.2,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.2,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.2,500,500,"AquaMaps MTC","Mann-Kendall","neg",132,26.4,22.727,30.433,100
+"AquaMaps","both_random","AR1_0",0.2,500,500,"AquaMaps MTC","BP + GLS","pos",82,16.4,13.413,19.9,100
+"AquaMaps","both_random","AR1_0",0.2,500,500,"AquaMaps MTC","BP + GLS","neg",3,0.6,0.204,1.749,100
+"AquaMaps","both_random","AR1_0",0.2,500,500,"AquaMaps MTC","Known breaks + GLS","pos",432,86.4,83.116,89.129,100
+"AquaMaps","both_random","AR1_0",0.2,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.2,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.2,500,500,"Regional MTC","Mann-Kendall","neg",498,99.6,98.553,99.89,100
+"AquaMaps","both_random","AR1_0",0.2,500,500,"Regional MTC","BP + GLS","pos",31,6.2,4.402,8.666,100
+"AquaMaps","both_random","AR1_0",0.2,500,500,"Regional MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_random","AR1_0",0.2,500,500,"Regional MTC","Known breaks + GLS","pos",203,40.6,36.383,44.96,100
+"AquaMaps","both_random","AR1_0",0.2,500,500,"Regional MTC","Known breaks + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_random","AR1_0.3",0.2,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.2,500,500,"AquaMaps MTC","Mann-Kendall","neg",136,27.2,23.484,31.263,100
+"AquaMaps","both_random","AR1_0.3",0.2,500,500,"AquaMaps MTC","BP + GLS","pos",78,15.6,12.683,19.042,100
+"AquaMaps","both_random","AR1_0.3",0.2,500,500,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.2,500,500,"AquaMaps MTC","Known breaks + GLS","pos",421,84.2,80.744,87.135,100
+"AquaMaps","both_random","AR1_0.3",0.2,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.2,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.2,500,500,"Regional MTC","Mann-Kendall","neg",496,99.2,97.961,99.688,100
+"AquaMaps","both_random","AR1_0.3",0.2,500,500,"Regional MTC","BP + GLS","pos",38,7.6,5.587,10.26,100
+"AquaMaps","both_random","AR1_0.3",0.2,500,500,"Regional MTC","BP + GLS","neg",6,1.2,0.551,2.593,100
+"AquaMaps","both_random","AR1_0.3",0.2,500,500,"Regional MTC","Known breaks + GLS","pos",188,37.6,33.464,41.925,100
+"AquaMaps","both_random","AR1_0.3",0.2,500,500,"Regional MTC","Known breaks + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_random","AR1_0.6",0.2,500,500,"AquaMaps MTC","Mann-Kendall","pos",1,0.2,0.035,1.124,100
+"AquaMaps","both_random","AR1_0.6",0.2,500,500,"AquaMaps MTC","Mann-Kendall","neg",139,27.8,24.054,31.885,100
+"AquaMaps","both_random","AR1_0.6",0.2,500,500,"AquaMaps MTC","BP + GLS","pos",81,16.2,13.23,19.685,100
+"AquaMaps","both_random","AR1_0.6",0.2,500,500,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.2,500,500,"AquaMaps MTC","Known breaks + GLS","pos",414,82.8,79.245,85.855,100
+"AquaMaps","both_random","AR1_0.6",0.2,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.2,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.2,500,500,"Regional MTC","Mann-Kendall","neg",490,98,96.358,98.91,100
+"AquaMaps","both_random","AR1_0.6",0.2,500,500,"Regional MTC","BP + GLS","pos",54,10.8,8.372,13.826,100
+"AquaMaps","both_random","AR1_0.6",0.2,500,500,"Regional MTC","BP + GLS","neg",4,0.8,0.312,2.039,100
+"AquaMaps","both_random","AR1_0.6",0.2,500,500,"Regional MTC","Known breaks + GLS","pos",200,40,35.798,44.355,100
+"AquaMaps","both_random","AR1_0.6",0.2,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"Regional","none","block",0.2,500,0,"AquaMaps MTC","Mann-Kendall","pos",500,100,99.238,100,0
+"Regional","none","block",0.2,500,0,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,0
+"Regional","none","block",0.2,500,0,"AquaMaps MTC","BP + GLS","pos",14,2.8,1.675,4.645,0
+"Regional","none","block",0.2,500,0,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,0
+"Regional","none","block",0.2,500,0,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,0
+"Regional","none","block",0.2,500,0,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,0
+"Regional","none","block",0.2,500,0,"Regional MTC","Mann-Kendall","pos",500,100,99.238,100,0
+"Regional","none","block",0.2,500,0,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,0
+"Regional","none","block",0.2,500,0,"Regional MTC","BP + GLS","pos",354,70.8,66.668,74.615,0
+"Regional","none","block",0.2,500,0,"Regional MTC","BP + GLS","neg",0,0,0,0.762,0
+"Regional","none","block",0.2,500,0,"Regional MTC","Known breaks + GLS","pos",500,100,99.238,100,0
+"Regional","none","block",0.2,500,0,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.2,500,0,"AquaMaps MTC","Mann-Kendall","pos",500,100,99.238,100,0
+"Regional","both_random","block",0.2,500,0,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.2,500,0,"AquaMaps MTC","BP + GLS","pos",42,8.4,6.274,11.16,0
+"Regional","both_random","block",0.2,500,0,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.2,500,0,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,0
+"Regional","both_random","block",0.2,500,0,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.2,500,0,"Regional MTC","Mann-Kendall","pos",500,100,99.238,100,0
+"Regional","both_random","block",0.2,500,0,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.2,500,0,"Regional MTC","BP + GLS","pos",333,66.6,62.353,70.594,0
+"Regional","both_random","block",0.2,500,0,"Regional MTC","BP + GLS","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.2,500,0,"Regional MTC","Known breaks + GLS","pos",500,100,99.238,100,0
+"Regional","both_random","block",0.2,500,0,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,0
+"AquaMaps","none","block",0.22,500,500,"AquaMaps MTC","Mann-Kendall","pos",500,100,99.238,100,100
+"AquaMaps","none","block",0.22,500,500,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.22,500,500,"AquaMaps MTC","BP + GLS","pos",133,26.6,22.916,30.641,100
+"AquaMaps","none","block",0.22,500,500,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.22,500,500,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,100
+"AquaMaps","none","block",0.22,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.22,500,500,"Regional MTC","Mann-Kendall","pos",500,100,99.238,100,100
+"AquaMaps","none","block",0.22,500,500,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.22,500,500,"Regional MTC","BP + GLS","pos",47,9.4,7.143,12.277,100
+"AquaMaps","none","block",0.22,500,500,"Regional MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","none","block",0.22,500,500,"Regional MTC","Known breaks + GLS","pos",495,99,97.681,99.572,100
+"AquaMaps","none","block",0.22,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","first","block",0.22,500,500,"AquaMaps MTC","Mann-Kendall","pos",67,13.4,10.691,16.667,100
+"AquaMaps","first","block",0.22,500,500,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"AquaMaps","first","block",0.22,500,500,"AquaMaps MTC","BP + GLS","pos",158,31.6,27.678,35.802,100
+"AquaMaps","first","block",0.22,500,500,"AquaMaps MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","first","block",0.22,500,500,"AquaMaps MTC","Known breaks + GLS","pos",498,99.6,98.553,99.89,100
+"AquaMaps","first","block",0.22,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","first","block",0.22,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","first","block",0.22,500,500,"Regional MTC","Mann-Kendall","neg",174,34.8,30.755,39.077,100
+"AquaMaps","first","block",0.22,500,500,"Regional MTC","BP + GLS","pos",105,21,17.658,24.785,100
+"AquaMaps","first","block",0.22,500,500,"Regional MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","first","block",0.22,500,500,"Regional MTC","Known breaks + GLS","pos",377,75.4,71.441,78.972,100
+"AquaMaps","first","block",0.22,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.22,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.22,500,500,"AquaMaps MTC","Mann-Kendall","neg",77,15.4,12.501,18.827,100
+"AquaMaps","both_fixed","block",0.22,500,500,"AquaMaps MTC","BP + GLS","pos",88,17.6,14.513,21.181,100
+"AquaMaps","both_fixed","block",0.22,500,500,"AquaMaps MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_fixed","block",0.22,500,500,"AquaMaps MTC","Known breaks + GLS","pos",472,94.4,92.025,96.097,100
+"AquaMaps","both_fixed","block",0.22,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.22,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.22,500,500,"Regional MTC","Mann-Kendall","neg",499,99.8,98.876,99.965,100
+"AquaMaps","both_fixed","block",0.22,500,500,"Regional MTC","BP + GLS","pos",36,7.2,5.246,9.807,100
+"AquaMaps","both_fixed","block",0.22,500,500,"Regional MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.22,500,500,"Regional MTC","Known breaks + GLS","pos",187,37.4,33.27,41.722,100
+"AquaMaps","both_fixed","block",0.22,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.22,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.22,500,500,"AquaMaps MTC","Mann-Kendall","neg",47,9.4,7.143,12.277,100
+"AquaMaps","both_random","block",0.22,500,500,"AquaMaps MTC","BP + GLS","pos",87,17.4,14.329,20.968,100
+"AquaMaps","both_random","block",0.22,500,500,"AquaMaps MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_random","block",0.22,500,500,"AquaMaps MTC","Known breaks + GLS","pos",467,93.4,90.876,95.262,100
+"AquaMaps","both_random","block",0.22,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.22,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.22,500,500,"Regional MTC","Mann-Kendall","neg",496,99.2,97.961,99.688,100
+"AquaMaps","both_random","block",0.22,500,500,"Regional MTC","BP + GLS","pos",42,8.4,6.274,11.16,100
+"AquaMaps","both_random","block",0.22,500,500,"Regional MTC","BP + GLS","neg",2,0.4,0.11,1.447,100
+"AquaMaps","both_random","block",0.22,500,500,"Regional MTC","Known breaks + GLS","pos",200,40,35.798,44.355,100
+"AquaMaps","both_random","block",0.22,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.22,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.22,500,500,"AquaMaps MTC","Mann-Kendall","neg",43,8.6,6.447,11.384,100
+"AquaMaps","both_random","AR1_0",0.22,500,500,"AquaMaps MTC","BP + GLS","pos",109,21.8,18.403,25.627,100
+"AquaMaps","both_random","AR1_0",0.22,500,500,"AquaMaps MTC","BP + GLS","neg",2,0.4,0.11,1.447,100
+"AquaMaps","both_random","AR1_0",0.22,500,500,"AquaMaps MTC","Known breaks + GLS","pos",474,94.8,92.49,96.427,100
+"AquaMaps","both_random","AR1_0",0.22,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.22,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.22,500,500,"Regional MTC","Mann-Kendall","neg",499,99.8,98.876,99.965,100
+"AquaMaps","both_random","AR1_0",0.22,500,500,"Regional MTC","BP + GLS","pos",36,7.2,5.246,9.807,100
+"AquaMaps","both_random","AR1_0",0.22,500,500,"Regional MTC","BP + GLS","neg",3,0.6,0.204,1.749,100
+"AquaMaps","both_random","AR1_0",0.22,500,500,"Regional MTC","Known breaks + GLS","pos",261,52.2,47.821,56.545,100
+"AquaMaps","both_random","AR1_0",0.22,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.22,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.22,500,500,"AquaMaps MTC","Mann-Kendall","neg",67,13.4,10.691,16.667,100
+"AquaMaps","both_random","AR1_0.3",0.22,500,500,"AquaMaps MTC","BP + GLS","pos",77,15.4,12.501,18.827,100
+"AquaMaps","both_random","AR1_0.3",0.22,500,500,"AquaMaps MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_random","AR1_0.3",0.22,500,500,"AquaMaps MTC","Known breaks + GLS","pos",452,90.4,87.501,92.683,100
+"AquaMaps","both_random","AR1_0.3",0.22,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.22,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.22,500,500,"Regional MTC","Mann-Kendall","neg",491,98.2,96.615,99.05,100
+"AquaMaps","both_random","AR1_0.3",0.22,500,500,"Regional MTC","BP + GLS","pos",41,8.2,6.102,10.936,100
+"AquaMaps","both_random","AR1_0.3",0.22,500,500,"Regional MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_random","AR1_0.3",0.22,500,500,"Regional MTC","Known breaks + GLS","pos",214,42.8,38.534,47.176,100
+"AquaMaps","both_random","AR1_0.3",0.22,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.22,500,500,"AquaMaps MTC","Mann-Kendall","pos",1,0.2,0.035,1.124,100
+"AquaMaps","both_random","AR1_0.6",0.22,500,500,"AquaMaps MTC","Mann-Kendall","neg",81,16.2,13.23,19.685,100
+"AquaMaps","both_random","AR1_0.6",0.22,500,500,"AquaMaps MTC","BP + GLS","pos",115,23,19.525,26.886,100
+"AquaMaps","both_random","AR1_0.6",0.22,500,500,"AquaMaps MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_random","AR1_0.6",0.22,500,500,"AquaMaps MTC","Known breaks + GLS","pos",442,88.4,85.296,90.919,100
+"AquaMaps","both_random","AR1_0.6",0.22,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.22,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.22,500,500,"Regional MTC","Mann-Kendall","neg",475,95,92.723,96.591,100
+"AquaMaps","both_random","AR1_0.6",0.22,500,500,"Regional MTC","BP + GLS","pos",56,11.2,8.726,14.265,100
+"AquaMaps","both_random","AR1_0.6",0.22,500,500,"Regional MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.22,500,500,"Regional MTC","Known breaks + GLS","pos",205,41,36.773,45.364,100
+"AquaMaps","both_random","AR1_0.6",0.22,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"Regional","none","block",0.22,500,0,"AquaMaps MTC","Mann-Kendall","pos",500,100,99.238,100,0
+"Regional","none","block",0.22,500,0,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,0
+"Regional","none","block",0.22,500,0,"AquaMaps MTC","BP + GLS","pos",8,1.6,0.813,3.125,0
+"Regional","none","block",0.22,500,0,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,0
+"Regional","none","block",0.22,500,0,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,0
+"Regional","none","block",0.22,500,0,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,0
+"Regional","none","block",0.22,500,0,"Regional MTC","Mann-Kendall","pos",500,100,99.238,100,0
+"Regional","none","block",0.22,500,0,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,0
+"Regional","none","block",0.22,500,0,"Regional MTC","BP + GLS","pos",83,16.6,13.596,20.114,0
+"Regional","none","block",0.22,500,0,"Regional MTC","BP + GLS","neg",0,0,0,0.762,0
+"Regional","none","block",0.22,500,0,"Regional MTC","Known breaks + GLS","pos",500,100,99.238,100,0
+"Regional","none","block",0.22,500,0,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.22,500,0,"AquaMaps MTC","Mann-Kendall","pos",500,100,99.238,100,0
+"Regional","both_random","block",0.22,500,0,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.22,500,0,"AquaMaps MTC","BP + GLS","pos",109,21.8,18.403,25.627,0
+"Regional","both_random","block",0.22,500,0,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.22,500,0,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,0
+"Regional","both_random","block",0.22,500,0,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.22,500,0,"Regional MTC","Mann-Kendall","pos",500,100,99.238,100,0
+"Regional","both_random","block",0.22,500,0,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.22,500,0,"Regional MTC","BP + GLS","pos",163,32.6,28.637,36.828,0
+"Regional","both_random","block",0.22,500,0,"Regional MTC","BP + GLS","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.22,500,0,"Regional MTC","Known breaks + GLS","pos",500,100,99.238,100,0
+"Regional","both_random","block",0.22,500,0,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,0
+"AquaMaps","none","block",0.24,500,500,"AquaMaps MTC","Mann-Kendall","pos",500,100,99.238,100,100
+"AquaMaps","none","block",0.24,500,500,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.24,500,500,"AquaMaps MTC","BP + GLS","pos",142,28.4,24.624,32.506,100
+"AquaMaps","none","block",0.24,500,500,"AquaMaps MTC","BP + GLS","neg",3,0.6,0.204,1.749,100
+"AquaMaps","none","block",0.24,500,500,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,100
+"AquaMaps","none","block",0.24,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.24,500,500,"Regional MTC","Mann-Kendall","pos",500,100,99.238,100,100
+"AquaMaps","none","block",0.24,500,500,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.24,500,500,"Regional MTC","BP + GLS","pos",58,11.6,9.081,14.704,100
+"AquaMaps","none","block",0.24,500,500,"Regional MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.24,500,500,"Regional MTC","Known breaks + GLS","pos",496,99.2,97.961,99.688,100
+"AquaMaps","none","block",0.24,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","first","block",0.24,500,500,"AquaMaps MTC","Mann-Kendall","pos",189,37.8,33.658,42.128,100
+"AquaMaps","first","block",0.24,500,500,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"AquaMaps","first","block",0.24,500,500,"AquaMaps MTC","BP + GLS","pos",177,35.4,31.334,39.688,100
+"AquaMaps","first","block",0.24,500,500,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","first","block",0.24,500,500,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,100
+"AquaMaps","first","block",0.24,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","first","block",0.24,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","first","block",0.24,500,500,"Regional MTC","Mann-Kendall","neg",107,21.4,18.03,25.206,100
+"AquaMaps","first","block",0.24,500,500,"Regional MTC","BP + GLS","pos",105,21,17.658,24.785,100
+"AquaMaps","first","block",0.24,500,500,"Regional MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","first","block",0.24,500,500,"Regional MTC","Known breaks + GLS","pos",404,80.8,77.118,84.012,100
+"AquaMaps","first","block",0.24,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.24,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.24,500,500,"AquaMaps MTC","Mann-Kendall","neg",24,4.8,3.246,7.043,100
+"AquaMaps","both_fixed","block",0.24,500,500,"AquaMaps MTC","BP + GLS","pos",77,15.4,12.501,18.827,100
+"AquaMaps","both_fixed","block",0.24,500,500,"AquaMaps MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_fixed","block",0.24,500,500,"AquaMaps MTC","Known breaks + GLS","pos",483,96.6,94.623,97.867,100
+"AquaMaps","both_fixed","block",0.24,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.24,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.24,500,500,"Regional MTC","Mann-Kendall","neg",494,98.8,97.407,99.449,100
+"AquaMaps","both_fixed","block",0.24,500,500,"Regional MTC","BP + GLS","pos",34,6.8,4.907,9.352,100
+"AquaMaps","both_fixed","block",0.24,500,500,"Regional MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.24,500,500,"Regional MTC","Known breaks + GLS","pos",224,44.8,40.497,49.182,100
+"AquaMaps","both_fixed","block",0.24,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.24,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.24,500,500,"AquaMaps MTC","Mann-Kendall","neg",13,2.6,1.526,4.397,100
+"AquaMaps","both_random","block",0.24,500,500,"AquaMaps MTC","BP + GLS","pos",99,19.8,16.543,23.517,100
+"AquaMaps","both_random","block",0.24,500,500,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.24,500,500,"AquaMaps MTC","Known breaks + GLS","pos",480,96,93.903,97.396,100
+"AquaMaps","both_random","block",0.24,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.24,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.24,500,500,"Regional MTC","Mann-Kendall","neg",485,97,95.11,98.174,100
+"AquaMaps","both_random","block",0.24,500,500,"Regional MTC","BP + GLS","pos",35,7,5.076,9.58,100
+"AquaMaps","both_random","block",0.24,500,500,"Regional MTC","BP + GLS","neg",3,0.6,0.204,1.749,100
+"AquaMaps","both_random","block",0.24,500,500,"Regional MTC","Known breaks + GLS","pos",205,41,36.773,45.364,100
+"AquaMaps","both_random","block",0.24,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.24,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.24,500,500,"AquaMaps MTC","Mann-Kendall","neg",13,2.6,1.526,4.397,100
+"AquaMaps","both_random","AR1_0",0.24,500,500,"AquaMaps MTC","BP + GLS","pos",83,16.6,13.596,20.114,100
+"AquaMaps","both_random","AR1_0",0.24,500,500,"AquaMaps MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_random","AR1_0",0.24,500,500,"AquaMaps MTC","Known breaks + GLS","pos",478,95.6,93.428,97.077,100
+"AquaMaps","both_random","AR1_0",0.24,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.24,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.24,500,500,"Regional MTC","Mann-Kendall","neg",494,98.8,97.407,99.449,100
+"AquaMaps","both_random","AR1_0",0.24,500,500,"Regional MTC","BP + GLS","pos",38,7.6,5.587,10.26,100
+"AquaMaps","both_random","AR1_0",0.24,500,500,"Regional MTC","BP + GLS","neg",5,1,0.428,2.319,100
+"AquaMaps","both_random","AR1_0",0.24,500,500,"Regional MTC","Known breaks + GLS","pos",288,57.6,53.226,61.858,100
+"AquaMaps","both_random","AR1_0",0.24,500,500,"Regional MTC","Known breaks + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_random","AR1_0.3",0.24,500,500,"AquaMaps MTC","Mann-Kendall","pos",2,0.4,0.11,1.447,100
+"AquaMaps","both_random","AR1_0.3",0.24,500,500,"AquaMaps MTC","Mann-Kendall","neg",20,4,2.604,6.097,100
+"AquaMaps","both_random","AR1_0.3",0.24,500,500,"AquaMaps MTC","BP + GLS","pos",92,18.4,15.249,22.033,100
+"AquaMaps","both_random","AR1_0.3",0.24,500,500,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.24,500,500,"AquaMaps MTC","Known breaks + GLS","pos",465,93,90.42,94.924,100
+"AquaMaps","both_random","AR1_0.3",0.24,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.24,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.24,500,500,"Regional MTC","Mann-Kendall","neg",484,96.8,94.865,98.021,100
+"AquaMaps","both_random","AR1_0.3",0.24,500,500,"Regional MTC","BP + GLS","pos",40,8,5.93,10.711,100
+"AquaMaps","both_random","AR1_0.3",0.24,500,500,"Regional MTC","BP + GLS","neg",3,0.6,0.204,1.749,100
+"AquaMaps","both_random","AR1_0.3",0.24,500,500,"Regional MTC","Known breaks + GLS","pos",247,49.4,45.039,53.77,100
+"AquaMaps","both_random","AR1_0.3",0.24,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.24,500,500,"AquaMaps MTC","Mann-Kendall","pos",8,1.6,0.813,3.125,100
+"AquaMaps","both_random","AR1_0.6",0.24,500,500,"AquaMaps MTC","Mann-Kendall","neg",37,7.4,5.416,10.034,100
+"AquaMaps","both_random","AR1_0.6",0.24,500,500,"AquaMaps MTC","BP + GLS","pos",127,25.4,21.782,29.393,100
+"AquaMaps","both_random","AR1_0.6",0.24,500,500,"AquaMaps MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_random","AR1_0.6",0.24,500,500,"AquaMaps MTC","Known breaks + GLS","pos",458,91.6,88.84,93.726,100
+"AquaMaps","both_random","AR1_0.6",0.24,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.24,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.24,500,500,"Regional MTC","Mann-Kendall","neg",469,93.8,91.334,95.598,100
+"AquaMaps","both_random","AR1_0.6",0.24,500,500,"Regional MTC","BP + GLS","pos",63,12.6,9.973,15.797,100
+"AquaMaps","both_random","AR1_0.6",0.24,500,500,"Regional MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.24,500,500,"Regional MTC","Known breaks + GLS","pos",263,52.6,48.22,56.94,100
+"AquaMaps","both_random","AR1_0.6",0.24,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"Regional","none","block",0.24,500,0,"AquaMaps MTC","Mann-Kendall","pos",500,100,99.238,100,0
+"Regional","none","block",0.24,500,0,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,0
+"Regional","none","block",0.24,500,0,"AquaMaps MTC","BP + GLS","pos",98,19.6,16.358,23.306,0
+"Regional","none","block",0.24,500,0,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,0
+"Regional","none","block",0.24,500,0,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,0
+"Regional","none","block",0.24,500,0,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,0
+"Regional","none","block",0.24,500,0,"Regional MTC","Mann-Kendall","pos",500,100,99.238,100,0
+"Regional","none","block",0.24,500,0,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,0
+"Regional","none","block",0.24,500,0,"Regional MTC","BP + GLS","pos",6,1.2,0.551,2.593,0
+"Regional","none","block",0.24,500,0,"Regional MTC","BP + GLS","neg",0,0,0,0.762,0
+"Regional","none","block",0.24,500,0,"Regional MTC","Known breaks + GLS","pos",500,100,99.238,100,0
+"Regional","none","block",0.24,500,0,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.24,500,0,"AquaMaps MTC","Mann-Kendall","pos",500,100,99.238,100,0
+"Regional","both_random","block",0.24,500,0,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.24,500,0,"AquaMaps MTC","BP + GLS","pos",252,50.4,46.031,54.763,0
+"Regional","both_random","block",0.24,500,0,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.24,500,0,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,0
+"Regional","both_random","block",0.24,500,0,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.24,500,0,"Regional MTC","Mann-Kendall","pos",500,100,99.238,100,0
+"Regional","both_random","block",0.24,500,0,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.24,500,0,"Regional MTC","BP + GLS","pos",125,25,21.405,28.976,0
+"Regional","both_random","block",0.24,500,0,"Regional MTC","BP + GLS","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.24,500,0,"Regional MTC","Known breaks + GLS","pos",500,100,99.238,100,0
+"Regional","both_random","block",0.24,500,0,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,0
+"AquaMaps","none","block",0.26,500,500,"AquaMaps MTC","Mann-Kendall","pos",500,100,99.238,100,100
+"AquaMaps","none","block",0.26,500,500,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.26,500,500,"AquaMaps MTC","BP + GLS","pos",190,38,33.852,42.331,100
+"AquaMaps","none","block",0.26,500,500,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.26,500,500,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,100
+"AquaMaps","none","block",0.26,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.26,500,500,"Regional MTC","Mann-Kendall","pos",500,100,99.238,100,100
+"AquaMaps","none","block",0.26,500,500,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.26,500,500,"Regional MTC","BP + GLS","pos",46,9.2,6.968,12.054,100
+"AquaMaps","none","block",0.26,500,500,"Regional MTC","BP + GLS","neg",2,0.4,0.11,1.447,100
+"AquaMaps","none","block",0.26,500,500,"Regional MTC","Known breaks + GLS","pos",500,100,99.238,100,100
+"AquaMaps","none","block",0.26,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","first","block",0.26,500,500,"AquaMaps MTC","Mann-Kendall","pos",371,74.2,70.191,77.84,100
+"AquaMaps","first","block",0.26,500,500,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"AquaMaps","first","block",0.26,500,500,"AquaMaps MTC","BP + GLS","pos",222,44.4,40.104,48.781,100
+"AquaMaps","first","block",0.26,500,500,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","first","block",0.26,500,500,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,100
+"AquaMaps","first","block",0.26,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","first","block",0.26,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","first","block",0.26,500,500,"Regional MTC","Mann-Kendall","neg",64,12.8,10.153,16.015,100
+"AquaMaps","first","block",0.26,500,500,"Regional MTC","BP + GLS","pos",95,19,15.803,22.67,100
+"AquaMaps","first","block",0.26,500,500,"Regional MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","first","block",0.26,500,500,"Regional MTC","Known breaks + GLS","pos",434,86.8,83.55,89.488,100
+"AquaMaps","first","block",0.26,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.26,500,500,"AquaMaps MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.26,500,500,"AquaMaps MTC","Mann-Kendall","neg",4,0.8,0.312,2.039,100
+"AquaMaps","both_fixed","block",0.26,500,500,"AquaMaps MTC","BP + GLS","pos",88,17.6,14.513,21.181,100
+"AquaMaps","both_fixed","block",0.26,500,500,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.26,500,500,"AquaMaps MTC","Known breaks + GLS","pos",494,98.8,97.407,99.449,100
+"AquaMaps","both_fixed","block",0.26,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.26,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.26,500,500,"Regional MTC","Mann-Kendall","neg",493,98.6,97.139,99.32,100
+"AquaMaps","both_fixed","block",0.26,500,500,"Regional MTC","BP + GLS","pos",36,7.2,5.246,9.807,100
+"AquaMaps","both_fixed","block",0.26,500,500,"Regional MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_fixed","block",0.26,500,500,"Regional MTC","Known breaks + GLS","pos",242,48.4,44.048,52.776,100
+"AquaMaps","both_fixed","block",0.26,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.26,500,500,"AquaMaps MTC","Mann-Kendall","pos",3,0.6,0.204,1.749,100
+"AquaMaps","both_random","block",0.26,500,500,"AquaMaps MTC","Mann-Kendall","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_random","block",0.26,500,500,"AquaMaps MTC","BP + GLS","pos",105,21,17.658,24.785,100
+"AquaMaps","both_random","block",0.26,500,500,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.26,500,500,"AquaMaps MTC","Known breaks + GLS","pos",490,98,96.358,98.91,100
+"AquaMaps","both_random","block",0.26,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.26,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.26,500,500,"Regional MTC","Mann-Kendall","neg",483,96.6,94.623,97.867,100
+"AquaMaps","both_random","block",0.26,500,500,"Regional MTC","BP + GLS","pos",42,8.4,6.274,11.16,100
+"AquaMaps","both_random","block",0.26,500,500,"Regional MTC","BP + GLS","neg",2,0.4,0.11,1.447,100
+"AquaMaps","both_random","block",0.26,500,500,"Regional MTC","Known breaks + GLS","pos",230,46,41.678,50.383,100
+"AquaMaps","both_random","block",0.26,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.26,500,500,"AquaMaps MTC","Mann-Kendall","pos",1,0.2,0.035,1.124,100
+"AquaMaps","both_random","AR1_0",0.26,500,500,"AquaMaps MTC","Mann-Kendall","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_random","AR1_0",0.26,500,500,"AquaMaps MTC","BP + GLS","pos",90,18,14.88,21.608,100
+"AquaMaps","both_random","AR1_0",0.26,500,500,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.26,500,500,"AquaMaps MTC","Known breaks + GLS","pos",490,98,96.358,98.91,100
+"AquaMaps","both_random","AR1_0",0.26,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.26,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.26,500,500,"Regional MTC","Mann-Kendall","neg",488,97.6,95.852,98.622,100
+"AquaMaps","both_random","AR1_0",0.26,500,500,"Regional MTC","BP + GLS","pos",36,7.2,5.246,9.807,100
+"AquaMaps","both_random","AR1_0",0.26,500,500,"Regional MTC","BP + GLS","neg",2,0.4,0.11,1.447,100
+"AquaMaps","both_random","AR1_0",0.26,500,500,"Regional MTC","Known breaks + GLS","pos",287,57.4,53.025,61.662,100
+"AquaMaps","both_random","AR1_0",0.26,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.26,500,500,"AquaMaps MTC","Mann-Kendall","pos",7,1.4,0.68,2.861,100
+"AquaMaps","both_random","AR1_0.3",0.26,500,500,"AquaMaps MTC","Mann-Kendall","neg",6,1.2,0.551,2.593,100
+"AquaMaps","both_random","AR1_0.3",0.26,500,500,"AquaMaps MTC","BP + GLS","pos",97,19.4,16.173,23.094,100
+"AquaMaps","both_random","AR1_0.3",0.26,500,500,"AquaMaps MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_random","AR1_0.3",0.26,500,500,"AquaMaps MTC","Known breaks + GLS","pos",465,93,90.42,94.924,100
+"AquaMaps","both_random","AR1_0.3",0.26,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.26,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.26,500,500,"Regional MTC","Mann-Kendall","neg",482,96.4,94.382,97.711,100
+"AquaMaps","both_random","AR1_0.3",0.26,500,500,"Regional MTC","BP + GLS","pos",39,7.8,5.758,10.485,100
+"AquaMaps","both_random","AR1_0.3",0.26,500,500,"Regional MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_random","AR1_0.3",0.26,500,500,"Regional MTC","Known breaks + GLS","pos",273,54.6,50.217,58.913,100
+"AquaMaps","both_random","AR1_0.3",0.26,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.26,500,500,"AquaMaps MTC","Mann-Kendall","pos",23,4.6,3.084,6.808,100
+"AquaMaps","both_random","AR1_0.6",0.26,500,500,"AquaMaps MTC","Mann-Kendall","neg",9,1.8,0.95,3.385,100
+"AquaMaps","both_random","AR1_0.6",0.26,500,500,"AquaMaps MTC","BP + GLS","pos",148,29.6,25.766,33.745,100
+"AquaMaps","both_random","AR1_0.6",0.26,500,500,"AquaMaps MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_random","AR1_0.6",0.26,500,500,"AquaMaps MTC","Known breaks + GLS","pos",468,93.6,91.105,95.43,100
+"AquaMaps","both_random","AR1_0.6",0.26,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.26,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.26,500,500,"Regional MTC","Mann-Kendall","neg",455,91,88.169,93.206,100
+"AquaMaps","both_random","AR1_0.6",0.26,500,500,"Regional MTC","BP + GLS","pos",65,13,10.332,16.232,100
+"AquaMaps","both_random","AR1_0.6",0.26,500,500,"Regional MTC","BP + GLS","neg",2,0.4,0.11,1.447,100
+"AquaMaps","both_random","AR1_0.6",0.26,500,500,"Regional MTC","Known breaks + GLS","pos",273,54.6,50.217,58.913,100
+"AquaMaps","both_random","AR1_0.6",0.26,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"Regional","none","block",0.26,500,0,"AquaMaps MTC","Mann-Kendall","pos",500,100,99.238,100,0
+"Regional","none","block",0.26,500,0,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,0
+"Regional","none","block",0.26,500,0,"AquaMaps MTC","BP + GLS","pos",75,15,12.138,18.396,0
+"Regional","none","block",0.26,500,0,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,0
+"Regional","none","block",0.26,500,0,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,0
+"Regional","none","block",0.26,500,0,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,0
+"Regional","none","block",0.26,500,0,"Regional MTC","Mann-Kendall","pos",500,100,99.238,100,0
+"Regional","none","block",0.26,500,0,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,0
+"Regional","none","block",0.26,500,0,"Regional MTC","BP + GLS","pos",24,4.8,3.246,7.043,0
+"Regional","none","block",0.26,500,0,"Regional MTC","BP + GLS","neg",0,0,0,0.762,0
+"Regional","none","block",0.26,500,0,"Regional MTC","Known breaks + GLS","pos",500,100,99.238,100,0
+"Regional","none","block",0.26,500,0,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.26,500,0,"AquaMaps MTC","Mann-Kendall","pos",500,100,99.238,100,0
+"Regional","both_random","block",0.26,500,0,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.26,500,0,"AquaMaps MTC","BP + GLS","pos",15,3,1.826,4.89,0
+"Regional","both_random","block",0.26,500,0,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.26,500,0,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,0
+"Regional","both_random","block",0.26,500,0,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.26,500,0,"Regional MTC","Mann-Kendall","pos",497,99.4,98.251,99.796,0
+"Regional","both_random","block",0.26,500,0,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.26,500,0,"Regional MTC","BP + GLS","pos",205,41,36.773,45.364,0
+"Regional","both_random","block",0.26,500,0,"Regional MTC","BP + GLS","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.26,500,0,"Regional MTC","Known breaks + GLS","pos",500,100,99.238,100,0
+"Regional","both_random","block",0.26,500,0,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,0
+"AquaMaps","none","block",0.28,500,500,"AquaMaps MTC","Mann-Kendall","pos",500,100,99.238,100,100
+"AquaMaps","none","block",0.28,500,500,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.28,500,500,"AquaMaps MTC","BP + GLS","pos",211,42.2,37.947,46.572,100
+"AquaMaps","none","block",0.28,500,500,"AquaMaps MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","none","block",0.28,500,500,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,100
+"AquaMaps","none","block",0.28,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.28,500,500,"Regional MTC","Mann-Kendall","pos",500,100,99.238,100,100
+"AquaMaps","none","block",0.28,500,500,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.28,500,500,"Regional MTC","BP + GLS","pos",71,14.2,11.413,17.533,100
+"AquaMaps","none","block",0.28,500,500,"Regional MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.28,500,500,"Regional MTC","Known breaks + GLS","pos",497,99.4,98.251,99.796,100
+"AquaMaps","none","block",0.28,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","first","block",0.28,500,500,"AquaMaps MTC","Mann-Kendall","pos",465,93,90.42,94.924,100
+"AquaMaps","first","block",0.28,500,500,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"AquaMaps","first","block",0.28,500,500,"AquaMaps MTC","BP + GLS","pos",220,44,39.711,48.38,100
+"AquaMaps","first","block",0.28,500,500,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","first","block",0.28,500,500,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,100
+"AquaMaps","first","block",0.28,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","first","block",0.28,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","first","block",0.28,500,500,"Regional MTC","Mann-Kendall","neg",35,7,5.076,9.58,100
+"AquaMaps","first","block",0.28,500,500,"Regional MTC","BP + GLS","pos",101,20.2,16.914,23.94,100
+"AquaMaps","first","block",0.28,500,500,"Regional MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","first","block",0.28,500,500,"Regional MTC","Known breaks + GLS","pos",450,90,87.058,92.332,100
+"AquaMaps","first","block",0.28,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.28,500,500,"AquaMaps MTC","Mann-Kendall","pos",1,0.2,0.035,1.124,100
+"AquaMaps","both_fixed","block",0.28,500,500,"AquaMaps MTC","Mann-Kendall","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_fixed","block",0.28,500,500,"AquaMaps MTC","BP + GLS","pos",95,19,15.803,22.67,100
+"AquaMaps","both_fixed","block",0.28,500,500,"AquaMaps MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_fixed","block",0.28,500,500,"AquaMaps MTC","Known breaks + GLS","pos",492,98.4,96.875,99.187,100
+"AquaMaps","both_fixed","block",0.28,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.28,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.28,500,500,"Regional MTC","Mann-Kendall","neg",488,97.6,95.852,98.622,100
+"AquaMaps","both_fixed","block",0.28,500,500,"Regional MTC","BP + GLS","pos",30,6,4.235,8.436,100
+"AquaMaps","both_fixed","block",0.28,500,500,"Regional MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_fixed","block",0.28,500,500,"Regional MTC","Known breaks + GLS","pos",292,58.4,54.032,62.64,100
+"AquaMaps","both_fixed","block",0.28,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.28,500,500,"AquaMaps MTC","Mann-Kendall","pos",13,2.6,1.526,4.397,100
+"AquaMaps","both_random","block",0.28,500,500,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.28,500,500,"AquaMaps MTC","BP + GLS","pos",111,22.2,18.777,26.047,100
+"AquaMaps","both_random","block",0.28,500,500,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.28,500,500,"AquaMaps MTC","Known breaks + GLS","pos",499,99.8,98.876,99.965,100
+"AquaMaps","both_random","block",0.28,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.28,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.28,500,500,"Regional MTC","Mann-Kendall","neg",478,95.6,93.428,97.077,100
+"AquaMaps","both_random","block",0.28,500,500,"Regional MTC","BP + GLS","pos",34,6.8,4.907,9.352,100
+"AquaMaps","both_random","block",0.28,500,500,"Regional MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_random","block",0.28,500,500,"Regional MTC","Known breaks + GLS","pos",273,54.6,50.217,58.913,100
+"AquaMaps","both_random","block",0.28,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.28,500,500,"AquaMaps MTC","Mann-Kendall","pos",13,2.6,1.526,4.397,100
+"AquaMaps","both_random","AR1_0",0.28,500,500,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.28,500,500,"AquaMaps MTC","BP + GLS","pos",91,18.2,15.065,21.82,100
+"AquaMaps","both_random","AR1_0",0.28,500,500,"AquaMaps MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_random","AR1_0",0.28,500,500,"AquaMaps MTC","Known breaks + GLS","pos",496,99.2,97.961,99.688,100
+"AquaMaps","both_random","AR1_0",0.28,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.28,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.28,500,500,"Regional MTC","Mann-Kendall","neg",477,95.4,93.192,96.916,100
+"AquaMaps","both_random","AR1_0",0.28,500,500,"Regional MTC","BP + GLS","pos",43,8.6,6.447,11.384,100
+"AquaMaps","both_random","AR1_0",0.28,500,500,"Regional MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_random","AR1_0",0.28,500,500,"Regional MTC","Known breaks + GLS","pos",341,68.2,63.992,72.13,100
+"AquaMaps","both_random","AR1_0",0.28,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.28,500,500,"AquaMaps MTC","Mann-Kendall","pos",26,5.2,3.573,7.51,100
+"AquaMaps","both_random","AR1_0.3",0.28,500,500,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.28,500,500,"AquaMaps MTC","BP + GLS","pos",94,18.8,15.618,22.458,100
+"AquaMaps","both_random","AR1_0.3",0.28,500,500,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.28,500,500,"AquaMaps MTC","Known breaks + GLS","pos",492,98.4,96.875,99.187,100
+"AquaMaps","both_random","AR1_0.3",0.28,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.28,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.28,500,500,"Regional MTC","Mann-Kendall","neg",461,92.2,89.515,94.242,100
+"AquaMaps","both_random","AR1_0.3",0.28,500,500,"Regional MTC","BP + GLS","pos",41,8.2,6.102,10.936,100
+"AquaMaps","both_random","AR1_0.3",0.28,500,500,"Regional MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_random","AR1_0.3",0.28,500,500,"Regional MTC","Known breaks + GLS","pos",319,63.8,59.497,67.892,100
+"AquaMaps","both_random","AR1_0.3",0.28,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.28,500,500,"AquaMaps MTC","Mann-Kendall","pos",60,12,9.437,15.142,100
+"AquaMaps","both_random","AR1_0.6",0.28,500,500,"AquaMaps MTC","Mann-Kendall","neg",4,0.8,0.312,2.039,100
+"AquaMaps","both_random","AR1_0.6",0.28,500,500,"AquaMaps MTC","BP + GLS","pos",189,37.8,33.658,42.128,100
+"AquaMaps","both_random","AR1_0.6",0.28,500,500,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.28,500,500,"AquaMaps MTC","Known breaks + GLS","pos",485,97,95.11,98.174,100
+"AquaMaps","both_random","AR1_0.6",0.28,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.28,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.28,500,500,"Regional MTC","Mann-Kendall","neg",439,87.8,84.639,90.384,100
+"AquaMaps","both_random","AR1_0.6",0.28,500,500,"Regional MTC","BP + GLS","pos",69,13.8,11.052,17.1,100
+"AquaMaps","both_random","AR1_0.6",0.28,500,500,"Regional MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.28,500,500,"Regional MTC","Known breaks + GLS","pos",291,58.2,53.83,62.445,100
+"AquaMaps","both_random","AR1_0.6",0.28,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"Regional","none","block",0.28,500,0,"AquaMaps MTC","Mann-Kendall","pos",498,99.6,98.553,99.89,0
+"Regional","none","block",0.28,500,0,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,0
+"Regional","none","block",0.28,500,0,"AquaMaps MTC","BP + GLS","pos",1,0.2,0.035,1.124,0
+"Regional","none","block",0.28,500,0,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,0
+"Regional","none","block",0.28,500,0,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,0
+"Regional","none","block",0.28,500,0,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,0
+"Regional","none","block",0.28,500,0,"Regional MTC","Mann-Kendall","pos",500,100,99.238,100,0
+"Regional","none","block",0.28,500,0,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,0
+"Regional","none","block",0.28,500,0,"Regional MTC","BP + GLS","pos",229,45.8,41.481,50.183,0
+"Regional","none","block",0.28,500,0,"Regional MTC","BP + GLS","neg",0,0,0,0.762,0
+"Regional","none","block",0.28,500,0,"Regional MTC","Known breaks + GLS","pos",500,100,99.238,100,0
+"Regional","none","block",0.28,500,0,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.28,500,0,"AquaMaps MTC","Mann-Kendall","pos",500,100,99.238,100,0
+"Regional","both_random","block",0.28,500,0,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.28,500,0,"AquaMaps MTC","BP + GLS","pos",0,0,0,0.762,0
+"Regional","both_random","block",0.28,500,0,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.28,500,0,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,0
+"Regional","both_random","block",0.28,500,0,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.28,500,0,"Regional MTC","Mann-Kendall","pos",487,97.4,95.603,98.474,0
+"Regional","both_random","block",0.28,500,0,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.28,500,0,"Regional MTC","BP + GLS","pos",151,30.2,26.339,34.363,0
+"Regional","both_random","block",0.28,500,0,"Regional MTC","BP + GLS","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.28,500,0,"Regional MTC","Known breaks + GLS","pos",500,100,99.238,100,0
+"Regional","both_random","block",0.28,500,0,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,0
+"AquaMaps","none","block",0.3,500,500,"AquaMaps MTC","Mann-Kendall","pos",500,100,99.238,100,100
+"AquaMaps","none","block",0.3,500,500,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.3,500,500,"AquaMaps MTC","BP + GLS","pos",230,46,41.678,50.383,100
+"AquaMaps","none","block",0.3,500,500,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.3,500,500,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,100
+"AquaMaps","none","block",0.3,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.3,500,500,"Regional MTC","Mann-Kendall","pos",500,100,99.238,100,100
+"AquaMaps","none","block",0.3,500,500,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.3,500,500,"Regional MTC","BP + GLS","pos",66,13.2,10.512,16.45,100
+"AquaMaps","none","block",0.3,500,500,"Regional MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","none","block",0.3,500,500,"Regional MTC","Known breaks + GLS","pos",499,99.8,98.876,99.965,100
+"AquaMaps","none","block",0.3,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","first","block",0.3,500,500,"AquaMaps MTC","Mann-Kendall","pos",499,99.8,98.876,99.965,100
+"AquaMaps","first","block",0.3,500,500,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"AquaMaps","first","block",0.3,500,500,"AquaMaps MTC","BP + GLS","pos",241,48.2,43.851,52.577,100
+"AquaMaps","first","block",0.3,500,500,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","first","block",0.3,500,500,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,100
+"AquaMaps","first","block",0.3,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","first","block",0.3,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","first","block",0.3,500,500,"Regional MTC","Mann-Kendall","neg",23,4.6,3.084,6.808,100
+"AquaMaps","first","block",0.3,500,500,"Regional MTC","BP + GLS","pos",126,25.2,21.593,29.185,100
+"AquaMaps","first","block",0.3,500,500,"Regional MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","first","block",0.3,500,500,"Regional MTC","Known breaks + GLS","pos",462,92.4,89.74,94.413,100
+"AquaMaps","first","block",0.3,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.3,500,500,"AquaMaps MTC","Mann-Kendall","pos",6,1.2,0.551,2.593,100
+"AquaMaps","both_fixed","block",0.3,500,500,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.3,500,500,"AquaMaps MTC","BP + GLS","pos",113,22.6,19.151,26.467,100
+"AquaMaps","both_fixed","block",0.3,500,500,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.3,500,500,"AquaMaps MTC","Known breaks + GLS","pos",499,99.8,98.876,99.965,100
+"AquaMaps","both_fixed","block",0.3,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.3,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.3,500,500,"Regional MTC","Mann-Kendall","neg",469,93.8,91.334,95.598,100
+"AquaMaps","both_fixed","block",0.3,500,500,"Regional MTC","BP + GLS","pos",34,6.8,4.907,9.352,100
+"AquaMaps","both_fixed","block",0.3,500,500,"Regional MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_fixed","block",0.3,500,500,"Regional MTC","Known breaks + GLS","pos",292,58.4,54.032,62.64,100
+"AquaMaps","both_fixed","block",0.3,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.3,500,500,"AquaMaps MTC","Mann-Kendall","pos",58,11.6,9.081,14.704,100
+"AquaMaps","both_random","block",0.3,500,500,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.3,500,500,"AquaMaps MTC","BP + GLS","pos",122,24.4,20.84,28.351,100
+"AquaMaps","both_random","block",0.3,500,500,"AquaMaps MTC","BP + GLS","neg",1,0.2,0.035,1.124,100
+"AquaMaps","both_random","block",0.3,500,500,"AquaMaps MTC","Known breaks + GLS","pos",496,99.2,97.961,99.688,100
+"AquaMaps","both_random","block",0.3,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.3,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","block",0.3,500,500,"Regional MTC","Mann-Kendall","neg",461,92.2,89.515,94.242,100
+"AquaMaps","both_random","block",0.3,500,500,"Regional MTC","BP + GLS","pos",36,7.2,5.246,9.807,100
+"AquaMaps","both_random","block",0.3,500,500,"Regional MTC","BP + GLS","neg",2,0.4,0.11,1.447,100
+"AquaMaps","both_random","block",0.3,500,500,"Regional MTC","Known breaks + GLS","pos",287,57.4,53.025,61.662,100
+"AquaMaps","both_random","block",0.3,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.3,500,500,"AquaMaps MTC","Mann-Kendall","pos",35,7,5.076,9.58,100
+"AquaMaps","both_random","AR1_0",0.3,500,500,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.3,500,500,"AquaMaps MTC","BP + GLS","pos",107,21.4,18.03,25.206,100
+"AquaMaps","both_random","AR1_0",0.3,500,500,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.3,500,500,"AquaMaps MTC","Known breaks + GLS","pos",499,99.8,98.876,99.965,100
+"AquaMaps","both_random","AR1_0",0.3,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.3,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.3,500,500,"Regional MTC","Mann-Kendall","neg",459,91.8,89.064,93.898,100
+"AquaMaps","both_random","AR1_0",0.3,500,500,"Regional MTC","BP + GLS","pos",42,8.4,6.274,11.16,100
+"AquaMaps","both_random","AR1_0",0.3,500,500,"Regional MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0",0.3,500,500,"Regional MTC","Known breaks + GLS","pos",350,70,65.843,73.852,100
+"AquaMaps","both_random","AR1_0",0.3,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.3,500,500,"AquaMaps MTC","Mann-Kendall","pos",72,14.4,11.594,17.749,100
+"AquaMaps","both_random","AR1_0.3",0.3,500,500,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.3,500,500,"AquaMaps MTC","BP + GLS","pos",124,24.8,21.216,28.768,100
+"AquaMaps","both_random","AR1_0.3",0.3,500,500,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.3,500,500,"AquaMaps MTC","Known breaks + GLS","pos",489,97.8,96.104,98.767,100
+"AquaMaps","both_random","AR1_0.3",0.3,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.3,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.3,500,500,"Regional MTC","Mann-Kendall","neg",459,91.8,89.064,93.898,100
+"AquaMaps","both_random","AR1_0.3",0.3,500,500,"Regional MTC","BP + GLS","pos",43,8.6,6.447,11.384,100
+"AquaMaps","both_random","AR1_0.3",0.3,500,500,"Regional MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.3",0.3,500,500,"Regional MTC","Known breaks + GLS","pos",303,60.6,56.252,64.787,100
+"AquaMaps","both_random","AR1_0.3",0.3,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.3,500,500,"AquaMaps MTC","Mann-Kendall","pos",104,20.8,17.472,24.574,100
+"AquaMaps","both_random","AR1_0.6",0.3,500,500,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.3,500,500,"AquaMaps MTC","BP + GLS","pos",184,36.8,32.688,41.113,100
+"AquaMaps","both_random","AR1_0.6",0.3,500,500,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.3,500,500,"AquaMaps MTC","Known breaks + GLS","pos",483,96.6,94.623,97.867,100
+"AquaMaps","both_random","AR1_0.6",0.3,500,500,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.3,500,500,"Regional MTC","Mann-Kendall","pos",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.3,500,500,"Regional MTC","Mann-Kendall","neg",416,83.2,79.672,86.221,100
+"AquaMaps","both_random","AR1_0.6",0.3,500,500,"Regional MTC","BP + GLS","pos",60,12,9.437,15.142,100
+"AquaMaps","both_random","AR1_0.6",0.3,500,500,"Regional MTC","BP + GLS","neg",0,0,0,0.762,100
+"AquaMaps","both_random","AR1_0.6",0.3,500,500,"Regional MTC","Known breaks + GLS","pos",310,62,57.669,66.148,100
+"AquaMaps","both_random","AR1_0.6",0.3,500,500,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,100
+"Regional","none","block",0.3,500,0,"AquaMaps MTC","Mann-Kendall","pos",498,99.6,98.553,99.89,0
+"Regional","none","block",0.3,500,0,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,0
+"Regional","none","block",0.3,500,0,"AquaMaps MTC","BP + GLS","pos",0,0,0,0.762,0
+"Regional","none","block",0.3,500,0,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,0
+"Regional","none","block",0.3,500,0,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,0
+"Regional","none","block",0.3,500,0,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,0
+"Regional","none","block",0.3,500,0,"Regional MTC","Mann-Kendall","pos",498,99.6,98.553,99.89,0
+"Regional","none","block",0.3,500,0,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,0
+"Regional","none","block",0.3,500,0,"Regional MTC","BP + GLS","pos",86,17.2,14.145,20.755,0
+"Regional","none","block",0.3,500,0,"Regional MTC","BP + GLS","neg",0,0,0,0.762,0
+"Regional","none","block",0.3,500,0,"Regional MTC","Known breaks + GLS","pos",500,100,99.238,100,0
+"Regional","none","block",0.3,500,0,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.3,500,0,"AquaMaps MTC","Mann-Kendall","pos",499,99.8,98.876,99.965,0
+"Regional","both_random","block",0.3,500,0,"AquaMaps MTC","Mann-Kendall","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.3,500,0,"AquaMaps MTC","BP + GLS","pos",2,0.4,0.11,1.447,0
+"Regional","both_random","block",0.3,500,0,"AquaMaps MTC","BP + GLS","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.3,500,0,"AquaMaps MTC","Known breaks + GLS","pos",500,100,99.238,100,0
+"Regional","both_random","block",0.3,500,0,"AquaMaps MTC","Known breaks + GLS","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.3,500,0,"Regional MTC","Mann-Kendall","pos",473,94.6,92.257,96.263,0
+"Regional","both_random","block",0.3,500,0,"Regional MTC","Mann-Kendall","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.3,500,0,"Regional MTC","BP + GLS","pos",37,7.4,5.416,10.034,0
+"Regional","both_random","block",0.3,500,0,"Regional MTC","BP + GLS","neg",0,0,0,0.762,0
+"Regional","both_random","block",0.3,500,0,"Regional MTC","Known breaks + GLS","pos",500,100,99.238,100,0
+"Regional","both_random","block",0.3,500,0,"Regional MTC","Known breaks + GLS","neg",0,0,0,0.762,0

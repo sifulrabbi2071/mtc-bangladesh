@@ -1,0 +1,23 @@
+"variant","sen_per_decade","mk_p","remaining_trend","remaining_p","nine_group_sen_negative_and_significant"
+"Fixed 15.00 C",-0.1143,0.3156,0.8567,0.2954,FALSE
+"Fixed 16.00 C",-0.1257,0.2673,0.774,0.2954,FALSE
+"Fixed 17.00 C",-0.1346,0.2673,0.6913,0.2957,FALSE
+"Fixed 18.00 C",-0.1513,0.2049,0.6086,0.2964,FALSE
+"Fixed 19.00 C",-0.1582,0.1867,0.5259,0.2979,FALSE
+"Fixed 20.00 C",-0.1651,0.1867,0.4433,0.3011,FALSE
+"Fixed 21.00 C",-0.1706,0.1696,0.3606,0.308,FALSE
+"Fixed 22.00 C",-0.162,0.0813,0.2779,0.3237,FALSE
+"Fixed 23.00 C",-0.1667,0.0346,0.1945,0.338,TRUE
+"Fixed 24.00 C",-0.1802,0.0051,0.0958,0.3533,TRUE
+"Fixed 25.00 C",-0.1971,6e-04,0.0358,0.5181,TRUE
+"Fixed 26.00 C",-0.2261,0,-0.053,0.3152,TRUE
+"Fixed 27.00 C",-0.2185,0,-0.1568,0.036,TRUE
+"Fixed 28.00 C",-0.2102,0,-0.2474,0.0239,TRUE
+"Fixed 29.00 C",-0.21,0,-0.3144,0.0396,TRUE
+"Fixed 25.22 C",-0.2006,4e-04,0.0206,0.6924,TRUE
+"Drift -2 C over the period (from 26.22)",-0.4543,0,-0.2375,0,TRUE
+"Drift -1 C over the period (from 25.72)",-0.3294,0,-0.1056,0.032,TRUE
+"Drift +1 C over the period (from 24.72)",-0.0734,0.0346,0.1424,0.0328,TRUE
+"Drift +2 C over the period (from 24.22)",0.0489,0.2673,0.2781,0.0032,FALSE
+"Drift from 15.2 to 28.6 C",1.4079,0,2.2019,0.001,FALSE
+"Drift from 28.6 to 15.2 C",-1.8364,0,-1.6108,0,TRUE

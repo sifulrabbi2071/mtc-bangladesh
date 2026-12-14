@@ -1,0 +1,8 @@
+"variant","sen_per_decade","mk_p","remaining_trend","remaining_p","pct_sig_decline","pct_remaining_sig_positive","pct_remaining_sig_negative"
+"Fixed group values (main analysis)",-0.2762,3e-04,0.0236,0.6945,NA,NA,NA
+"All groups drift from coolest to warmest species",-0.1598,0.0037,0.1415,0.0372,NA,NA,NA
+"All groups drift from warmest to coolest species",-0.3877,0,-0.0899,0.1519,NA,NA,NA
+"Monte Carlo: random weights in first and last year (2.5%)",-0.313,NA,-0.0163,NA,NA,NA,NA
+"Monte Carlo: random weights in first and last year (median)",-0.2778,NA,0.0234,NA,NA,NA,NA
+"Monte Carlo: random weights in first and last year (97.5%)",-0.2398,NA,0.0629,NA,NA,NA,NA
+"Monte Carlo: % of runs",NA,NA,NA,NA,100,0,0

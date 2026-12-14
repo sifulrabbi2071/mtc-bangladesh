@@ -1,0 +1,8 @@
+"domain","season","min_cells_per_species","group_range_C","range_q025","range_q975","sen_per_decade","mk_p","pct_of_range_per_decade","pct_resamples_sig_decline","pct_resamples_hilsa_bombay_coolest","hilsa_bombay_coolest_observed"
+"Northern Indian Ocean (30-100 E, 15 S-30 N)","Annual",12,0.276,0.208,0.705,-0.011,0.003,-3.956,89.5,42.2,TRUE
+"Bay of Bengal (77-100 E, 5-23 N)","Annual",8,0.343,0.261,0.563,-0.004,0.006,-1.22,60,13.5,FALSE
+"Northern Bay of Bengal (80-95 E, 15-23 N)","Annual",4,0.17,0.131,0.344,-0.001,0.398,-0.536,34,2.4,FALSE
+"Northern Indian Ocean (30-100 E, 15 S-30 N)","Winter (Dec-Feb)",12,0.974,0.57,1.933,-0.045,0,-4.637,99.1,70,TRUE
+"Northern Indian Ocean (30-100 E, 15 S-30 N)","Pre-monsoon (Mar-May)",12,0.575,0.347,1.347,-0.023,0.002,-4.08,88.9,23,FALSE
+"Northern Indian Ocean (30-100 E, 15 S-30 N)","Southwest monsoon (Jun-Sep)",12,0.751,0.542,1.116,0.02,0,2.608,0,0,FALSE
+"Northern Indian Ocean (30-100 E, 15 S-30 N)","Post-monsoon (Oct-Nov)",12,0.287,0.208,0.463,-0.001,0.561,-0.232,30.9,1.6,FALSE

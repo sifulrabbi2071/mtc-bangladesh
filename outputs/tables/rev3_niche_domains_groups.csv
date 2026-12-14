@@ -1,0 +1,57 @@
+"domain","season","group","T","ci_low","ci_high","min_cells_per_species"
+"Northern Indian Ocean (30-100 E, 15 S-30 N)","Annual","Bombay duck",27.958,27.711,28.198,30
+"Northern Indian Ocean (30-100 E, 15 S-30 N)","Annual","Hilsa",27.963,27.617,28.26,24
+"Northern Indian Ocean (30-100 E, 15 S-30 N)","Annual","Indian salmon",28.235,28.069,28.416,23
+"Northern Indian Ocean (30-100 E, 15 S-30 N)","Annual","Jew fish",28.109,27.97,28.253,12
+"Northern Indian Ocean (30-100 E, 15 S-30 N)","Annual","Pomfret",28.228,28.086,28.361,17
+"Northern Indian Ocean (30-100 E, 15 S-30 N)","Annual","Sea catfish",28.197,28.009,28.38,13
+"Northern Indian Ocean (30-100 E, 15 S-30 N)","Annual","Shark, skate and ray",28.061,27.915,28.199,34
+"Northern Indian Ocean (30-100 E, 15 S-30 N)","Annual","Shrimp/prawn",28.055,27.971,28.149,14
+"Bay of Bengal (77-100 E, 5-23 N)","Annual","Bombay duck",28.32,28.099,28.554,16
+"Bay of Bengal (77-100 E, 5-23 N)","Annual","Hilsa",28.287,28.093,28.501,18
+"Bay of Bengal (77-100 E, 5-23 N)","Annual","Indian salmon",28.437,28.276,28.593,16
+"Bay of Bengal (77-100 E, 5-23 N)","Annual","Jew fish",28.39,28.263,28.51,11
+"Bay of Bengal (77-100 E, 5-23 N)","Annual","Pomfret",28.425,28.292,28.558,10
+"Bay of Bengal (77-100 E, 5-23 N)","Annual","Sea catfish",28.389,28.234,28.553,8
+"Bay of Bengal (77-100 E, 5-23 N)","Annual","Shark, skate and ray",28.596,28.497,28.685,15
+"Bay of Bengal (77-100 E, 5-23 N)","Annual","Shrimp/prawn",28.253,28.162,28.348,8
+"Northern Bay of Bengal (80-95 E, 15-23 N)","Annual","Bombay duck",27.967,27.826,28.145,9
+"Northern Bay of Bengal (80-95 E, 15-23 N)","Annual","Hilsa",28.061,27.912,28.212,13
+"Northern Bay of Bengal (80-95 E, 15-23 N)","Annual","Indian salmon",27.937,27.85,28.02,8
+"Northern Bay of Bengal (80-95 E, 15-23 N)","Annual","Jew fish",28.025,27.937,28.122,6
+"Northern Bay of Bengal (80-95 E, 15-23 N)","Annual","Pomfret",27.993,27.891,28.106,6
+"Northern Bay of Bengal (80-95 E, 15-23 N)","Annual","Sea catfish",28.041,27.948,28.135,4
+"Northern Bay of Bengal (80-95 E, 15-23 N)","Annual","Shark, skate and ray",28.107,28.021,28.198,4
+"Northern Bay of Bengal (80-95 E, 15-23 N)","Annual","Shrimp/prawn",28.078,27.977,28.17,7
+"Northern Indian Ocean (30-100 E, 15 S-30 N)","Winter (Dec-Feb)","Bombay duck",25.887,25.417,26.323,30
+"Northern Indian Ocean (30-100 E, 15 S-30 N)","Winter (Dec-Feb)","Hilsa",25.586,24.749,26.356,24
+"Northern Indian Ocean (30-100 E, 15 S-30 N)","Winter (Dec-Feb)","Indian salmon",26.285,25.83,26.733,23
+"Northern Indian Ocean (30-100 E, 15 S-30 N)","Winter (Dec-Feb)","Jew fish",26.215,25.791,26.534,12
+"Northern Indian Ocean (30-100 E, 15 S-30 N)","Winter (Dec-Feb)","Pomfret",26.387,26.043,26.728,17
+"Northern Indian Ocean (30-100 E, 15 S-30 N)","Winter (Dec-Feb)","Sea catfish",26.44,26.02,26.836,13
+"Northern Indian Ocean (30-100 E, 15 S-30 N)","Winter (Dec-Feb)","Shark, skate and ray",26.514,26.211,26.794,34
+"Northern Indian Ocean (30-100 E, 15 S-30 N)","Winter (Dec-Feb)","Shrimp/prawn",26.56,26.291,26.812,14
+"Northern Indian Ocean (30-100 E, 15 S-30 N)","Pre-monsoon (Mar-May)","Bombay duck",28.454,28.127,28.758,30
+"Northern Indian Ocean (30-100 E, 15 S-30 N)","Pre-monsoon (Mar-May)","Hilsa",28.222,27.523,28.841,24
+"Northern Indian Ocean (30-100 E, 15 S-30 N)","Pre-monsoon (Mar-May)","Indian salmon",28.645,28.288,28.959,23
+"Northern Indian Ocean (30-100 E, 15 S-30 N)","Pre-monsoon (Mar-May)","Jew fish",28.56,28.283,28.805,12
+"Northern Indian Ocean (30-100 E, 15 S-30 N)","Pre-monsoon (Mar-May)","Pomfret",28.618,28.362,28.861,17
+"Northern Indian Ocean (30-100 E, 15 S-30 N)","Pre-monsoon (Mar-May)","Sea catfish",28.797,28.53,29.05,13
+"Northern Indian Ocean (30-100 E, 15 S-30 N)","Pre-monsoon (Mar-May)","Shark, skate and ray",28.414,28.175,28.633,34
+"Northern Indian Ocean (30-100 E, 15 S-30 N)","Pre-monsoon (Mar-May)","Shrimp/prawn",28.707,28.549,28.854,14
+"Northern Indian Ocean (30-100 E, 15 S-30 N)","Southwest monsoon (Jun-Sep)","Bombay duck",28.835,28.459,29.22,30
+"Northern Indian Ocean (30-100 E, 15 S-30 N)","Southwest monsoon (Jun-Sep)","Hilsa",29.234,28.974,29.532,24
+"Northern Indian Ocean (30-100 E, 15 S-30 N)","Southwest monsoon (Jun-Sep)","Indian salmon",29.132,28.938,29.366,23
+"Northern Indian Ocean (30-100 E, 15 S-30 N)","Southwest monsoon (Jun-Sep)","Jew fish",28.943,28.805,29.094,12
+"Northern Indian Ocean (30-100 E, 15 S-30 N)","Southwest monsoon (Jun-Sep)","Pomfret",29.065,28.87,29.263,17
+"Northern Indian Ocean (30-100 E, 15 S-30 N)","Southwest monsoon (Jun-Sep)","Sea catfish",28.848,28.712,28.984,13
+"Northern Indian Ocean (30-100 E, 15 S-30 N)","Southwest monsoon (Jun-Sep)","Shark, skate and ray",28.732,28.537,28.922,34
+"Northern Indian Ocean (30-100 E, 15 S-30 N)","Southwest monsoon (Jun-Sep)","Shrimp/prawn",28.483,28.29,28.656,14
+"Northern Indian Ocean (30-100 E, 15 S-30 N)","Post-monsoon (Oct-Nov)","Bombay duck",28.568,28.381,28.744,30
+"Northern Indian Ocean (30-100 E, 15 S-30 N)","Post-monsoon (Oct-Nov)","Hilsa",28.602,28.447,28.752,24
+"Northern Indian Ocean (30-100 E, 15 S-30 N)","Post-monsoon (Oct-Nov)","Indian salmon",28.75,28.621,28.883,23
+"Northern Indian Ocean (30-100 E, 15 S-30 N)","Post-monsoon (Oct-Nov)","Jew fish",28.608,28.503,28.704,12
+"Northern Indian Ocean (30-100 E, 15 S-30 N)","Post-monsoon (Oct-Nov)","Pomfret",28.733,28.627,28.831,17
+"Northern Indian Ocean (30-100 E, 15 S-30 N)","Post-monsoon (Oct-Nov)","Sea catfish",28.632,28.519,28.748,13
+"Northern Indian Ocean (30-100 E, 15 S-30 N)","Post-monsoon (Oct-Nov)","Shark, skate and ray",28.508,28.398,28.62,34
+"Northern Indian Ocean (30-100 E, 15 S-30 N)","Post-monsoon (Oct-Nov)","Shrimp/prawn",28.463,28.375,28.552,14

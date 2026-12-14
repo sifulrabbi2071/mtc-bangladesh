@@ -1,0 +1,28 @@
+"group","species","database","SpecCode","country_record_bangladesh","country_status","importance","records_in_eez","records_estuarine","obis_gbif_bangladesh","any_evidence"
+"Hilsa","Tenualosa ilisha","FishBase",1596,"yes","native","minor commercial",273,380,TRUE,TRUE
+"Bombay duck","Harpadon nehereus","FishBase",260,"yes","native","highly commercial",175,90,TRUE,TRUE
+"Indian salmon","Leptomelanosoma indicum","FishBase",4469,"yes","native","commercial",8,8,TRUE,TRUE
+"Indian salmon","Eleutheronema tetradactylum","FishBase",340,"yes","native","highly commercial",13,2,TRUE,TRUE
+"Pomfret","Pampus argenteus","FishBase",491,"yes","native","highly commercial",16,4,TRUE,TRUE
+"Pomfret","Pampus chinensis","FishBase",8187,"yes","native","minor commercial",5,4,TRUE,TRUE
+"Pomfret","Parastromateus niger","FishBase",1947,"yes","native","highly commercial",11,4,TRUE,TRUE
+"Jew fish","Protonibea diacanthus","FishBase",4571,"yes","native","minor commercial",13,0,TRUE,TRUE
+"Jew fish","Otolithoides pama","FishBase",12056,"yes","native","commercial",237,101,TRUE,TRUE
+"Jew fish","Otolithes ruber","FishBase",4824,"yes","native","commercial",6,3,TRUE,TRUE
+"Jew fish","Johnius belangerii","FishBase",5520,"yes","native","minor commercial",158,170,TRUE,TRUE
+"Sea catfish","Arius maculatus","FishBase",1280,"yes","native","commercial",80,11,TRUE,TRUE
+"Sea catfish","Arius arius","FishBase",1285,"yes","native","commercial",7,4,TRUE,TRUE
+"Sea catfish","Osteogeneiosus militaris","FishBase",1299,"yes","native","commercial",73,39,TRUE,TRUE
+"Shark, skate and ray","Scoliodon laticaudus","FishBase",906,"yes","native","commercial",117,52,TRUE,TRUE
+"Shark, skate and ray","Carcharhinus sorrah","FishBase",884,"no","","minor commercial",6,27,TRUE,TRUE
+"Shark, skate and ray","Himantura uarnak","FishBase",5507,"yes","native","minor commercial",8,0,TRUE,TRUE
+"Shark, skate and ray","Gymnura poecilura","FishBase",8260,"no","","commercial",26,52,TRUE,TRUE
+"Shrimp/prawn","Penaeus monodon","SeaLifeBase",25353,"yes","native","commercial",8,2,TRUE,TRUE
+"Shrimp/prawn","Penaeus indicus","SeaLifeBase",14604,"yes","native","commercial",10,56,TRUE,TRUE
+"Shrimp/prawn","Metapenaeus monoceros","SeaLifeBase",25244,"yes","native","commercial",0,3,TRUE,TRUE
+"Shrimp/prawn","Mierspenaeopsis sculptilis","SeaLifeBase",25409,"yes","native","not given",17,0,TRUE,TRUE
+"Other marine fish incl. sardine, tuna","Trichiurus lepturus","FishBase",1288,"yes","native","highly commercial",2,0,TRUE,TRUE
+"Other marine fish incl. sardine, tuna","Sardinella fimbriata","FishBase",1507,"yes","native","commercial",2,0,TRUE,TRUE
+"Other marine fish incl. sardine, tuna","Sardinella gibbosa","FishBase",1508,"yes","native","highly commercial",0,0,FALSE,TRUE
+"Other marine fish incl. sardine, tuna","Rastrelliger kanagurta","FishBase",111,"yes","native","highly commercial",9,3,TRUE,TRUE
+"Other marine fish incl. sardine, tuna","Euthynnus affinis","FishBase",96,"yes","native","highly commercial",10,1,TRUE,TRUE

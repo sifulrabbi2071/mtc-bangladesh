@@ -1,0 +1,3 @@
+"assignment","median_abs_diff_total_FAO_pct","median_abs_diff_total_SAU_pct","median_abs_diff_seacatfish_FAO_pct","series","first","last","n_years","sen_per_decade","ci_low","ci_high","mk_p","pettitt_after","pettitt_p","delta_aic_trend_minus_step"
+"Calendar year Y = fiscal year ending June Y (main)",0,0.9019,0,"FAO, 6 groups","2007-08","2023-24",17,-0.2931,-0.3565,-0.2137,0,"2015-16",0.0237,-11.3793
+"Calendar year Y = fiscal year starting July Y (alternative)",2.973,0.9745,11.5753,"FAO, 6 groups","2007-08","2024-25",18,-0.3016,-0.4128,-0.2267,0,"2012-13",0.0128,-10.5466

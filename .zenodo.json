@@ -1,7 +1,7 @@
 {
   "title": "Code and data for: Is the catch warming at the tropical edge? Mean temperature of the catch in Bangladesh marine fisheries, 2002–2025",
   "upload_type": "software",
-  "description": "R scripts and data that reproduce all tables and figures of the manuscript \"Is the catch warming at the tropical edge? Mean temperature of the catch in Bangladesh marine fisheries, 2002–2025\" (Rabbi and Parven), submitted to Regional Studies in Marine Science. See README.md for the structure of the repository, the data sources and instructions to run the analysis.",
+  "description": "R scripts (and one Python script for the workflow diagram) and data that reproduce all tables and figures of the manuscript \"Is the catch warming at the tropical edge? Mean temperature of the catch in Bangladesh marine fisheries, 2002–2025\" (Rabbi and Parven), submitted to Regional Studies in Marine Science. See README.md for the structure of the repository, the data sources and instructions to run the analysis.",
   "creators": [
     {
       "name": "Rabbi, Md Siful Islam",

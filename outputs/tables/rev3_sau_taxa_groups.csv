@@ -1,0 +1,32 @@
+"group","scientific_name","species_level","catch_t","has_T","pct_of_group"
+"Bombay duck","Harpadon nehereus",TRUE,933903.72,TRUE,100
+"Hilsa","Tenualosa ilisha",TRUE,3861863.15,TRUE,100
+"Indian salmon","Leptomelanosoma indicum",TRUE,88277.79,TRUE,99.98
+"Indian salmon","Polynemidae",FALSE,20.05,FALSE,0.02
+"Jew fish","Pterotolithus maculatus",TRUE,46922.78,TRUE,93.41
+"Jew fish","Sciaenidae",FALSE,3311.64,FALSE,6.59
+"Pomfret","Pampus argenteus",TRUE,465162.71,TRUE,99.99
+"Pomfret","Parastromateus niger",TRUE,68.37,TRUE,0.01
+"Sea catfish","Ariidae",FALSE,250885.15,FALSE,100
+"Shark, skate and ray","Elasmobranchii",FALSE,83154.71,FALSE,99.57
+"Shark, skate and ray","Batoidea",FALSE,353.28,FALSE,0.42
+"Shark, skate and ray","Prionace glauca",TRUE,1.25,TRUE,0
+"Shark, skate and ray","Isurus",FALSE,0.71,FALSE,0
+"Shark, skate and ray","Carcharhinus obscurus",TRUE,0.3,TRUE,0
+"Shark, skate and ray","Isurus oxyrinchus",TRUE,0.1,TRUE,0
+"Shark, skate and ray","Carcharhinus falciformis",TRUE,0.03,TRUE,0
+"Shark, skate and ray","Alopias",FALSE,0.01,FALSE,0
+"Shark, skate and ray","Carcharhinus longimanus",TRUE,0.01,TRUE,0
+"Shark, skate and ray","Alopias vulpinus",TRUE,0,TRUE,0
+"Shark, skate and ray","Mobula birostris",TRUE,0,TRUE,0
+"Shark, skate and ray","Carcharhinus limbatus",TRUE,0,TRUE,0
+"Shark, skate and ray","Alopias pelagicus",TRUE,0,TRUE,0
+"Shrimp/prawn","Miscellaneous marine crustaceans",FALSE,536854.7,FALSE,59.66
+"Shrimp/prawn","Acetes",FALSE,353317.74,FALSE,39.27
+"Shrimp/prawn","Decapoda",FALSE,8261.53,FALSE,0.92
+"Shrimp/prawn","Penaeus",FALSE,487.39,FALSE,0.05
+"Shrimp/prawn","Penaeus merguiensis",TRUE,443.04,FALSE,0.05
+"Shrimp/prawn","Metapenaeus",FALSE,251.53,FALSE,0.03
+"Shrimp/prawn","Penaeus monodon",TRUE,84.37,TRUE,0.01
+"Shrimp/prawn","Penaeus semisulcatus",TRUE,77.08,TRUE,0.01
+"Shrimp/prawn","Sergestidae",FALSE,49.45,FALSE,0.01

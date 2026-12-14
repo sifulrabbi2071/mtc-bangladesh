@@ -1,0 +1,14 @@
+"data","variant","first","last","n_years","sen_per_decade","ci_low","ci_high","mk_p","pettitt_after","pettitt_p","delta_aic_trend_minus_step"
+"SAU reported","(a) Group level, eight groups","2002-03","2018-19",17,-0.3124,-0.4095,-0.1717,3e-04,"2009-10",0.0051,-1.9061
+"SAU reported","(b) Species where identified, else group","2002-03","2018-19",17,-0.3252,-0.4185,-0.2021,1e-04,"2009-10",0.0051,-3.419
+"SAU reported","(c) Species level only, eight groups","2002-03","2018-19",17,0.0716,-0.1129,0.2267,0.2661,"2005-06",0.2144,-1.4963
+"SAU reported","(d) Species level, all taxa","2002-03","2018-19",17,0.0508,-0.1354,0.1984,0.4838,"2004-05",0.4486,-0.8235
+"SAU reported + unreported","(a) Group level, eight groups","2002-03","2018-19",17,-0.3126,-0.3656,-0.2206,0,"2009-10",0.0051,-11.3691
+"SAU reported + unreported","(b) Species where identified, else group","2002-03","2018-19",17,-0.3212,-0.3821,-0.2398,0,"2009-10",0.0051,-13.3211
+"SAU reported + unreported","(c) Species level only, eight groups","2002-03","2018-19",17,0.0426,-0.0809,0.1535,0.3434,"2005-06",0.2144,-1.0603
+"SAU reported + unreported","(d) Species level, all taxa","2002-03","2018-19",17,-0.0864,-0.1661,0.0087,0.0912,"2009-10",0.1119,0.3691
+"SAU reported, shrimp/prawn = penaeid taxa only","(a) Group level, eight groups","2002-03","2018-19",17,-0.069,-0.2465,0.0565,0.3031,"2009-10",0.2615,2.7761
+"SAU reported, shrimp/prawn = penaeid taxa only","(b) Species where identified, else group","2002-03","2018-19",17,-0.109,-0.2447,0.0283,0.2016,"2009-10",0.1403,2.8512
+"SAU reported, shrimp/prawn = penaeid taxa only","(c) Species level only, eight groups","2002-03","2018-19",17,0.0716,-0.1129,0.2267,0.2661,"2005-06",0.2144,-1.4963
+"SAU reported, shrimp/prawn = penaeid taxa only","(d) Species level, all taxa","2002-03","2018-19",17,0.0508,-0.1354,0.1984,0.4838,"2004-05",0.4486,-0.8235
+"National statistics","Group level, eight groups","2002-03","2018-19",17,-0.3528,-0.5457,-0.1948,0.0058,"2011-12",0.007,14.9534
